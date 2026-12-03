@@ -197,7 +197,9 @@ def action_scan_from_emulator(preset=None):
         return
     names = [x for x in items if not x.startswith("/")]
     pulls = [x for x in items if x.startswith("/")]
-    master = input("Master page for every document (Enter = ask for each): ").strip()
+    # names given on the command line (SCAN.command scan_3): the master page is asked per document,
+    # after its page count is shown
+    master = "" if preset else input("Master page for every document (Enter = ask for each): ").strip()
     cmd = [py(D3), "emulator_to_dashboard.py", *names, "--url", URL]
     for p in pulls:
         cmd += ["--pull", p]
