@@ -1,0 +1,86 @@
+{
+  "source_master_id": "insurance__explanation_of_benefits__p1",
+  "condition": "show_through",
+  "random_seed": 4199774392,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "opacity": 0.266,
+    "blur_sigma": 2.33824,
+    "back_source": "self_shift_520px"
+  },
+  "image_size_px": [
+    1275,
+    1701
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "member_name",
+      "value": "AVERY MORGAN",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        112.5,
+        219.23,
+        302.2,
+        250.79
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        112.5,
+        256.77,
+        432.06,
+        285.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_city_state_zip",
+      "value": "AUSTIN, TX 78731",
+      "normalized_value": "AUSTIN, TX 78731",
+      "bbox_px": [
+        112.5,
+        292.19,
+        290.81,
+        320.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "plan_name",
+      "value": "CEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE",
+      "normalized_value": "Cedar Choice PPO",
+      "bbox_px": [
+        75.0,
+        442.29,
+        609.79,
+        470.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_and_group",
+      "value": "Member ID: CHP0842719    Group: GRP-04217",
+      "normalized_value": "Member ID: CHP0842719    Group: GRP-04217",
+      "bbox_px": [
+        75.0,
+        471.35,
+        517.31,
+        499.98
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

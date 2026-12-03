@@ -1,0 +1,150 @@
+{
+  "source_master_id": "insurance__explanation_of_benefits__p1",
+  "condition": "wrinkled",
+  "random_seed": 2838257407,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 297.83264,
+        "cy": 1311.70618,
+        "theta": 2.63945,
+        "width": 15.4757,
+        "depth": 0.05327,
+        "displacement": 1.05268
+      },
+      {
+        "cx": 571.71079,
+        "cy": 97.90859,
+        "theta": 2.00404,
+        "width": 12.45813,
+        "depth": 0.08703,
+        "displacement": 0.44196
+      },
+      {
+        "cx": 841.39488,
+        "cy": 473.02514,
+        "theta": 1.39224,
+        "width": 18.45834,
+        "depth": 0.11273,
+        "displacement": 0.89218
+      },
+      {
+        "cx": 1251.30747,
+        "cy": 819.0438,
+        "theta": 2.48942,
+        "width": 31.87926,
+        "depth": 0.08497,
+        "displacement": 0.58932
+      },
+      {
+        "cx": 674.41824,
+        "cy": 1305.76151,
+        "theta": 1.31357,
+        "width": 25.73649,
+        "depth": 0.08581,
+        "displacement": 1.03476
+      },
+      {
+        "cx": 405.64513,
+        "cy": 954.50845,
+        "theta": 2.08785,
+        "width": 20.22724,
+        "depth": 0.05326,
+        "displacement": 0.60613
+      },
+      {
+        "cx": 396.98665,
+        "cy": 880.38915,
+        "theta": 0.64402,
+        "width": 30.91805,
+        "depth": 0.06427,
+        "displacement": 0.82452
+      },
+      {
+        "cx": 693.49915,
+        "cy": 1687.36736,
+        "theta": 0.37281,
+        "width": 24.20055,
+        "depth": 0.04989,
+        "displacement": 1.10233
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1701
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "member_name",
+      "value": "AVERY MORGAN",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        112.5,
+        219.23,
+        302.2,
+        250.79
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        112.5,
+        256.77,
+        432.06,
+        285.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_city_state_zip",
+      "value": "AUSTIN, TX 78731",
+      "normalized_value": "AUSTIN, TX 78731",
+      "bbox_px": [
+        112.5,
+        292.19,
+        290.81,
+        320.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "plan_name",
+      "value": "CEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE",
+      "normalized_value": "Cedar Choice PPO",
+      "bbox_px": [
+        75.0,
+        442.29,
+        609.79,
+        470.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_and_group",
+      "value": "Member ID: CHP0842719    Group: GRP-04217",
+      "normalized_value": "Member ID: CHP0842719    Group: GRP-04217",
+      "bbox_px": [
+        75.0,
+        471.35,
+        517.31,
+        499.98
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

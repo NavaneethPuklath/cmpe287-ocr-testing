@@ -1,0 +1,202 @@
+{
+  "source_master_id": "SYN_FORM_002",
+  "condition": "wrinkled",
+  "random_seed": 3774263787,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 1082.57833,
+        "cy": 138.10147,
+        "theta": 1.28776,
+        "width": 16.36668,
+        "depth": 0.06842,
+        "displacement": 1.19895
+      },
+      {
+        "cx": 1029.34395,
+        "cy": 1050.80875,
+        "theta": 2.35693,
+        "width": 33.7285,
+        "depth": 0.05898,
+        "displacement": 1.04706
+      },
+      {
+        "cx": 424.09814,
+        "cy": 155.43071,
+        "theta": 1.6164,
+        "width": 24.65295,
+        "depth": 0.08532,
+        "displacement": 1.14615
+      },
+      {
+        "cx": 670.87562,
+        "cy": 1614.69518,
+        "theta": 2.52104,
+        "width": 14.08713,
+        "depth": 0.06967,
+        "displacement": 0.77237
+      },
+      {
+        "cx": 184.88563,
+        "cy": 931.09584,
+        "theta": 1.44142,
+        "width": 30.7327,
+        "depth": 0.09566,
+        "displacement": 0.61024
+      },
+      {
+        "cx": 506.57126,
+        "cy": 318.21571,
+        "theta": 0.01403,
+        "width": 29.40995,
+        "depth": 0.10973,
+        "displacement": 1.0096
+      },
+      {
+        "cx": 441.5813,
+        "cy": 165.82965,
+        "theta": 2.91172,
+        "width": 34.99903,
+        "depth": 0.08958,
+        "displacement": 0.68377
+      },
+      {
+        "cx": 1243.81321,
+        "cy": 1614.90912,
+        "theta": 2.73562,
+        "width": 28.98642,
+        "depth": 0.05652,
+        "displacement": 1.15365
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "applicant_name",
+      "value": "AVERY WHITFIELD",
+      "normalized_value": "AVERY WHITFIELD",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "01/12/1971",
+      "normalized_value": "01/12/1971",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "phone",
+      "value": "(555) 239-4295",
+      "normalized_value": "(555) 239-4295",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "avery.54@example.org",
+      "normalized_value": "avery.54@example.org",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address",
+      "value": "992 Oak Avenue, Fremont, CA 94538",
+      "normalized_value": "992 Oak Avenue, Fremont, CA 94538",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "M-560158",
+      "normalized_value": "M-560158",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "application_date",
+      "value": "09/12/2026",
+      "normalized_value": "09/12/2026",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "fee_amount",
+      "value": "$216.93",
+      "normalized_value": "$216.93",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "signature_date",
+      "value": "10/19/2026",
+      "normalized_value": "10/19/2026",
+      "bbox_px": [
+        112.5,
+        775.6,
+        1162.5,
+        810.7
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

@@ -1,0 +1,137 @@
+{
+  "source_master_id": "SYN_HANDOUT_001",
+  "condition": "wrinkled",
+  "random_seed": 3816313892,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 70.75373,
+        "cy": 22.39688,
+        "theta": 1.83079,
+        "width": 28.47313,
+        "depth": 0.0773,
+        "displacement": 0.48442
+      },
+      {
+        "cx": 1108.54818,
+        "cy": 383.46498,
+        "theta": 2.20772,
+        "width": 36.38795,
+        "depth": 0.05626,
+        "displacement": 1.22282
+      },
+      {
+        "cx": 1018.8097,
+        "cy": 1265.21239,
+        "theta": 2.11404,
+        "width": 26.89961,
+        "depth": 0.09666,
+        "displacement": 0.48316
+      },
+      {
+        "cx": 1116.38347,
+        "cy": 110.30414,
+        "theta": 3.00745,
+        "width": 26.21633,
+        "depth": 0.10256,
+        "displacement": 1.07287
+      },
+      {
+        "cx": 600.25526,
+        "cy": 1626.09505,
+        "theta": 0.66076,
+        "width": 24.32072,
+        "depth": 0.10496,
+        "displacement": 0.93674
+      },
+      {
+        "cx": 697.64862,
+        "cy": 925.62921,
+        "theta": 2.21692,
+        "width": 13.62466,
+        "depth": 0.10888,
+        "displacement": 0.41667
+      },
+      {
+        "cx": 595.21364,
+        "cy": 1152.99296,
+        "theta": 0.87868,
+        "width": 35.60904,
+        "depth": 0.10374,
+        "displacement": 0.71001
+      },
+      {
+        "cx": 1093.82239,
+        "cy": 1043.95289,
+        "theta": 3.10814,
+        "width": 11.40166,
+        "depth": 0.06167,
+        "displacement": 1.21185
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 275",
+      "normalized_value": "CMPE 275",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Amara Brooks",
+      "normalized_value": "Dr. Amara Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 226",
+      "normalized_value": "ENG 226",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

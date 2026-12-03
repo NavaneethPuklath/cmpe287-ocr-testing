@@ -1,0 +1,152 @@
+{
+  "master_id": "insurance__explanation_of_benefits__p1",
+  "document_name": "insurance / explanation_of_benefits (page 1)",
+  "document_type": "form",
+  "language": "english",
+  "script": "Latin",
+  "source": "dataset",
+  "gt_coverage": "fields_only",
+  "page_count": 1,
+  "ground_truth_text": "AVERY MORGAN\n4607 WILLOW BEND LN APT 204\nAUSTIN, TX 78731\nCEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE\nMember ID: CHP0842719    Group: GRP-04217",
+  "fields": [
+    {
+      "key": "member_name",
+      "value": "AVERY MORGAN",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        112.5,
+        219.23,
+        302.2,
+        250.79
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        112.5,
+        256.77,
+        432.06,
+        285.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_city_state_zip",
+      "value": "AUSTIN, TX 78731",
+      "normalized_value": "AUSTIN, TX 78731",
+      "bbox_px": [
+        112.5,
+        292.19,
+        290.81,
+        320.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "plan_name",
+      "value": "CEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE",
+      "normalized_value": "Cedar Choice PPO",
+      "bbox_px": [
+        75.0,
+        442.29,
+        609.79,
+        470.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_and_group",
+      "value": "Member ID: CHP0842719    Group: GRP-04217",
+      "normalized_value": "Member ID: CHP0842719    Group: GRP-04217",
+      "bbox_px": [
+        75.0,
+        471.35,
+        517.31,
+        499.98
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1701
+    ],
+    "dpi": 150,
+    "blocks": [
+      {
+        "bbox_px": [
+          112.5,
+          219.23,
+          302.2,
+          250.79
+        ],
+        "text": "AVERY MORGAN",
+        "key": "member_name"
+      },
+      {
+        "bbox_px": [
+          112.5,
+          256.77,
+          432.06,
+          285.4
+        ],
+        "text": "4607 WILLOW BEND LN APT 204",
+        "key": "member_address"
+      },
+      {
+        "bbox_px": [
+          112.5,
+          292.19,
+          290.81,
+          320.81
+        ],
+        "text": "AUSTIN, TX 78731",
+        "key": "member_city_state_zip"
+      },
+      {
+        "bbox_px": [
+          75.0,
+          442.29,
+          609.79,
+          470.98
+        ],
+        "text": "CEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE",
+        "key": "plan_name"
+      },
+      {
+        "bbox_px": [
+          75.0,
+          471.35,
+          517.31,
+          499.98
+        ],
+        "text": "Member ID: CHP0842719    Group: GRP-04217",
+        "key": "member_and_group"
+      }
+    ],
+    "tables": [],
+    "columns": 1
+  },
+  "dataset": {
+    "page_id": "insurance__explanation_of_benefits__p1",
+    "pack": "insurance",
+    "document": "explanation_of_benefits",
+    "family": "insurance_statement",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1275,
+      1701
+    ]
+  },
+  "gt_doclang_xml": "<doclang version=\"0.9\">\n  <head>\n    <default_resolution width=\"1275\" height=\"1701\"/>\n  </head>\n  <field_region>\n    <location value=\"75\"/>\n    <location value=\"219\"/>\n    <location value=\"610\"/>\n    <location value=\"500\"/>\n    <field_item>\n      <key>member_name</key>\n      <value>\n        <location value=\"113\"/>\n        <location value=\"219\"/>\n        <location value=\"302\"/>\n        <location value=\"251\"/>\n        AVERY MORGAN\n      </value>\n    </field_item>\n    <field_item>\n      <key>member_address</key>\n      <value>\n        <location value=\"113\"/>\n        <location value=\"257\"/>\n        <location value=\"432\"/>\n        <location value=\"285\"/>\n        4607 WILLOW BEND LN APT 204\n      </value>\n    </field_item>\n    <field_item>\n      <key>member_city_state_zip</key>\n      <value>\n        <location value=\"113\"/>\n        <location value=\"292\"/>\n        <location value=\"291\"/>\n        <location value=\"321\"/>\n        AUSTIN, TX 78731\n      </value>\n    </field_item>\n    <field_item>\n      <key>plan_name</key>\n      <value>\n        <location value=\"75\"/>\n        <location value=\"442\"/>\n        <location value=\"610\"/>\n        <location value=\"471\"/>\n        CEDAR CHOICE PPO - EMPLOYEE-ONLY COVERAGE\n      </value>\n    </field_item>\n    <field_item>\n      <key>member_and_group</key>\n      <value>\n        <location value=\"75\"/>\n        <location value=\"471\"/>\n        <location value=\"517\"/>\n        <location value=\"500\"/>\n        <content>Member ID: CHP0842719    Group: GRP-04217</content>\n      </value>\n    </field_item>\n  </field_region>\n</doclang>"
+}

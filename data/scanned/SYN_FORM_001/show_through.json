@@ -1,0 +1,138 @@
+{
+  "source_master_id": "SYN_FORM_001",
+  "condition": "show_through",
+  "random_seed": 3883205441,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "opacity": 0.29078,
+    "blur_sigma": 1.35244,
+    "back_source": "self_shift_698px"
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "applicant_name",
+      "value": "PRIYA BROOKS",
+      "normalized_value": "PRIYA BROOKS",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "06/01/1995",
+      "normalized_value": "06/01/1995",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "phone",
+      "value": "(555) 661-9486",
+      "normalized_value": "(555) 661-9486",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "priya.68@example.org",
+      "normalized_value": "priya.68@example.org",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address",
+      "value": "287 Oak Avenue, Fremont, CA 94538",
+      "normalized_value": "287 Oak Avenue, Fremont, CA 94538",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "M-630063",
+      "normalized_value": "M-630063",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "application_date",
+      "value": "10/17/2026",
+      "normalized_value": "10/17/2026",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "fee_amount",
+      "value": "$186.58",
+      "normalized_value": "$186.58",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "signature_date",
+      "value": "10/14/2026",
+      "normalized_value": "10/14/2026",
+      "bbox_px": [
+        112.5,
+        775.6,
+        1162.5,
+        810.7
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

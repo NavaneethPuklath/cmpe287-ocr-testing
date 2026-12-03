@@ -1,0 +1,589 @@
+{
+  "master_id": "indian_languages__bengali_01__p1",
+  "document_name": "indian_languages / bengali_01 (page 1)",
+  "document_type": "form",
+  "language": "bengali",
+  "script": "Bengali",
+  "source": "dataset",
+  "gt_coverage": "fields_only",
+  "page_count": 1,
+  "ground_truth_text": "পাত্রবাজার শাখা\nকৃষ্ণনগর\nবিশ্বনাথ কুমার সেন\n100000 এক লক্ষ\n150345 15/10/2026\nবিশ্বনাথ কুমার সেন\nকালীপদ সেন\n10 05 1965\nরুমা রানী সেন\n9642 3870 4866\nDEBPS5662Z\n277/37 শিব মন্দির রোড\nপাত্রবাজার কৃষ্ণনগর নদিয়া - 741101\n277/37 শিব মন্দির রোড\nপাত্রবাজার\n03472-262858\n8658148000\nbiswanath.sen1965@gmail.com\nআধার কার্ড\nবিদ্যুতের বিল",
+  "fields": [
+    {
+      "key": "branch_name",
+      "value": "পাত্রবাজার শাখা",
+      "normalized_value": "পাত্রবাজার শাখা",
+      "bbox_px": [
+        95.04,
+        240.5,
+        215.38,
+        280.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "branch_city",
+      "value": "কৃষ্ণনগর",
+      "normalized_value": "কৃষ্ণনগর",
+      "bbox_px": [
+        95.02,
+        301.5,
+        159.71,
+        340.79
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "applicant_name",
+      "value": "বিশ্বনাথ কুমার সেন",
+      "normalized_value": "বিশ্বনাথ কুমার সেন",
+      "bbox_px": [
+        223.31,
+        436.4,
+        353.5,
+        472.73
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_amount",
+      "value": "100000",
+      "normalized_value": "100000",
+      "bbox_px": [
+        467.17,
+        527.27,
+        535.17,
+        565.31
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_in_words",
+      "value": "এক লক্ষ",
+      "normalized_value": "এক লক্ষ",
+      "bbox_px": [
+        743.46,
+        530.08,
+        804.83,
+        566.54
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "cheque_no",
+      "value": "150345",
+      "normalized_value": "150345",
+      "bbox_px": [
+        263.83,
+        559.62,
+        328.71,
+        600.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_date",
+      "value": "15/10/2026",
+      "normalized_value": "15/10/2026",
+      "bbox_px": [
+        501.5,
+        561.81,
+        588.98,
+        595.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_name",
+      "value": "বিশ্বনাথ কুমার সেন",
+      "normalized_value": "বিশ্বনাথ কুমার সেন",
+      "bbox_px": [
+        365.21,
+        643.12,
+        495.94,
+        681.63
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_relation_name",
+      "value": "কালীপদ সেন",
+      "normalized_value": "কালীপদ সেন",
+      "bbox_px": [
+        740.17,
+        671.62,
+        831.25,
+        709.35
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_day",
+      "value": "10",
+      "normalized_value": "10",
+      "bbox_px": [
+        201.21,
+        705.42,
+        220.56,
+        741.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_month",
+      "value": "05",
+      "normalized_value": "05",
+      "bbox_px": [
+        260.73,
+        703.75,
+        282.73,
+        741.96
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_year",
+      "value": "1965",
+      "normalized_value": "1965",
+      "bbox_px": [
+        346.71,
+        703.71,
+        387.02,
+        742.0
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "second_holder_name",
+      "value": "রুমা রানী সেন",
+      "normalized_value": "রুমা রানী সেন",
+      "bbox_px": [
+        549.92,
+        772.4,
+        654.4,
+        810.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "aadhaar_first_holder",
+      "value": "9642 3870 4866",
+      "normalized_value": "9642 3870 4866",
+      "bbox_px": [
+        481.04,
+        939.23,
+        610.15,
+        976.13
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "pan_first_holder",
+      "value": "DEBPS5662Z",
+      "normalized_value": "DEBPS5662Z",
+      "bbox_px": [
+        630.85,
+        1022.83,
+        757.29,
+        1065.73
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line1",
+      "value": "277/37 শিব মন্দির রোড",
+      "normalized_value": "277/37 শিব মন্দির রোড",
+      "bbox_px": [
+        269.98,
+        1124.56,
+        423.75,
+        1160.48
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line2",
+      "value": "পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101",
+      "normalized_value": "পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101",
+      "bbox_px": [
+        91.77,
+        1152.5,
+        343.62,
+        1194.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line1",
+      "value": "277/37 শিব মন্দির রোড",
+      "normalized_value": "277/37 শিব মন্দির রোড",
+      "bbox_px": [
+        220.1,
+        1174.83,
+        397.19,
+        1214.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line2",
+      "value": "পাত্রবাজার",
+      "normalized_value": "পাত্রবাজার",
+      "bbox_px": [
+        92.15,
+        1210.19,
+        166.17,
+        1245.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "telephone",
+      "value": "03472-262858",
+      "normalized_value": "03472-262858",
+      "bbox_px": [
+        462.38,
+        1265.96,
+        581.17,
+        1304.75
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "mobile",
+      "value": "8658148000",
+      "normalized_value": "8658148000",
+      "bbox_px": [
+        452.83,
+        1293.52,
+        569.0,
+        1335.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "biswanath.sen1965@gmail.com",
+      "normalized_value": "biswanath.sen1965@gmail.com",
+      "bbox_px": [
+        443.69,
+        1328.83,
+        681.06,
+        1362.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "kyc_id_proof",
+      "value": "আধার কার্ড",
+      "normalized_value": "আধার কার্ড",
+      "bbox_px": [
+        645.19,
+        1539.52,
+        730.73,
+        1578.06
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "kyc_address_proof",
+      "value": "বিদ্যুতের বিল",
+      "normalized_value": "বিদ্যুতের বিল",
+      "bbox_px": [
+        612.5,
+        1574.02,
+        718.15,
+        1614.52
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1242,
+      1804
+    ],
+    "dpi": 150,
+    "blocks": [
+      {
+        "bbox_px": [
+          95.04,
+          240.5,
+          215.38,
+          280.21
+        ],
+        "text": "পাত্রবাজার শাখা",
+        "key": "branch_name"
+      },
+      {
+        "bbox_px": [
+          95.02,
+          301.5,
+          159.71,
+          340.79
+        ],
+        "text": "কৃষ্ণনগর",
+        "key": "branch_city"
+      },
+      {
+        "bbox_px": [
+          223.31,
+          436.4,
+          353.5,
+          472.73
+        ],
+        "text": "বিশ্বনাথ কুমার সেন",
+        "key": "applicant_name"
+      },
+      {
+        "bbox_px": [
+          467.17,
+          527.27,
+          535.17,
+          565.31
+        ],
+        "text": "100000",
+        "key": "deposit_amount"
+      },
+      {
+        "bbox_px": [
+          743.46,
+          530.08,
+          804.83,
+          566.54
+        ],
+        "text": "এক লক্ষ",
+        "key": "amount_in_words"
+      },
+      {
+        "bbox_px": [
+          263.83,
+          559.62,
+          328.71,
+          600.81
+        ],
+        "text": "150345",
+        "key": "cheque_no"
+      },
+      {
+        "bbox_px": [
+          501.5,
+          561.81,
+          588.98,
+          595.1
+        ],
+        "text": "15/10/2026",
+        "key": "deposit_date"
+      },
+      {
+        "bbox_px": [
+          365.21,
+          643.12,
+          495.94,
+          681.63
+        ],
+        "text": "বিশ্বনাথ কুমার সেন",
+        "key": "first_holder_name"
+      },
+      {
+        "bbox_px": [
+          740.17,
+          671.62,
+          831.25,
+          709.35
+        ],
+        "text": "কালীপদ সেন",
+        "key": "first_holder_relation_name"
+      },
+      {
+        "bbox_px": [
+          201.21,
+          705.42,
+          220.56,
+          741.21
+        ],
+        "text": "10",
+        "key": "first_holder_dob_day"
+      },
+      {
+        "bbox_px": [
+          260.73,
+          703.75,
+          282.73,
+          741.96
+        ],
+        "text": "05",
+        "key": "first_holder_dob_month"
+      },
+      {
+        "bbox_px": [
+          346.71,
+          703.71,
+          387.02,
+          742.0
+        ],
+        "text": "1965",
+        "key": "first_holder_dob_year"
+      },
+      {
+        "bbox_px": [
+          549.92,
+          772.4,
+          654.4,
+          810.81
+        ],
+        "text": "রুমা রানী সেন",
+        "key": "second_holder_name"
+      },
+      {
+        "bbox_px": [
+          481.04,
+          939.23,
+          610.15,
+          976.13
+        ],
+        "text": "9642 3870 4866",
+        "key": "aadhaar_first_holder"
+      },
+      {
+        "bbox_px": [
+          630.85,
+          1022.83,
+          757.29,
+          1065.73
+        ],
+        "text": "DEBPS5662Z",
+        "key": "pan_first_holder"
+      },
+      {
+        "bbox_px": [
+          269.98,
+          1124.56,
+          423.75,
+          1160.48
+        ],
+        "text": "277/37 শিব মন্দির রোড",
+        "key": "present_address_line1"
+      },
+      {
+        "bbox_px": [
+          91.77,
+          1152.5,
+          343.62,
+          1194.12
+        ],
+        "text": "পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101",
+        "key": "present_address_line2"
+      },
+      {
+        "bbox_px": [
+          220.1,
+          1174.83,
+          397.19,
+          1214.65
+        ],
+        "text": "277/37 শিব মন্দির রোড",
+        "key": "permanent_address_line1"
+      },
+      {
+        "bbox_px": [
+          92.15,
+          1210.19,
+          166.17,
+          1245.81
+        ],
+        "text": "পাত্রবাজার",
+        "key": "permanent_address_line2"
+      },
+      {
+        "bbox_px": [
+          462.38,
+          1265.96,
+          581.17,
+          1304.75
+        ],
+        "text": "03472-262858",
+        "key": "telephone"
+      },
+      {
+        "bbox_px": [
+          452.83,
+          1293.52,
+          569.0,
+          1335.65
+        ],
+        "text": "8658148000",
+        "key": "mobile"
+      },
+      {
+        "bbox_px": [
+          443.69,
+          1328.83,
+          681.06,
+          1362.46
+        ],
+        "text": "biswanath.sen1965@gmail.com",
+        "key": "email"
+      },
+      {
+        "bbox_px": [
+          645.19,
+          1539.52,
+          730.73,
+          1578.06
+        ],
+        "text": "আধার কার্ড",
+        "key": "kyc_id_proof"
+      },
+      {
+        "bbox_px": [
+          612.5,
+          1574.02,
+          718.15,
+          1614.52
+        ],
+        "text": "বিদ্যুতের বিল",
+        "key": "kyc_address_proof"
+      }
+    ],
+    "tables": [],
+    "columns": 1
+  },
+  "dataset": {
+    "page_id": "indian_languages__bengali_01__p1",
+    "pack": "indian_languages",
+    "document": "bengali_01",
+    "family": "indic_form",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1242,
+      1804
+    ]
+  },
+  "gt_doclang_xml": "<doclang version=\"0.9\">\n  <head>\n    <default_resolution width=\"1242\" height=\"1804\"/>\n  </head>\n  <field_region>\n    <location value=\"92\"/>\n    <location value=\"240\"/>\n    <location value=\"831\"/>\n    <location value=\"1615\"/>\n    <field_item>\n      <key>branch_name</key>\n      <value>\n        <location value=\"95\"/>\n        <location value=\"240\"/>\n        <location value=\"215\"/>\n        <location value=\"280\"/>\n        পাত্রবাজার শাখা\n      </value>\n    </field_item>\n    <field_item>\n      <key>branch_city</key>\n      <value>\n        <location value=\"95\"/>\n        <location value=\"302\"/>\n        <location value=\"160\"/>\n        <location value=\"341\"/>\n        কৃষ্ণনগর\n      </value>\n    </field_item>\n    <field_item>\n      <key>applicant_name</key>\n      <value>\n        <location value=\"223\"/>\n        <location value=\"436\"/>\n        <location value=\"354\"/>\n        <location value=\"473\"/>\n        বিশ্বনাথ কুমার সেন\n      </value>\n    </field_item>\n    <field_item>\n      <key>deposit_amount</key>\n      <value>\n        <location value=\"467\"/>\n        <location value=\"527\"/>\n        <location value=\"535\"/>\n        <location value=\"565\"/>\n        100000\n      </value>\n    </field_item>\n    <field_item>\n      <key>amount_in_words</key>\n      <value>\n        <location value=\"743\"/>\n        <location value=\"530\"/>\n        <location value=\"805\"/>\n        <location value=\"567\"/>\n        এক লক্ষ\n      </value>\n    </field_item>\n    <field_item>\n      <key>cheque_no</key>\n      <value>\n        <location value=\"264\"/>\n        <location value=\"560\"/>\n        <location value=\"329\"/>\n        <location value=\"601\"/>\n        150345\n      </value>\n    </field_item>\n    <field_item>\n      <key>deposit_date</key>\n      <value>\n        <location value=\"502\"/>\n        <location value=\"562\"/>\n        <location value=\"589\"/>\n        <location value=\"595\"/>\n        15/10/2026\n      </value>\n    </field_item>\n    <field_item>\n      <key>first_holder_name</key>\n      <value>\n        <location value=\"365\"/>\n        <location value=\"643\"/>\n        <location value=\"496\"/>\n        <location value=\"682\"/>\n        বিশ্বনাথ কুমার সেন\n      </value>\n    </field_item>\n    <field_item>\n      <key>first_holder_relation_name</key>\n      <value>\n        <location value=\"740\"/>\n        <location value=\"672\"/>\n        <location value=\"831\"/>\n        <location value=\"709\"/>\n        কালীপদ সেন\n      </value>\n    </field_item>\n    <field_item>\n      <key>first_holder_dob_day</key>\n      <value>\n        <location value=\"201\"/>\n        <location value=\"705\"/>\n        <location value=\"221\"/>\n        <location value=\"741\"/>\n        10\n      </value>\n    </field_item>\n    <field_item>\n      <key>first_holder_dob_month</key>\n      <value>\n        <location value=\"261\"/>\n        <location value=\"704\"/>\n        <location value=\"283\"/>\n        <location value=\"742\"/>\n        05\n      </value>\n    </field_item>\n    <field_item>\n      <key>first_holder_dob_year</key>\n      <value>\n        <location value=\"347\"/>\n        <location value=\"704\"/>\n        <location value=\"387\"/>\n        <location value=\"742\"/>\n        1965\n      </value>\n    </field_item>\n    <field_item>\n      <key>second_holder_name</key>\n      <value>\n        <location value=\"550\"/>\n        <location value=\"772\"/>\n        <location value=\"654\"/>\n        <location value=\"811\"/>\n        রুমা রানী সেন\n      </value>\n    </field_item>\n    <field_item>\n      <key>aadhaar_first_holder</key>\n      <value>\n        <location value=\"481\"/>\n        <location value=\"939\"/>\n        <location value=\"610\"/>\n        <location value=\"976\"/>\n        9642 3870 4866\n      </value>\n    </field_item>\n    <field_item>\n      <key>pan_first_holder</key>\n      <value>\n        <location value=\"631\"/>\n        <location value=\"1023\"/>\n        <location value=\"757\"/>\n        <location value=\"1066\"/>\n        DEBPS5662Z\n      </value>\n    </field_item>\n    <field_item>\n      <key>present_address_line1</key>\n      <value>\n        <location value=\"270\"/>\n        <location value=\"1125\"/>\n        <location value=\"424\"/>\n        <location value=\"1160\"/>\n        277/37 শিব মন্দির রোড\n      </value>\n    </field_item>\n    <field_item>\n      <key>present_address_line2</key>\n      <value>\n        <location value=\"92\"/>\n        <location value=\"1152\"/>\n        <location value=\"344\"/>\n        <location value=\"1194\"/>\n        পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101\n      </value>\n    </field_item>\n    <field_item>\n      <key>permanent_address_line1</key>\n      <value>\n        <location value=\"220\"/>\n        <location value=\"1175\"/>\n        <location value=\"397\"/>\n        <location value=\"1215\"/>\n        277/37 শিব মন্দির রোড\n      </value>\n    </field_item>\n    <field_item>\n      <key>permanent_address_line2</key>\n      <value>\n        <location value=\"92\"/>\n        <location value=\"1210\"/>\n        <location value=\"166\"/>\n        <location value=\"1246\"/>\n        পাত্রবাজার\n      </value>\n    </field_item>\n    <field_item>\n      <key>telephone</key>\n      <value>\n        <location value=\"462\"/>\n        <location value=\"1266\"/>\n        <location value=\"581\"/>\n        <location value=\"1305\"/>\n        03472-262858\n      </value>\n    </field_item>\n    <field_item>\n      <key>mobile</key>\n      <value>\n        <location value=\"453\"/>\n        <location value=\"1294\"/>\n        <location value=\"569\"/>\n        <location value=\"1336\"/>\n        8658148000\n      </value>\n    </field_item>\n    <field_item>\n      <key>email</key>\n      <value>\n        <location value=\"444\"/>\n        <location value=\"1329\"/>\n        <location value=\"681\"/>\n        <location value=\"1362\"/>\n        biswanath.sen1965@gmail.com\n      </value>\n    </field_item>\n    <field_item>\n      <key>kyc_id_proof</key>\n      <value>\n        <location value=\"645\"/>\n        <location value=\"1540\"/>\n        <location value=\"731\"/>\n        <location value=\"1578\"/>\n        আধার কার্ড\n      </value>\n    </field_item>\n    <field_item>\n      <key>kyc_address_proof</key>\n      <value>\n        <location value=\"612\"/>\n        <location value=\"1574\"/>\n        <location value=\"718\"/>\n        <location value=\"1615\"/>\n        বিদ্যুতের বিল\n      </value>\n    </field_item>\n  </field_region>\n</doclang>"
+}

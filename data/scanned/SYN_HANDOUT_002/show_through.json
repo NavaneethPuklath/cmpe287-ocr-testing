@@ -1,0 +1,73 @@
+{
+  "source_master_id": "SYN_HANDOUT_002",
+  "condition": "show_through",
+  "random_seed": 3507318217,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "opacity": 0.2764,
+    "blur_sigma": 1.32581,
+    "back_source": "self_shift_736px"
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 243",
+      "normalized_value": "CMPE 243",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "09/16/2026",
+      "normalized_value": "09/16/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Avery Whitfield",
+      "normalized_value": "Dr. Avery Whitfield",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 130",
+      "normalized_value": "ENG 130",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

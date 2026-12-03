@@ -1,0 +1,88 @@
+{
+  "scenario": "Closing balance altered on the scanned copy: high text accuracy but important field wrong",
+  "test_case": {
+    "test_case_id": "TC__SYN_BANK_001__tampered_field",
+    "category": "field_validation",
+    "document_type": "bank_statement",
+    "language": "english",
+    "condition": "tampered_field",
+    "file_type": "png",
+    "expected_master_id": "SYN_BANK_001",
+    "expected_result": "FAIL"
+  },
+  "result": {
+    "test_id": "TC__SYN_BANK_001__tampered_field",
+    "master_id": "SYN_BANK_001",
+    "condition": "tampered_field",
+    "detected_condition": "clean",
+    "match_score": 1.0,
+    "match_status": "MATCHED",
+    "confidence_level": "HIGH",
+    "matched_master_id": "SYN_BANK_001",
+    "character_accuracy": 0.9928,
+    "word_accuracy": 0.9828,
+    "character_error_rate": 0.0072,
+    "word_error_rate": 0.0172,
+    "field_accuracy": 0.8,
+    "missing_words": 0,
+    "incorrect_words": 2,
+    "extra_words": 0,
+    "reading_order_accuracy": 1.0,
+    "important_fields_failed": [
+      "closing_balance"
+    ],
+    "processing_time_ms": 177.6,
+    "status": "FAIL",
+    "status_display": "FAIL (MOCK_MODE)",
+    "decision_rule": "R5",
+    "decision_reason": "Important field(s) incorrect: closing_balance",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 1.0,
+      "signals": {
+        "text": 1.0,
+        "visual": 1.0,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.7062,
+      "signals": {
+        "text": 0.278,
+        "visual": 0.9834,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_MAGAZINE_001",
+      "score": 0.1582,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0745,
+        "layout": 0.1793,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": [
+    {
+      "key": "closing_balance",
+      "expected": "$4,800.95",
+      "found": "$5700.00",
+      "cer": 0.5556,
+      "exact_match": false,
+      "important": true,
+      "located": false,
+      "distance": 5,
+      "ref_len": 9,
+      "match_rule": "mismatch"
+    }
+  ]
+}

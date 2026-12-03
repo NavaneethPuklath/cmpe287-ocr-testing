@@ -1,0 +1,124 @@
+{
+  "source_master_id": "SYN_HIEN_002",
+  "condition": "wrinkled",
+  "random_seed": 4241738365,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 980.31777,
+        "cy": 516.61704,
+        "theta": 0.11773,
+        "width": 18.76792,
+        "depth": 0.05728,
+        "displacement": 0.46693
+      },
+      {
+        "cx": 1042.04893,
+        "cy": 281.88599,
+        "theta": 1.57226,
+        "width": 29.13637,
+        "depth": 0.06294,
+        "displacement": 0.82844
+      },
+      {
+        "cx": 272.42633,
+        "cy": 1188.22928,
+        "theta": 2.15976,
+        "width": 23.35172,
+        "depth": 0.11206,
+        "displacement": 1.16068
+      },
+      {
+        "cx": 1010.46615,
+        "cy": 568.77635,
+        "theta": 0.03102,
+        "width": 20.87578,
+        "depth": 0.05717,
+        "displacement": 0.86706
+      },
+      {
+        "cx": 192.80506,
+        "cy": 415.57419,
+        "theta": 0.79073,
+        "width": 11.30448,
+        "depth": 0.08815,
+        "displacement": 0.62199
+      },
+      {
+        "cx": 698.50921,
+        "cy": 393.79334,
+        "theta": 1.32736,
+        "width": 22.85326,
+        "depth": 0.10365,
+        "displacement": 0.81343
+      },
+      {
+        "cx": 150.97899,
+        "cy": 735.76427,
+        "theta": 3.10544,
+        "width": 22.47959,
+        "depth": 0.05477,
+        "displacement": 0.898
+      },
+      {
+        "cx": 460.41245,
+        "cy": 1564.00045,
+        "theta": 1.53193,
+        "width": 10.96871,
+        "depth": 0.06508,
+        "displacement": 1.07546
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "hindi",
+  "script": "Devanagari",
+  "fields": [
+    {
+      "key": "reference_number",
+      "value": "REF/2026/2120",
+      "normalized_value": "REF/2026/2120",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "notice_date",
+      "value": "23/02/2026",
+      "normalized_value": "23/02/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount",
+      "value": "₹ 12,374.00",
+      "normalized_value": "₹ 12,374.00",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

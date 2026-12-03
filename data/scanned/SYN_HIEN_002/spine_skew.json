@@ -1,0 +1,62 @@
+{
+  "source_master_id": "SYN_HIEN_002",
+  "condition": "spine_skew",
+  "random_seed": 2599347561,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "spine_side": "right",
+    "curl_width_px": 359.55,
+    "bend_px": 22.49953,
+    "shadow_strength": 0.52,
+    "rotation_deg": -3.65737
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "hindi",
+  "script": "Devanagari",
+  "fields": [
+    {
+      "key": "reference_number",
+      "value": "REF/2026/2120",
+      "normalized_value": "REF/2026/2120",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "notice_date",
+      "value": "23/02/2026",
+      "normalized_value": "23/02/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount",
+      "value": "₹ 12,374.00",
+      "normalized_value": "₹ 12,374.00",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

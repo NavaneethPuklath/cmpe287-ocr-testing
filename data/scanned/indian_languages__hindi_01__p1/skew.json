@@ -1,0 +1,351 @@
+{
+  "source_master_id": "indian_languages__hindi_01__p1",
+  "condition": "skew",
+  "origin": "dataset",
+  "random_seed": 55921230,
+  "augmentation_parameters": {
+    "angle_deg": -3.638,
+    "seed": 55921230
+  },
+  "language": "hindi",
+  "script": "Devanagari",
+  "fields": [
+    {
+      "key": "office_name",
+      "value": "थाटीपुर शाखा",
+      "normalized_value": "थाटीपुर शाखा",
+      "bbox_px": [
+        319.78,
+        263.64,
+        436.58,
+        308.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "office_city",
+      "value": "ग्वालियर",
+      "normalized_value": "ग्वालियर",
+      "bbox_px": [
+        313.63,
+        288.96,
+        387.49,
+        329.56
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "applicant_name",
+      "value": "प्रीति कुमारी शर्मा",
+      "normalized_value": "प्रीति कुमारी शर्मा",
+      "bbox_px": [
+        329.77,
+        445.33,
+        495.68,
+        498.83
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "scheme_name",
+      "value": "सुकन्या समृद्धि खाता योजना",
+      "normalized_value": "सुकन्या समृद्धि खाता योजना",
+      "bbox_px": [
+        278.2,
+        467.24,
+        534.11,
+        527.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_amount",
+      "value": "100000",
+      "normalized_value": "100000",
+      "bbox_px": [
+        328.96,
+        535.51,
+        398.13,
+        578.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_in_words",
+      "value": "एक लाख",
+      "normalized_value": "एक लाख",
+      "bbox_px": [
+        736.5,
+        562.09,
+        817.13,
+        602.26
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "cheque_dd_no",
+      "value": "350128",
+      "normalized_value": "350128",
+      "bbox_px": [
+        806.08,
+        596.03,
+        881.46,
+        638.63
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_date",
+      "value": "04/09/2026",
+      "normalized_value": "04/09/2026",
+      "bbox_px": [
+        358.05,
+        594.75,
+        477.53,
+        642.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "depositor_name",
+      "value": "वैष्णवी शर्मा",
+      "normalized_value": "वैष्णवी शर्मा",
+      "bbox_px": [
+        413.92,
+        657.08,
+        520.1,
+        701.89
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "depositor_dob",
+      "value": "29/06/2018",
+      "normalized_value": "29/06/2018",
+      "bbox_px": [
+        527.47,
+        689.01,
+        651.08,
+        737.91
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "guardian_name",
+      "value": "प्रीति कुमारी शर्मा",
+      "normalized_value": "प्रीति कुमारी शर्मा",
+      "bbox_px": [
+        552.92,
+        756.07,
+        718.46,
+        808.23
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "guardian_dob",
+      "value": "11/08/1996",
+      "normalized_value": "11/08/1996",
+      "bbox_px": [
+        376.31,
+        771.11,
+        486.9,
+        820.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "guardian_aadhaar",
+      "value": "8779 9510 0065",
+      "normalized_value": "8779 9510 0065",
+      "bbox_px": [
+        465.23,
+        808.58,
+        625.96,
+        857.83
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "guardian_pan",
+      "value": "LPMPS6541S",
+      "normalized_value": "LPMPS6541S",
+      "bbox_px": [
+        564.61,
+        846.4,
+        694.8,
+        893.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line1",
+      "value": "प्लॉट नं. 213 हनुमान मंदिर वाली गली",
+      "normalized_value": "प्लॉट नं. 213 हनुमान मंदिर वाली गली",
+      "bbox_px": [
+        269.53,
+        885.84,
+        614.02,
+        945.88
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line2",
+      "value": "मुरार ग्वालियर - 474006",
+      "normalized_value": "मुरार ग्वालियर - 474006",
+      "bbox_px": [
+        269.82,
+        902.96,
+        517.54,
+        959.38
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line1",
+      "value": "मकान नं. 180 अशोक विहार",
+      "normalized_value": "मकान नं. 180 अशोक विहार",
+      "bbox_px": [
+        192.77,
+        947.26,
+        463.81,
+        1010.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line2",
+      "value": "पचमढ़ी जिला नर्मदापुरम",
+      "normalized_value": "पचमढ़ी जिला नर्मदापुरम",
+      "bbox_px": [
+        188.05,
+        1025.99,
+        408.03,
+        1081.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "telephone",
+      "value": "0751-2879908",
+      "normalized_value": "0751-2879908",
+      "bbox_px": [
+        767.75,
+        1149.04,
+        910.75,
+        1196.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "mobile",
+      "value": "6438601906",
+      "normalized_value": "6438601906",
+      "bbox_px": [
+        828.51,
+        1178.29,
+        960.81,
+        1226.82
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "preetisharma59@gmail.com",
+      "normalized_value": "preetisharma59@gmail.com",
+      "bbox_px": [
+        868.36,
+        1222.3,
+        1086.09,
+        1268.67
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "birth_cert_no",
+      "value": "B/2018/96350",
+      "normalized_value": "B/2018/96350",
+      "bbox_px": [
+        437.17,
+        1327.28,
+        579.95,
+        1374.04
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "cert_issue_date",
+      "value": "04/10/2018",
+      "normalized_value": "04/10/2018",
+      "bbox_px": [
+        475.57,
+        1358.55,
+        578.57,
+        1402.32
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "issuing_authority",
+      "value": "जन्म एवं मृत्यु पंजीकरण कार्यालय ग्वालियर",
+      "normalized_value": "जन्म एवं मृत्यु पंजीकरण कार्यालय ग्वालियर",
+      "bbox_px": [
+        531.77,
+        1385.23,
+        946.55,
+        1454.17
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "id_proof",
+      "value": "पासपोर्ट",
+      "normalized_value": "पासपोर्ट",
+      "bbox_px": [
+        697.33,
+        1444.05,
+        773.28,
+        1488.93
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "indian_languages__hindi_01__p1",
+    "pack": "indian_languages",
+    "document": "hindi_01",
+    "family": "indic_form",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1275,
+      1701
+    ]
+  }
+}

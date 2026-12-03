@@ -1,0 +1,73 @@
+{
+  "scenario": "Bilingual Hindi/English notice (Devanagari + Latin)",
+  "test_case": {
+    "test_case_id": "TC__SYN_HIEN_001__clean",
+    "category": "positive",
+    "document_type": "hindi_english",
+    "language": "hindi",
+    "condition": "clean",
+    "file_type": "png",
+    "expected_master_id": "SYN_HIEN_001",
+    "expected_result": "PASS|WARNING"
+  },
+  "result": {
+    "test_id": "TC__SYN_HIEN_001__clean",
+    "master_id": "SYN_HIEN_001",
+    "condition": "clean",
+    "detected_condition": "blur",
+    "match_score": 1.0,
+    "match_status": "MATCHED",
+    "confidence_level": "HIGH",
+    "matched_master_id": "SYN_HIEN_001",
+    "character_accuracy": 0.9977,
+    "word_accuracy": 0.9875,
+    "character_error_rate": 0.0023,
+    "word_error_rate": 0.0125,
+    "field_accuracy": 1.0,
+    "missing_words": 0,
+    "incorrect_words": 1,
+    "extra_words": 0,
+    "reading_order_accuracy": 1.0,
+    "important_fields_failed": [],
+    "processing_time_ms": 168.3,
+    "status": "PASS",
+    "status_display": "PASS (MOCK_MODE)",
+    "decision_rule": "R8",
+    "decision_reason": "Correct master matched and OCR accuracy 99.8% >= 95%",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "SYN_HIEN_001",
+      "score": 1.0,
+      "signals": {
+        "text": 1.0,
+        "visual": 1.0,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_HIEN_002",
+      "score": 0.3539,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.3716,
+        "layout": 0.7118,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_HANDOUT_001",
+      "score": 0.1706,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0799,
+        "layout": 0.2331,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": []
+}

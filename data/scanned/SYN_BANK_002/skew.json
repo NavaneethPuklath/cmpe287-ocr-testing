@@ -1,0 +1,84 @@
+{
+  "source_master_id": "SYN_BANK_002",
+  "condition": "skew",
+  "random_seed": 3461111395,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "angle_deg": 3.51088
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "customer_name",
+      "value": "Marcus Tanaka",
+      "normalized_value": "Marcus Tanaka",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "8860-1829-9453",
+      "normalized_value": "8860-1829-9453",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "03/27/2026",
+      "normalized_value": "03/27/2026",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$6,082.13",
+      "normalized_value": "$6,082.13",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_due",
+      "value": "$139.18",
+      "normalized_value": "$139.18",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

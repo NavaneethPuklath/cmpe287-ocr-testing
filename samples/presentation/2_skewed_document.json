@@ -1,0 +1,73 @@
+{
+  "scenario": "Dataset bank statement rotated 2-5 deg",
+  "test_case": {
+    "test_case_id": "TC__banking__checking_statement__p1__skew",
+    "category": "positive",
+    "document_type": "bank_statement",
+    "language": "english",
+    "condition": "skew",
+    "file_type": "png",
+    "expected_master_id": "banking__checking_statement__p1",
+    "expected_result": "PASS|WARNING"
+  },
+  "result": {
+    "test_id": "TC__banking__checking_statement__p1__skew",
+    "master_id": "banking__checking_statement__p1",
+    "condition": "skew",
+    "detected_condition": "skew",
+    "match_score": 0.985,
+    "match_status": "MATCHED",
+    "confidence_level": "HIGH",
+    "matched_master_id": "banking__checking_statement__p1",
+    "character_accuracy": 1.0,
+    "word_accuracy": 1.0,
+    "character_error_rate": 0.0,
+    "word_error_rate": 0.0,
+    "field_accuracy": 1.0,
+    "missing_words": 0,
+    "incorrect_words": 0,
+    "extra_words": 0,
+    "reading_order_accuracy": 0.8901,
+    "important_fields_failed": [],
+    "processing_time_ms": 210.2,
+    "status": "PASS",
+    "status_display": "PASS (MOCK_MODE)",
+    "decision_rule": "R8",
+    "decision_reason": "Correct master matched and OCR accuracy 100.0% >= 95%",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "banking__checking_statement__p1",
+      "score": 0.985,
+      "signals": {
+        "text": 1.0,
+        "visual": 1.0,
+        "layout": 0.9249,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 0.1,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.1,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": []
+}

@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "banking__checking_statement__p1",
+    "diagnostics__lab_report__p1",
+    "indian_languages__bengali_01__p1",
+    "indian_languages__hindi_01__p1",
+    "insurance__cms1500_claim__p1",
+    "insurance__explanation_of_benefits__p1",
+    "insurance__itemized_invoice__p1",
+    "us_kyc__driving_license__p1"
+  ],
+  "splits": [
+    "synthetic"
+  ],
+  "conditions": []
+}

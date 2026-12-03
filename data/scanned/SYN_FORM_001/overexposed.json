@@ -1,0 +1,10 @@
+{
+  "source_master_id": "SYN_FORM_001",
+  "condition": "overexposed",
+  "origin": "special",
+  "random_seed": null,
+  "augmentation_parameters": {
+    "ink_retained": 0.04
+  },
+  "note": "Scanner lamp over-exposure: almost no ink left. OCR is expected to return no text."
+}

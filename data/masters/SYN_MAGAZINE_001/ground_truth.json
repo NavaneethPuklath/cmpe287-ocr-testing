@@ -1,0 +1,154 @@
+{
+  "master_id": "SYN_MAGAZINE_001",
+  "document_name": "Magazine - The Quiet Return of Paper",
+  "document_type": "two_column_magazine",
+  "language": "english",
+  "script": "Latin",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "The Quiet Return of Paper\n\nIssue: 12/20/2026\nBy: Marcus Brooks\n\nFor a decade, offices promised to abandon paper. Yet printers still hum in nearly every building, and filing cabinets remain stubbornly full.\n\nArchivists say the problem is not printing but retrieval. A scanned page that cannot be searched is little better than a photograph of a page.\n\nThat is why recognition quality matters. When a statement balance or a policy number is misread, the error travels silently into every system downstream.\n\nResearchers now test recognition engines the way engineers test bridges: they apply stress, measure the damage, and publish the limits.\n\nBlur, skew, faded toner and shadows from a book spine are the usual suspects. Each one removes a little of the signal that software depends on.\n\nThe most useful benchmarks pair every degraded page with a clean original, so that every error can be traced back to its cause.",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "12/20/2026",
+      "normalized_value": "12/20/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Marcus Brooks",
+      "normalized_value": "Marcus Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 2,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "The Quiet Return of Paper",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          253.5
+        ],
+        "text": "Issue: 12/20/2026\nBy: Marcus Brooks",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          274.4,
+          614.6,
+          402.3
+        ],
+        "text": "For a decade, offices promised to abandon paper. Yet printers still hum in nearly every building, and filing cabinets remain stubbornly full.",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          423.1,
+          614.6,
+          551.0
+        ],
+        "text": "Archivists say the problem is not printing but retrieval. A scanned page that cannot be searched is little better than a photograph of a page.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          571.9,
+          614.6,
+          699.8
+        ],
+        "text": "That is why recognition quality matters. When a statement balance or a policy number is misread, the error travels silently into every system downstream.",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          274.4,
+          1162.5,
+          371.4
+        ],
+        "text": "Researchers now test recognition engines the way engineers test bridges: they apply stress, measure the damage, and publish the limits.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          392.2,
+          1162.5,
+          520.1
+        ],
+        "text": "Blur, skew, faded toner and shadows from a book spine are the usual suspects. Each one removes a little of the signal that software depends on.",
+        "reading_order": 6
+      },
+      {
+        "order": 7,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          540.9,
+          1162.5,
+          637.9
+        ],
+        "text": "The most useful benchmarks pair every degraded page with a clean original, so that every error can be traced back to its cause.",
+        "reading_order": 7
+      }
+    ],
+    "tables": []
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "scenario": "Same statement photographed in low light",
+  "test_case": {
+    "test_case_id": "TC__banking__checking_statement__p1__low_light",
+    "category": "positive",
+    "document_type": "bank_statement",
+    "language": "english",
+    "condition": "low_light",
+    "file_type": "jpg",
+    "expected_master_id": "banking__checking_statement__p1",
+    "expected_result": "PASS|WARNING"
+  },
+  "result": {
+    "test_id": "TC__banking__checking_statement__p1__low_light",
+    "master_id": "banking__checking_statement__p1",
+    "condition": "low_light",
+    "detected_condition": "low_light",
+    "match_score": 0.8998,
+    "match_status": "REVIEW_REQUIRED",
+    "confidence_level": "MEDIUM",
+    "matched_master_id": "banking__checking_statement__p1",
+    "character_accuracy": 0.8663,
+    "word_accuracy": 0.4156,
+    "character_error_rate": 0.1337,
+    "word_error_rate": 0.5844,
+    "field_accuracy": 0.3182,
+    "missing_words": 2,
+    "incorrect_words": 43,
+    "extra_words": 0,
+    "reading_order_accuracy": 0.8738,
+    "important_fields_failed": [
+      "account_number",
+      "opening_balance",
+      "total_credits",
+      "total_debits",
+      "closing_balance",
+      "average_daily_balance",
+      "transactions.01.date",
+      "transactions.01.amount",
+      "transactions.01.balance",
+      "transactions.02.amount",
+      "transactions.03.amount",
+      "transactions.03.balance",
+      "transactions.04.date",
+      "transactions.04.amount",
+      "transactions.05.balance",
+      "transactions.06.amount",
+      "transactions.06.balance",
+      "transactions.07.balance",
+      "transactions.08.balance"
+    ],
+    "processing_time_ms": 250.7,
+    "status": "FAIL",
+    "status_display": "FAIL (MOCK_MODE)",
+    "decision_rule": "R5",
+    "decision_reason": "Important field(s) incorrect: account_number, opening_balance, total_credits, total_debits, closing_balance, average_daily_balance, transactions.01.date, transactions.01.amount, transactions.01.balance, transactions.02.amount, transactions.03.amount, transactions.03.balance, transactions.04.date, transactions.04.amount, transactions.05.balance, transactions.06.amount, transactions.06.balance, transactions.07.balance, transactions.08.balance",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "NOT_MET",
+  "top_candidates": [
+    {
+      "master_id": "banking__checking_statement__p1",
+      "score": 0.8998,
+      "signals": {
+        "text": 0.7496,
+        "visual": 1.0,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 0.1,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.1,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": [
+    {
+      "key": "address_line1",
+      "expected": "742 EVERGREEN, APT 3B",
+      "found": "742 eereen apt 3b",
+      "cer": 0.15,
+      "exact_match": false,
+      "important": false,
+      "located": true,
+      "distance": 3,
+      "ref_len": 20,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "address_city_state_zip",
+      "expected": "LOS ANGELES, CA 90026",
+      "found": "los angeles ca 9o26",
+      "cer": 0.1,
+      "exact_match": false,
+      "important": false,
+      "located": true,
+      "distance": 2,
+      "ref_len": 20,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "account_number",
+      "expected": "0005829012417",
+      "found": "0o58290217",
+      "cer": 0.3077,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 4,
+      "ref_len": 13,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "statement_period",
+      "expected": "12/01/2025 - 12/31/2025",
+      "found": "l2/01/2o25 12/31/2025",
+      "cer": 0.0952,
+      "exact_match": false,
+      "important": false,
+      "located": true,
+      "distance": 2,
+      "ref_len": 21,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "opening_balance",
+      "expected": "$10,425.16",
+      "found": "10,42s.16",
+      "cer": 0.2,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 2,
+      "ref_len": 10,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "total_credits",
+      "expected": "$6,925.40",
+      "found": "$6,92s.40",
+      "cer": 0.1111,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 1,
+      "ref_len": 9,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "total_debits",
+      "expected": "$3,407.40",
+      "found": "$'3.407.40",
+      "cer": 0.2222,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 2,
+      "ref_len": 9,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "closing_balance",
+      "expected": "$13,943.16",
+      "found": "$13,43.16",
+      "cer": 0.1,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 1,
+      "ref_len": 10,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "average_daily_balance",
+      "expected": "$9,600.13",
+      "found": "$9,600.3",
+      "cer": 0.1111,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 1,
+      "ref_len": 9,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "transactions.01.date",
+      "expected": "12/01",
+      "found": "2/01",
+      "cer": 0.2,
+      "exact_match": false,
+      "important": true,
+      "located": true,
+      "distance": 1,
+      "ref_len": 5,
+      "match_rule": "mismatch"
+    }
+  ]
+}

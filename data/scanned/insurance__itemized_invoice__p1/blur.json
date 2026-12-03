@@ -1,0 +1,338 @@
+{
+  "source_master_id": "insurance__itemized_invoice__p1",
+  "condition": "blur",
+  "origin": "dataset",
+  "random_seed": 725325518,
+  "augmentation_parameters": {
+    "sigma_px": 2.015,
+    "seed": 725325518
+  },
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "provider_name",
+      "value": "ALDER CREEK MEDICAL GROUP",
+      "normalized_value": "ALDER CREEK MEDICAL GROUP",
+      "bbox_px": [
+        95.83,
+        398.83,
+        362.5,
+        421.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "clinician",
+      "value": "LENA PARK MD",
+      "normalized_value": "LENA PARK MD",
+      "bbox_px": [
+        95.83,
+        423.59,
+        235.45,
+        449.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_name",
+      "value": "AVERY MORGAN",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        470.83,
+        396.51,
+        623.98,
+        422.27
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        470.83,
+        425.83,
+        726.48,
+        448.73
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_city_state_zip",
+      "value": "AUSTIN, TX 78731",
+      "normalized_value": "AUSTIN, TX 78731",
+      "bbox_px": [
+        470.83,
+        450.68,
+        631.31,
+        476.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "CHP0842719",
+      "normalized_value": "CHP0842719",
+      "bbox_px": [
+        470.83,
+        480.44,
+        583.33,
+        503.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_account",
+      "value": "PT-04217",
+      "normalized_value": "PT-04217",
+      "bbox_px": [
+        470.83,
+        507.53,
+        560.83,
+        530.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "invoice_number",
+      "value": "MI-260416-04217",
+      "normalized_value": "MI-260416-04217",
+      "bbox_px": [
+        875.0,
+        397.11,
+        1043.75,
+        420.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "invoice_date",
+      "value": "Invoice date: 04/16/2026",
+      "normalized_value": "2026-04-16",
+      "bbox_px": [
+        875.0,
+        438.18,
+        1080.35,
+        463.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "service_date",
+      "value": "Service date: 04/15/2026",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        875.0,
+        477.76,
+        1083.46,
+        503.52
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "claim_id",
+      "value": "Claim reference: CLM-260415-04217",
+      "normalized_value": "CLM-260415-04217",
+      "bbox_px": [
+        104.17,
+        567.94,
+        475.42,
+        591.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.service",
+      "value": "99213  Established patient office visit",
+      "normalized_value": "99213  Established patient office visit",
+      "bbox_px": [
+        114.58,
+        682.82,
+        409.37,
+        707.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.rate",
+      "value": "$250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        780.15,
+        681.93,
+        847.92,
+        707.69
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.charge",
+      "value": "$250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        1078.07,
+        681.93,
+        1145.83,
+        707.69
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.service",
+      "value": "85025  CBC with automated differential",
+      "normalized_value": "85025  CBC with automated differential",
+      "bbox_px": [
+        114.58,
+        734.91,
+        426.28,
+        759.52
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.rate",
+      "value": "$100.00",
+      "normalized_value": "100.00",
+      "bbox_px": [
+        780.15,
+        734.01,
+        847.92,
+        759.77
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.charge",
+      "value": "$100.00",
+      "normalized_value": "100.00",
+      "bbox_px": [
+        1078.07,
+        734.01,
+        1145.83,
+        759.77
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.service",
+      "value": "80053  Comprehensive metabolic panel",
+      "normalized_value": "80053  Comprehensive metabolic panel",
+      "bbox_px": [
+        114.58,
+        786.99,
+        430.26,
+        811.61
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.rate",
+      "value": "$250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        780.15,
+        786.09,
+        847.92,
+        811.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.charge",
+      "value": "$250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        1078.07,
+        786.09,
+        1145.83,
+        811.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "diagnosis",
+      "value": "Diagnosis: R53.83 - Other fatigue",
+      "normalized_value": "R53.83",
+      "bbox_px": [
+        118.75,
+        873.59,
+        397.0,
+        899.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "total_charge",
+      "value": "$600.00",
+      "normalized_value": "600.00",
+      "bbox_px": [
+        1070.54,
+        944.38,
+        1145.83,
+        973.06
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_deposit",
+      "value": "$30.00",
+      "normalized_value": "30.00",
+      "bbox_px": [
+        1082.12,
+        994.38,
+        1145.83,
+        1023.06
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "pending_amount",
+      "value": "$570.00",
+      "normalized_value": "570.00",
+      "bbox_px": [
+        1070.54,
+        1044.38,
+        1145.83,
+        1073.06
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "insurance__itemized_invoice__p1",
+    "pack": "insurance",
+    "document": "itemized_invoice",
+    "family": "invoice",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1275,
+      1701
+    ]
+  }
+}

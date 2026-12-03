@@ -1,0 +1,111 @@
+{
+  "source_master_id": "SYN_MAGAZINE_002",
+  "condition": "wrinkled",
+  "random_seed": 4037968016,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 693.01244,
+        "cy": 1441.22049,
+        "theta": 2.75717,
+        "width": 30.21844,
+        "depth": 0.11418,
+        "displacement": 1.29001
+      },
+      {
+        "cx": 25.58421,
+        "cy": 1471.61391,
+        "theta": 2.49659,
+        "width": 13.87926,
+        "depth": 0.09557,
+        "displacement": 1.0633
+      },
+      {
+        "cx": 520.57531,
+        "cy": 1281.98745,
+        "theta": 3.0973,
+        "width": 31.35779,
+        "depth": 0.10121,
+        "displacement": 1.11298
+      },
+      {
+        "cx": 1098.21833,
+        "cy": 1455.34228,
+        "theta": 1.8811,
+        "width": 20.62801,
+        "depth": 0.10987,
+        "displacement": 0.99769
+      },
+      {
+        "cx": 196.69418,
+        "cy": 505.44433,
+        "theta": 2.16001,
+        "width": 26.39718,
+        "depth": 0.09628,
+        "displacement": 1.1931
+      },
+      {
+        "cx": 226.12526,
+        "cy": 560.83084,
+        "theta": 1.93426,
+        "width": 16.50583,
+        "depth": 0.08657,
+        "displacement": 1.17674
+      },
+      {
+        "cx": 470.17039,
+        "cy": 855.87179,
+        "theta": 0.09466,
+        "width": 33.38742,
+        "depth": 0.09228,
+        "displacement": 0.89023
+      },
+      {
+        "cx": 489.75865,
+        "cy": 286.92182,
+        "theta": 2.96407,
+        "width": 23.39886,
+        "depth": 0.06152,
+        "displacement": 0.89813
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Amara Castillo",
+      "normalized_value": "Amara Castillo",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

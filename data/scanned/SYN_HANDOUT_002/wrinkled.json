@@ -1,0 +1,137 @@
+{
+  "source_master_id": "SYN_HANDOUT_002",
+  "condition": "wrinkled",
+  "random_seed": 2269880696,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 249.36973,
+        "cy": 1036.09743,
+        "theta": 0.34687,
+        "width": 29.67588,
+        "depth": 0.08633,
+        "displacement": 0.97636
+      },
+      {
+        "cx": 837.05815,
+        "cy": 1127.57092,
+        "theta": 1.58749,
+        "width": 16.05198,
+        "depth": 0.07151,
+        "displacement": 1.04282
+      },
+      {
+        "cx": 99.69297,
+        "cy": 237.15936,
+        "theta": 1.06506,
+        "width": 17.44677,
+        "depth": 0.05233,
+        "displacement": 0.95275
+      },
+      {
+        "cx": 142.57235,
+        "cy": 747.16887,
+        "theta": 1.53843,
+        "width": 17.38564,
+        "depth": 0.06235,
+        "displacement": 1.31744
+      },
+      {
+        "cx": 1013.39821,
+        "cy": 313.51538,
+        "theta": 2.05045,
+        "width": 26.45435,
+        "depth": 0.1129,
+        "displacement": 1.35776
+      },
+      {
+        "cx": 545.83507,
+        "cy": 473.5561,
+        "theta": 0.74307,
+        "width": 10.77406,
+        "depth": 0.05482,
+        "displacement": 1.20524
+      },
+      {
+        "cx": 55.0613,
+        "cy": 267.33997,
+        "theta": 0.41806,
+        "width": 32.89989,
+        "depth": 0.07439,
+        "displacement": 1.25089
+      },
+      {
+        "cx": 889.24487,
+        "cy": 39.28794,
+        "theta": 0.95401,
+        "width": 13.8979,
+        "depth": 0.05075,
+        "displacement": 0.63978
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 243",
+      "normalized_value": "CMPE 243",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "09/16/2026",
+      "normalized_value": "09/16/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Avery Whitfield",
+      "normalized_value": "Dr. Avery Whitfield",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 130",
+      "normalized_value": "ENG 130",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

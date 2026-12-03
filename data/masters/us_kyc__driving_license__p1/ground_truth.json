@@ -1,0 +1,267 @@
+{
+  "master_id": "us_kyc__driving_license__p1",
+  "document_name": "us_kyc / driving_license (page 1)",
+  "document_type": "form",
+  "language": "english",
+  "script": "Latin",
+  "source": "dataset",
+  "gt_coverage": "fields_only",
+  "page_count": 1,
+  "ground_truth_text": "D0004217 C\n08/14/2032\nPATEL\nSIMRAN\n2570 24TH STREET\nSACRAMENTO, CA 95818\n04/04/1971\nF\n08/14/2022",
+  "fields": [
+    {
+      "key": "license_number",
+      "value": "D0004217",
+      "normalized_value": "D0004217",
+      "bbox_px": [
+        602.08,
+        251.25,
+        794.33,
+        308.62
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "expiry_date",
+      "value": "08/14/2032",
+      "normalized_value": "2032-08-14",
+      "bbox_px": [
+        614.58,
+        320.44,
+        791.81,
+        369.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "surname",
+      "value": "PATEL",
+      "normalized_value": "PATEL",
+      "bbox_px": [
+        593.75,
+        370.44,
+        709.85,
+        419.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "given_names",
+      "value": "SIMRAN",
+      "normalized_value": "SIMRAN",
+      "bbox_px": [
+        593.75,
+        416.27,
+        733.43,
+        465.04
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address_line1",
+      "value": "2570 24TH STREET",
+      "normalized_value": "2570 24TH STREET",
+      "bbox_px": [
+        547.92,
+        462.69,
+        796.27,
+        499.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "city_state_zip",
+      "value": "SACRAMENTO, CA 95818",
+      "normalized_value": "SACRAMENTO, CA 95818",
+      "bbox_px": [
+        547.92,
+        500.33,
+        853.52,
+        534.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "04/04/1971",
+      "normalized_value": "1971-04-04",
+      "bbox_px": [
+        618.75,
+        541.67,
+        864.58,
+        581.25
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "sex",
+      "value": "F",
+      "normalized_value": "F",
+      "bbox_px": [
+        745.83,
+        693.75,
+        768.75,
+        725.0
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "issue_date",
+      "value": "08/14/2022",
+      "normalized_value": "2022-08-14",
+      "bbox_px": [
+        1087.5,
+        768.75,
+        1300.0,
+        808.33
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "class",
+      "value": "C",
+      "normalized_value": "C",
+      "bbox_px": [
+        1081.25,
+        250.0,
+        1108.33,
+        281.25
+      ],
+      "scored": false,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1500,
+      1011
+    ],
+    "dpi": 150,
+    "blocks": [
+      {
+        "bbox_px": [
+          602.08,
+          251.25,
+          794.33,
+          308.62
+        ],
+        "text": "D0004217",
+        "key": "license_number"
+      },
+      {
+        "bbox_px": [
+          1081.25,
+          250.0,
+          1108.33,
+          281.25
+        ],
+        "text": "C",
+        "key": "class"
+      },
+      {
+        "bbox_px": [
+          614.58,
+          320.44,
+          791.81,
+          369.21
+        ],
+        "text": "08/14/2032",
+        "key": "expiry_date"
+      },
+      {
+        "bbox_px": [
+          593.75,
+          370.44,
+          709.85,
+          419.21
+        ],
+        "text": "PATEL",
+        "key": "surname"
+      },
+      {
+        "bbox_px": [
+          593.75,
+          416.27,
+          733.43,
+          465.04
+        ],
+        "text": "SIMRAN",
+        "key": "given_names"
+      },
+      {
+        "bbox_px": [
+          547.92,
+          462.69,
+          796.27,
+          499.98
+        ],
+        "text": "2570 24TH STREET",
+        "key": "address_line1"
+      },
+      {
+        "bbox_px": [
+          547.92,
+          500.33,
+          853.52,
+          534.76
+        ],
+        "text": "SACRAMENTO, CA 95818",
+        "key": "city_state_zip"
+      },
+      {
+        "bbox_px": [
+          618.75,
+          541.67,
+          864.58,
+          581.25
+        ],
+        "text": "04/04/1971",
+        "key": "date_of_birth"
+      },
+      {
+        "bbox_px": [
+          745.83,
+          693.75,
+          768.75,
+          725.0
+        ],
+        "text": "F",
+        "key": "sex"
+      },
+      {
+        "bbox_px": [
+          1087.5,
+          768.75,
+          1300.0,
+          808.33
+        ],
+        "text": "08/14/2022",
+        "key": "issue_date"
+      }
+    ],
+    "tables": [],
+    "columns": 1
+  },
+  "dataset": {
+    "page_id": "us_kyc__driving_license__p1",
+    "pack": "us_kyc",
+    "document": "driving_license",
+    "family": "id_card",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1500,
+      1011
+    ]
+  },
+  "gt_doclang_xml": "<doclang version=\"0.9\">\n  <head>\n    <default_resolution width=\"1500\" height=\"1011\"/>\n  </head>\n  <field_region>\n    <location value=\"548\"/>\n    <location value=\"250\"/>\n    <location value=\"1300\"/>\n    <location value=\"808\"/>\n    <field_item>\n      <key>license_number</key>\n      <value>\n        <location value=\"602\"/>\n        <location value=\"251\"/>\n        <location value=\"794\"/>\n        <location value=\"309\"/>\n        D0004217\n      </value>\n    </field_item>\n    <field_item>\n      <key>expiry_date</key>\n      <value>\n        <location value=\"615\"/>\n        <location value=\"320\"/>\n        <location value=\"792\"/>\n        <location value=\"369\"/>\n        08/14/2032\n      </value>\n    </field_item>\n    <field_item>\n      <key>surname</key>\n      <value>\n        <location value=\"594\"/>\n        <location value=\"370\"/>\n        <location value=\"710\"/>\n        <location value=\"419\"/>\n        PATEL\n      </value>\n    </field_item>\n    <field_item>\n      <key>given_names</key>\n      <value>\n        <location value=\"594\"/>\n        <location value=\"416\"/>\n        <location value=\"733\"/>\n        <location value=\"465\"/>\n        SIMRAN\n      </value>\n    </field_item>\n    <field_item>\n      <key>address_line1</key>\n      <value>\n        <location value=\"548\"/>\n        <location value=\"463\"/>\n        <location value=\"796\"/>\n        <location value=\"500\"/>\n        2570 24TH STREET\n      </value>\n    </field_item>\n    <field_item>\n      <key>city_state_zip</key>\n      <value>\n        <location value=\"548\"/>\n        <location value=\"500\"/>\n        <location value=\"854\"/>\n        <location value=\"535\"/>\n        SACRAMENTO, CA 95818\n      </value>\n    </field_item>\n    <field_item>\n      <key>date_of_birth</key>\n      <value>\n        <location value=\"619\"/>\n        <location value=\"542\"/>\n        <location value=\"865\"/>\n        <location value=\"581\"/>\n        04/04/1971\n      </value>\n    </field_item>\n    <field_item>\n      <key>sex</key>\n      <value>\n        <location value=\"746\"/>\n        <location value=\"694\"/>\n        <location value=\"769\"/>\n        <location value=\"725\"/>\n        F\n      </value>\n    </field_item>\n    <field_item>\n      <key>issue_date</key>\n      <value>\n        <location value=\"1088\"/>\n        <location value=\"769\"/>\n        <location value=\"1300\"/>\n        <location value=\"808\"/>\n        08/14/2022\n      </value>\n    </field_item>\n    <field_item>\n      <key>class</key>\n      <value>\n        <location value=\"1081\"/>\n        <location value=\"250\"/>\n        <location value=\"1108\"/>\n        <location value=\"281\"/>\n        C\n      </value>\n    </field_item>\n  </field_region>\n</doclang>"
+}

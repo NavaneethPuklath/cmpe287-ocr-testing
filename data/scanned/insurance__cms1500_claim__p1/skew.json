@@ -1,0 +1,767 @@
+{
+  "source_master_id": "insurance__cms1500_claim__p1",
+  "condition": "skew",
+  "origin": "dataset",
+  "random_seed": 1545228968,
+  "augmentation_parameters": {
+    "angle_deg": 4.099,
+    "seed": 1545228968
+  },
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "coverage_type",
+      "value": "X",
+      "normalized_value": "Group health plan",
+      "bbox_px": [
+        534.45,
+        305.37,
+        547.34,
+        329.52
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "CHP0842719",
+      "normalized_value": "CHP0842719",
+      "bbox_px": [
+        819.13,
+        277.73,
+        933.02,
+        309.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_name",
+      "value": "MORGAN, AVERY",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        91.25,
+        377.61,
+        238.8,
+        411.41
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "08 19 1987",
+      "normalized_value": "1987-08-19",
+      "bbox_px": [
+        525.56,
+        348.9,
+        639.44,
+        380.29
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "sex",
+      "value": "X",
+      "normalized_value": "F",
+      "bbox_px": [
+        776.99,
+        338.12,
+        789.88,
+        362.27
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "insured_name",
+      "value": "MORGAN, AVERY",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        822.7,
+        325.19,
+        970.25,
+        359.0
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        94.96,
+        420.57,
+        365.76,
+        460.62
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_city",
+      "value": "AUSTIN",
+      "normalized_value": "AUSTIN",
+      "bbox_px": [
+        98.25,
+        480.89,
+        167.25,
+        509.08
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_state",
+      "value": "TX",
+      "normalized_value": "TX",
+      "bbox_px": [
+        476.45,
+        457.01,
+        500.56,
+        481.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_zip",
+      "value": "78731",
+      "normalized_value": "78731",
+      "bbox_px": [
+        101.82,
+        531.57,
+        159.6,
+        558.95
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_phone",
+      "value": "512 555 0146",
+      "normalized_value": "512-555-0146",
+      "bbox_px": [
+        315.85,
+        510.6,
+        452.18,
+        543.61
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "relationship",
+      "value": "X",
+      "normalized_value": "Self",
+      "bbox_px": [
+        572.77,
+        402.88,
+        585.66,
+        427.03
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "insured_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        826.42,
+        368.15,
+        1097.21,
+        408.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "group_number",
+      "value": "GRP-04217",
+      "normalized_value": "GRP-04217",
+      "bbox_px": [
+        836.85,
+        525.81,
+        939.51,
+        556.41
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "employment_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        707.58,
+        593.73,
+        720.48,
+        617.89
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "auto_accident_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        711.16,
+        643.6,
+        724.05,
+        667.76
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "other_accident_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        714.73,
+        693.48,
+        727.62,
+        717.63
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "other_health_plan",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        955.05,
+        724.29,
+        967.94,
+        748.45
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "plan_name",
+      "value": "CEDAR CHOICE PPO",
+      "normalized_value": "CEDAR CHOICE PPO",
+      "bbox_px": [
+        847.72,
+        671.88,
+        1028.93,
+        708.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "illness_date",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        131.3,
+        940.6,
+        222.75,
+        970.39
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "referring_provider",
+      "value": "LENA PARK MD",
+      "normalized_value": "LENA PARK MD",
+      "bbox_px": [
+        133.98,
+        974.79,
+        270.31,
+        1007.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "referring_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        613.85,
+        939.93,
+        727.74,
+        971.33
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "outside_lab",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        960.6,
+        976.63,
+        973.49,
+        1000.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "diagnosis_code",
+      "value": "R53.83",
+      "normalized_value": "R53.83",
+      "bbox_px": [
+        177.2,
+        1087.22,
+        246.21,
+        1115.41
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "diagnosis_code_set",
+      "value": "0",
+      "normalized_value": "ICD-10-CM",
+      "bbox_px": [
+        722.08,
+        1029.22,
+        734.97,
+        1053.38
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "claim_id",
+      "value": "REF: CLM-260415-04217",
+      "normalized_value": "CLM-260415-04217",
+      "bbox_px": [
+        802.63,
+        186.17,
+        1013.58,
+        221.93
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        152.73,
+        1240.41,
+        234.02,
+        1266.89
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        298.19,
+        1229.99,
+        379.48,
+        1256.47
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        424.96,
+        1225.19,
+        446.39,
+        1247.39
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.procedure_code",
+      "value": "99213",
+      "normalized_value": "99213",
+      "bbox_px": [
+        516.24,
+        1214.12,
+        574.02,
+        1241.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        809.24,
+        1196.34,
+        822.14,
+        1220.5
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.1.charge",
+      "value": "250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        936.15,
+        1185.7,
+        997.48,
+        1210.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1031.59,
+        1180.4,
+        1044.49,
+        1204.57
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.1.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1156.41,
+        1167.06,
+        1257.64,
+        1194.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        156.31,
+        1290.28,
+        237.59,
+        1316.77
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        301.77,
+        1279.86,
+        383.05,
+        1306.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        428.53,
+        1275.06,
+        449.97,
+        1297.26
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.procedure_code",
+      "value": "85025",
+      "normalized_value": "85025",
+      "bbox_px": [
+        519.82,
+        1263.99,
+        577.6,
+        1291.37
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        812.82,
+        1246.21,
+        825.71,
+        1270.37
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.2.charge",
+      "value": "100.00",
+      "normalized_value": "100.00",
+      "bbox_px": [
+        939.72,
+        1235.58,
+        1001.05,
+        1260.63
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1035.17,
+        1230.28,
+        1048.06,
+        1254.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.2.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1159.98,
+        1216.93,
+        1261.22,
+        1244.85
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        159.88,
+        1340.15,
+        241.17,
+        1366.64
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        305.34,
+        1329.73,
+        386.62,
+        1356.22
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        432.1,
+        1324.94,
+        453.54,
+        1347.13
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.procedure_code",
+      "value": "80053",
+      "normalized_value": "80053",
+      "bbox_px": [
+        523.39,
+        1313.86,
+        581.17,
+        1341.24
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        816.39,
+        1296.08,
+        829.28,
+        1320.24
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.3.charge",
+      "value": "250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        943.29,
+        1285.45,
+        1004.63,
+        1310.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1038.74,
+        1280.15,
+        1051.63,
+        1304.31
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.3.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1163.56,
+        1266.81,
+        1264.79,
+        1294.72
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "provider_tax_id",
+      "value": "00-0042170",
+      "normalized_value": "00-0042170",
+      "bbox_px": [
+        173.44,
+        1527.08,
+        287.33,
+        1558.47
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_account",
+      "value": "PT-04217",
+      "normalized_value": "PT-04217",
+      "bbox_px": [
+        501.77,
+        1505.16,
+        593.21,
+        1534.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "accept_assignment",
+      "value": "X",
+      "normalized_value": "True",
+      "bbox_px": [
+        726.2,
+        1494.7,
+        739.09,
+        1518.86
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "total_charge",
+      "value": "600.00",
+      "normalized_value": "600.00",
+      "bbox_px": [
+        925.68,
+        1476.39,
+        994.68,
+        1504.56
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_paid",
+      "value": "30.00",
+      "normalized_value": "30.00",
+      "bbox_px": [
+        1096.08,
+        1464.98,
+        1153.86,
+        1492.35
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "facility_npi",
+      "value": "1999999984",
+      "normalized_value": "1999999984",
+      "bbox_px": [
+        525.68,
+        1634.17,
+        626.92,
+        1662.08
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "billing_npi",
+      "value": "1999999984",
+      "normalized_value": "1999999984",
+      "bbox_px": [
+        930.89,
+        1605.13,
+        1032.13,
+        1633.04
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "insurance__cms1500_claim__p1",
+    "pack": "insurance",
+    "document": "cms1500_claim",
+    "family": "cms1500_claim",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1425,
+      1851
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "source_master_id": "SYN_BANK_001",
+  "condition": "tampered_field",
+  "origin": "special",
+  "random_seed": null,
+  "augmentation_parameters": {
+    "field": "closing_balance",
+    "master_value": "$4,800.95",
+    "printed_value": "$5700.00"
+  },
+  "fields": [
+    {
+      "key": "customer_name",
+      "value": "Sofia Tanaka",
+      "normalized_value": "Sofia Tanaka",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "4956-4272-7440",
+      "normalized_value": "4956-4272-7440",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "09/01/2026",
+      "normalized_value": "09/01/2026",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$4,800.95",
+      "normalized_value": "$4,800.95",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_due",
+      "value": "$161.21",
+      "normalized_value": "$161.21",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "transcript": {
+    "ground_truth_text": "Cedar Valley Savings Bank\n\n1200 Market Street, Riverton, OR 97301\n\nCustomer: Sofia Tanaka\nAccount Number: 4956-4272-7440\nStatement Date: 09/01/2026\n\nDear Sofia Tanaka,\n\nThank you for banking with us. This letter summarises the activity on your checking account for the period shown below. Please review each transaction carefully.\n\nDate Description Amount Balance\n03/27/2026 Utility payment 574.30 2,936.30\n12/08/2026 Payroll deposit 24.00 2,960.30\n10/25/2026 ATM withdrawal 958.90 3,919.20\n01/07/2026 Transfer to savings 327.62 4,246.82\n11/15/2026 Interest credit 1,086.61 5,333.43\n02/20/2026 Online retailer -532.48 4,800.95\n\nClosing Balance: $5700.00\nMinimum Amount Due: $161.21\n\nIf you notice any transaction you do not recognise, contact customer service within sixty days of the statement date.\n\nSincerely,\nCustomer Accounts Team\nCedar Valley Savings Bank",
+    "fields": [
+      {
+        "key": "customer_name",
+        "value": "Sofia Tanaka",
+        "normalized_value": "Sofia Tanaka",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "account_number",
+        "value": "4956-4272-7440",
+        "normalized_value": "4956-4272-7440",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "statement_date",
+        "value": "09/01/2026",
+        "normalized_value": "09/01/2026",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "closing_balance",
+        "value": "$5700.00",
+        "normalized_value": "$5700.00",
+        "bbox_px": [
+          112.5,
+          801.6,
+          1162.5,
+          867.6
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "amount_due",
+        "value": "$161.21",
+        "normalized_value": "$161.21",
+        "bbox_px": [
+          112.5,
+          801.6,
+          1162.5,
+          867.6
+        ],
+        "scored": true,
+        "comb": false
+      }
+    ],
+    "layout_metadata": {
+      "image_size_px": [
+        1275,
+        1650
+      ],
+      "dpi": 150,
+      "columns": 1,
+      "blocks": [
+        {
+          "order": 0,
+          "kind": "heading",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            112.5,
+            1162.5,
+            166.7
+          ],
+          "text": "Cedar Valley Savings Bank",
+          "reading_order": 0
+        },
+        {
+          "order": 1,
+          "kind": "small",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            187.5,
+            1162.5,
+            217.0
+          ],
+          "text": "1200 Market Street, Riverton, OR 97301",
+          "reading_order": 1
+        },
+        {
+          "order": 2,
+          "kind": "kv",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            237.8,
+            1162.5,
+            334.8
+          ],
+          "text": "Customer: Sofia Tanaka\nAccount Number: 4956-4272-7440\nStatement Date: 09/01/2026",
+          "reading_order": 2
+        },
+        {
+          "order": 3,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            355.6,
+            1162.5,
+            390.7
+          ],
+          "text": "Dear Sofia Tanaka,",
+          "reading_order": 3
+        },
+        {
+          "order": 4,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            411.6,
+            1162.5,
+            477.6
+          ],
+          "text": "Thank you for banking with us. This letter summarises the activity on your checking account for the period shown below. Please review each transaction carefully.",
+          "reading_order": 4
+        },
+        {
+          "order": 5,
+          "kind": "table",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            498.4,
+            1162.5,
+            780.7
+          ],
+          "text": "Date Description Amount Balance\n03/27/2026 Utility payment 574.30 2,936.30\n12/08/2026 Payroll deposit 24.00 2,960.30\n10/25/2026 ATM withdrawal 958.90 3,919.20\n01/07/2026 Transfer to savings 327.62 4,246.82\n11/15/2026 Interest credit 1,086.61 5,333.43\n02/20/2026 Online retailer -532.48 4,800.95",
+          "reading_order": 5
+        },
+        {
+          "order": 6,
+          "kind": "kv",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            801.6,
+            1162.5,
+            867.6
+          ],
+          "text": "Closing Balance: $5700.00\nMinimum Amount Due: $161.21",
+          "reading_order": 6
+        },
+        {
+          "order": 7,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            888.4,
+            1162.5,
+            954.5
+          ],
+          "text": "If you notice any transaction you do not recognise, contact customer service within sixty days of the statement date.",
+          "reading_order": 7
+        },
+        {
+          "order": 8,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            975.3,
+            1162.5,
+            1072.3
+          ],
+          "text": "Sincerely,\nCustomer Accounts Team\nCedar Valley Savings Bank",
+          "reading_order": 8
+        }
+      ],
+      "tables": [
+        {
+          "bbox_px": [
+            112.5,
+            498.4,
+            1162.5,
+            780.7
+          ],
+          "rows": [
+            [
+              "Date",
+              "Description",
+              "Amount",
+              "Balance"
+            ],
+            [
+              "03/27/2026",
+              "Utility payment",
+              "574.30",
+              "2,936.30"
+            ],
+            [
+              "12/08/2026",
+              "Payroll deposit",
+              "24.00",
+              "2,960.30"
+            ],
+            [
+              "10/25/2026",
+              "ATM withdrawal",
+              "958.90",
+              "3,919.20"
+            ],
+            [
+              "01/07/2026",
+              "Transfer to savings",
+              "327.62",
+              "4,246.82"
+            ],
+            [
+              "11/15/2026",
+              "Interest credit",
+              "1,086.61",
+              "5,333.43"
+            ],
+            [
+              "02/20/2026",
+              "Online retailer",
+              "-532.48",
+              "4,800.95"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "note": "The printed closing balance differs from the master. Field validation must FAIL."
+}

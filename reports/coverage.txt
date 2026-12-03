@@ -1,0 +1,15 @@
+OCR mode: MOCK_MODE
+Document type coverage: 5/5
+Condition coverage: 10/10 (+ extra: overexposed, skew, tampered_field)
+Language coverage: 2/2 (executed: bengali, english, hindi)
+OCR status coverage: 4/5
+Matching status coverage: 3/3
+Decision-rule coverage: 5/8
+Test cases executed: 202 / 202
+Passed: 89
+Warnings: 6
+Failed: 76
+Review required: 31
+Errors: 0
+Expectation met: 99  not met: 103
+Matching top-1 accuracy: 100.0% (without text signal: 92.9%); accepted & correct: 85.4%

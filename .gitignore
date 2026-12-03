@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.claude/settings.local.json
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data, runtime storage and reports ARE committed (sample dataset, ground-truth profiles,
+# test runs, SQLite DB, reports) so the dashboard works right after cloning.
+# Only SQLite's transient side files and temp uploads are left out.
+storage/app.db-shm
+storage/app.db-wal
+storage/tmp/
+
+# OS
+.DS_Store

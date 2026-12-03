@@ -1,0 +1,75 @@
+{
+  "source_master_id": "SYN_HANDOUT_001",
+  "condition": "spine_skew",
+  "random_seed": 3914260978,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "spine_side": "left",
+    "curl_width_px": 359.55,
+    "bend_px": 17.2436,
+    "shadow_strength": 0.52,
+    "rotation_deg": -3.65928
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 275",
+      "normalized_value": "CMPE 275",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Amara Brooks",
+      "normalized_value": "Dr. Amara Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 226",
+      "normalized_value": "ENG 226",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

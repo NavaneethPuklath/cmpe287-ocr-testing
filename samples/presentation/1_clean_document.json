@@ -1,0 +1,73 @@
+{
+  "scenario": "Clean bank letter: baseline, should PASS",
+  "test_case": {
+    "test_case_id": "TC__SYN_BANK_001__clean",
+    "category": "positive",
+    "document_type": "bank_statement",
+    "language": "english",
+    "condition": "clean",
+    "file_type": "png",
+    "expected_master_id": "SYN_BANK_001",
+    "expected_result": "PASS|WARNING"
+  },
+  "result": {
+    "test_id": "TC__SYN_BANK_001__clean",
+    "master_id": "SYN_BANK_001",
+    "condition": "clean",
+    "detected_condition": "clean",
+    "match_score": 1.0,
+    "match_status": "MATCHED",
+    "confidence_level": "HIGH",
+    "matched_master_id": "SYN_BANK_001",
+    "character_accuracy": 0.9988,
+    "word_accuracy": 0.9914,
+    "character_error_rate": 0.0012,
+    "word_error_rate": 0.0086,
+    "field_accuracy": 1.0,
+    "missing_words": 0,
+    "incorrect_words": 1,
+    "extra_words": 0,
+    "reading_order_accuracy": 1.0,
+    "important_fields_failed": [],
+    "processing_time_ms": 203.7,
+    "status": "PASS",
+    "status_display": "PASS (MOCK_MODE)",
+    "decision_rule": "R8",
+    "decision_reason": "Correct master matched and OCR accuracy 99.9% >= 95%",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 1.0,
+      "signals": {
+        "text": 1.0,
+        "visual": 1.0,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.7022,
+      "signals": {
+        "text": 0.2678,
+        "visual": 0.9836,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_MAGAZINE_001",
+      "score": 0.1571,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.0716,
+        "layout": 0.1779,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": []
+}

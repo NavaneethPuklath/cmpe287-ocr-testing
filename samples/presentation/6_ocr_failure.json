@@ -1,0 +1,187 @@
+{
+  "scenario": "Over-exposed scan with ~4% ink left: OCR returns no text",
+  "test_case": {
+    "test_case_id": "TC__SYN_FORM_001__overexposed",
+    "category": "ocr_failure",
+    "document_type": "form",
+    "language": "english",
+    "condition": "overexposed",
+    "file_type": "png",
+    "expected_master_id": "SYN_FORM_001",
+    "expected_result": "FAIL"
+  },
+  "result": {
+    "test_id": "TC__SYN_FORM_001__overexposed",
+    "master_id": "SYN_FORM_001",
+    "condition": "overexposed",
+    "detected_condition": "blank",
+    "match_score": 0.1667,
+    "match_status": "UNMATCHED",
+    "confidence_level": "LOW",
+    "matched_master_id": null,
+    "character_accuracy": 0.0,
+    "word_accuracy": 0.0,
+    "character_error_rate": 1.0,
+    "word_error_rate": 1.0,
+    "field_accuracy": 0.0,
+    "missing_words": 78,
+    "incorrect_words": 0,
+    "extra_words": 0,
+    "reading_order_accuracy": null,
+    "important_fields_failed": [
+      "date_of_birth",
+      "application_date",
+      "fee_amount",
+      "signature_date"
+    ],
+    "processing_time_ms": 143.9,
+    "status": "FAIL",
+    "status_display": "FAIL (MOCK_MODE)",
+    "decision_rule": "R2",
+    "decision_reason": "OCR result is empty",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 0.1667,
+      "signals": {
+        "text": null,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.1667,
+      "signals": {
+        "text": null,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_FORM_001",
+      "score": 0.1667,
+      "signals": {
+        "text": null,
+        "visual": 0.0,
+        "layout": 0.0,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": [
+    {
+      "key": "applicant_name",
+      "expected": "PRIYA BROOKS",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": false,
+      "located": false,
+      "distance": 12,
+      "ref_len": 12,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "date_of_birth",
+      "expected": "06/01/1995",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": true,
+      "located": false,
+      "distance": 10,
+      "ref_len": 10,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "phone",
+      "expected": "(555) 661-9486",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": false,
+      "located": false,
+      "distance": 12,
+      "ref_len": 12,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "email",
+      "expected": "priya.68@example.org",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": false,
+      "located": false,
+      "distance": 20,
+      "ref_len": 20,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "address",
+      "expected": "287 Oak Avenue, Fremont, CA 94538",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": false,
+      "located": false,
+      "distance": 31,
+      "ref_len": 31,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "member_id",
+      "expected": "M-630063",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": false,
+      "located": false,
+      "distance": 8,
+      "ref_len": 8,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "application_date",
+      "expected": "10/17/2026",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": true,
+      "located": false,
+      "distance": 10,
+      "ref_len": 10,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "fee_amount",
+      "expected": "$186.58",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": true,
+      "located": false,
+      "distance": 7,
+      "ref_len": 7,
+      "match_rule": "mismatch"
+    },
+    {
+      "key": "signature_date",
+      "expected": "10/14/2026",
+      "found": "",
+      "cer": 1.0,
+      "exact_match": false,
+      "important": true,
+      "located": false,
+      "distance": 10,
+      "ref_len": 10,
+      "match_rule": "mismatch"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source_master_id": "SYN_MAGAZINE_001",
+  "condition": "photocopy",
+  "random_seed": 3332300793,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "contrast": 1.6,
+    "speck_rate": 0.002,
+    "jpeg_quality": 22
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "12/20/2026",
+      "normalized_value": "12/20/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Marcus Brooks",
+      "normalized_value": "Marcus Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

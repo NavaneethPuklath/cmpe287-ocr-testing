@@ -1,0 +1,88 @@
+{
+  "source_master_id": "SYN_BANK_001",
+  "condition": "spine_skew",
+  "random_seed": 1922811683,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "spine_side": "right",
+    "curl_width_px": 359.55,
+    "bend_px": 16.84144,
+    "shadow_strength": 0.52,
+    "rotation_deg": -2.97097
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "customer_name",
+      "value": "Sofia Tanaka",
+      "normalized_value": "Sofia Tanaka",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "4956-4272-7440",
+      "normalized_value": "4956-4272-7440",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "09/01/2026",
+      "normalized_value": "09/01/2026",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$4,800.95",
+      "normalized_value": "$4,800.95",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_due",
+      "value": "$161.21",
+      "normalized_value": "$161.21",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

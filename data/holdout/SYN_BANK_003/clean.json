@@ -1,0 +1,327 @@
+{
+  "source_master_id": "SYN_BANK_003",
+  "condition": "clean",
+  "origin": "holdout",
+  "document_type": "bank_statement",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "customer_name",
+      "value": "Marcus Novak",
+      "normalized_value": "Marcus Novak",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "6530-7862-8137",
+      "normalized_value": "6530-7862-8137",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "04/14/2026",
+      "normalized_value": "04/14/2026",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$3,518.82",
+      "normalized_value": "$3,518.82",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_due",
+      "value": "$28.42",
+      "normalized_value": "$28.42",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "transcript": {
+    "ground_truth_text": "Granite Ridge Community Bank\n\n1200 Market Street, Lakewood, CO 80226\n\nCustomer: Marcus Novak\nAccount Number: 6530-7862-8137\nStatement Date: 04/14/2026\n\nDear Marcus Novak,\n\nThank you for banking with us. This letter summarises the activity on your checking account for the period shown below. Please review each transaction carefully.\n\nDate Description Amount Balance\n10/12/2026 ATM withdrawal 574.29 4,107.29\n07/06/2026 Payroll deposit -537.70 3,569.59\n01/26/2026 Payroll deposit -24.49 3,545.10\n04/20/2026 Interest credit -592.07 2,953.03\n05/25/2026 Utility payment 981.11 3,934.14\n10/03/2026 Payroll deposit -415.32 3,518.82\n\nClosing Balance: $3,518.82\nMinimum Amount Due: $28.42\n\nIf you notice any transaction you do not recognise, contact customer service within sixty days of the statement date.\n\nSincerely,\nCustomer Accounts Team\nGranite Ridge Community Bank",
+    "fields": [
+      {
+        "key": "customer_name",
+        "value": "Marcus Novak",
+        "normalized_value": "Marcus Novak",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "account_number",
+        "value": "6530-7862-8137",
+        "normalized_value": "6530-7862-8137",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "statement_date",
+        "value": "04/14/2026",
+        "normalized_value": "04/14/2026",
+        "bbox_px": [
+          112.5,
+          237.8,
+          1162.5,
+          334.8
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "closing_balance",
+        "value": "$3,518.82",
+        "normalized_value": "$3,518.82",
+        "bbox_px": [
+          112.5,
+          801.6,
+          1162.5,
+          867.6
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "amount_due",
+        "value": "$28.42",
+        "normalized_value": "$28.42",
+        "bbox_px": [
+          112.5,
+          801.6,
+          1162.5,
+          867.6
+        ],
+        "scored": true,
+        "comb": false
+      }
+    ],
+    "layout_metadata": {
+      "image_size_px": [
+        1275,
+        1650
+      ],
+      "dpi": 150,
+      "columns": 1,
+      "blocks": [
+        {
+          "order": 0,
+          "kind": "heading",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            112.5,
+            1162.5,
+            166.7
+          ],
+          "text": "Granite Ridge Community Bank",
+          "reading_order": 0
+        },
+        {
+          "order": 1,
+          "kind": "small",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            187.5,
+            1162.5,
+            217.0
+          ],
+          "text": "1200 Market Street, Lakewood, CO 80226",
+          "reading_order": 1
+        },
+        {
+          "order": 2,
+          "kind": "kv",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            237.8,
+            1162.5,
+            334.8
+          ],
+          "text": "Customer: Marcus Novak\nAccount Number: 6530-7862-8137\nStatement Date: 04/14/2026",
+          "reading_order": 2
+        },
+        {
+          "order": 3,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            355.6,
+            1162.5,
+            390.7
+          ],
+          "text": "Dear Marcus Novak,",
+          "reading_order": 3
+        },
+        {
+          "order": 4,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            411.6,
+            1162.5,
+            477.6
+          ],
+          "text": "Thank you for banking with us. This letter summarises the activity on your checking account for the period shown below. Please review each transaction carefully.",
+          "reading_order": 4
+        },
+        {
+          "order": 5,
+          "kind": "table",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            498.4,
+            1162.5,
+            780.7
+          ],
+          "text": "Date Description Amount Balance\n10/12/2026 ATM withdrawal 574.29 4,107.29\n07/06/2026 Payroll deposit -537.70 3,569.59\n01/26/2026 Payroll deposit -24.49 3,545.10\n04/20/2026 Interest credit -592.07 2,953.03\n05/25/2026 Utility payment 981.11 3,934.14\n10/03/2026 Payroll deposit -415.32 3,518.82",
+          "reading_order": 5
+        },
+        {
+          "order": 6,
+          "kind": "kv",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            801.6,
+            1162.5,
+            867.6
+          ],
+          "text": "Closing Balance: $3,518.82\nMinimum Amount Due: $28.42",
+          "reading_order": 6
+        },
+        {
+          "order": 7,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            888.4,
+            1162.5,
+            954.5
+          ],
+          "text": "If you notice any transaction you do not recognise, contact customer service within sixty days of the statement date.",
+          "reading_order": 7
+        },
+        {
+          "order": 8,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            975.3,
+            1162.5,
+            1072.3
+          ],
+          "text": "Sincerely,\nCustomer Accounts Team\nGranite Ridge Community Bank",
+          "reading_order": 8
+        }
+      ],
+      "tables": [
+        {
+          "bbox_px": [
+            112.5,
+            498.4,
+            1162.5,
+            780.7
+          ],
+          "rows": [
+            [
+              "Date",
+              "Description",
+              "Amount",
+              "Balance"
+            ],
+            [
+              "10/12/2026",
+              "ATM withdrawal",
+              "574.29",
+              "4,107.29"
+            ],
+            [
+              "07/06/2026",
+              "Payroll deposit",
+              "-537.70",
+              "3,569.59"
+            ],
+            [
+              "01/26/2026",
+              "Payroll deposit",
+              "-24.49",
+              "3,545.10"
+            ],
+            [
+              "04/20/2026",
+              "Interest credit",
+              "-592.07",
+              "2,953.03"
+            ],
+            [
+              "05/25/2026",
+              "Utility payment",
+              "981.11",
+              "3,934.14"
+            ],
+            [
+              "10/03/2026",
+              "Payroll deposit",
+              "-415.32",
+              "3,518.82"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "note": "Look-alike of the registered bank letters (same template). Must not be matched to them."
+}

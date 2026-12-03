@@ -1,0 +1,598 @@
+{
+  "source_master_id": "banking__checking_statement__p1",
+  "condition": "skew",
+  "origin": "dataset",
+  "random_seed": 2833252901,
+  "augmentation_parameters": {
+    "angle_deg": -3.256,
+    "seed": 2833252901
+  },
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "borrower_name",
+      "value": "JORDAN ELLIS",
+      "normalized_value": "JORDAN ELLIS",
+      "bbox_px": [
+        123.75,
+        287.01,
+        272.88,
+        316.23
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address_line1",
+      "value": "742 EVERGREEN, APT 3B",
+      "normalized_value": "742 EVERGREEN, APT 3B",
+      "bbox_px": [
+        122.21,
+        314.05,
+        377.71,
+        349.32
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address_city_state_zip",
+      "value": "LOS ANGELES, CA 90026",
+      "normalized_value": "LOS ANGELES, CA 90026",
+      "bbox_px": [
+        120.67,
+        341.09,
+        371.58,
+        376.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "0005829012417",
+      "normalized_value": "0005829012417",
+      "bbox_px": [
+        992.08,
+        137.71,
+        1128.45,
+        164.13
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "12/31/2025",
+      "normalized_value": "2025-12-31",
+      "bbox_px": [
+        990.83,
+        159.55,
+        1085.58,
+        183.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_period",
+      "value": "12/01/2025 - 12/31/2025",
+      "normalized_value": "2025-12-01/2025-12-31",
+      "bbox_px": [
+        1044.34,
+        645.21,
+        1226.61,
+        672.16
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "opening_balance",
+      "value": "$10,425.16",
+      "normalized_value": "10425.16",
+      "bbox_px": [
+        552.06,
+        683.97,
+        636.27,
+        705.35
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "total_credits",
+      "value": "$6,925.40",
+      "normalized_value": "6925.40",
+      "bbox_px": [
+        560.22,
+        703.64,
+        635.18,
+        724.49
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "total_checks",
+      "value": "$0.00",
+      "normalized_value": "0.00",
+      "bbox_px": [
+        591.51,
+        724.62,
+        634.09,
+        743.62
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "total_debits",
+      "value": "$3,407.40",
+      "normalized_value": "3407.40",
+      "bbox_px": [
+        558.04,
+        741.91,
+        633.0,
+        762.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$13,943.16",
+      "normalized_value": "13943.16",
+      "bbox_px": [
+        547.7,
+        760.52,
+        631.91,
+        781.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "average_daily_balance",
+      "value": "$9,600.13",
+      "normalized_value": "9600.13",
+      "bbox_px": [
+        1147.86,
+        717.87,
+        1222.82,
+        738.72
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.01.date",
+      "value": "12/01",
+      "normalized_value": "2025-12-01",
+      "bbox_px": [
+        53.47,
+        977.36,
+        93.38,
+        995.18
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.01.description",
+      "value": "PENNYMAC LOAN PMT 0098251640",
+      "normalized_value": "PENNYMAC LOAN PMT 0098251640",
+      "bbox_px": [
+        254.32,
+        1005.66,
+        501.14,
+        1034.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.01.amount",
+      "value": "2,250.00",
+      "normalized_value": "-2250",
+      "bbox_px": [
+        1009.02,
+        1031.98,
+        1071.44,
+        1051.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.01.balance",
+      "value": "8,175.16",
+      "normalized_value": "8175.16",
+      "bbox_px": [
+        1142.14,
+        1039.55,
+        1204.56,
+        1058.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.02.date",
+      "value": "12/05",
+      "normalized_value": "2025-12-05",
+      "bbox_px": [
+        51.34,
+        1014.8,
+        91.25,
+        1032.62
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.02.description",
+      "value": "EVERGREEN MARKET LOS ANGELES CA",
+      "normalized_value": "EVERGREEN MARKET LOS ANGELES CA",
+      "bbox_px": [
+        252.19,
+        1043.1,
+        539.45,
+        1073.95
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.02.amount",
+      "value": "148.62",
+      "normalized_value": "-148.62",
+      "bbox_px": [
+        1020.07,
+        1070.17,
+        1069.31,
+        1088.72
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.02.balance",
+      "value": "8,026.54",
+      "normalized_value": "8026.54",
+      "bbox_px": [
+        1140.01,
+        1076.99,
+        1202.43,
+        1096.29
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.03.date",
+      "value": "12/08",
+      "normalized_value": "2025-12-08",
+      "bbox_px": [
+        49.21,
+        1052.24,
+        89.12,
+        1070.06
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.03.description",
+      "value": "PACIFIC MOBILE AUTOPAY 2417",
+      "normalized_value": "PACIFIC MOBILE AUTOPAY 2417",
+      "bbox_px": [
+        250.06,
+        1080.54,
+        477.45,
+        1107.99
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.03.amount",
+      "value": "89.00",
+      "normalized_value": "-89",
+      "bbox_px": [
+        1026.74,
+        1108.11,
+        1067.18,
+        1126.16
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.03.balance",
+      "value": "7,937.54",
+      "normalized_value": "7937.54",
+      "bbox_px": [
+        1137.88,
+        1114.43,
+        1200.3,
+        1133.73
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.04.date",
+      "value": "12/12",
+      "normalized_value": "2025-12-12",
+      "bbox_px": [
+        47.08,
+        1089.68,
+        86.99,
+        1107.49
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.04.description",
+      "value": "MINOL UTILITIES 8521-496-002417-84",
+      "normalized_value": "MINOL UTILITIES 8521-496-002417-84",
+      "bbox_px": [
+        247.93,
+        1117.98,
+        506.91,
+        1147.22
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.04.amount",
+      "value": "187.30",
+      "normalized_value": "-187.30",
+      "bbox_px": [
+        1015.81,
+        1145.05,
+        1065.05,
+        1163.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.04.balance",
+      "value": "7,750.24",
+      "normalized_value": "7750.24",
+      "bbox_px": [
+        1135.75,
+        1151.87,
+        1198.17,
+        1171.17
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.05.date",
+      "value": "12/15",
+      "normalized_value": "2025-12-15",
+      "bbox_px": [
+        44.95,
+        1127.12,
+        84.86,
+        1144.93
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.05.description",
+      "value": "GRITWORKS TECH PAYROLL 20251215",
+      "normalized_value": "GRITWORKS TECH PAYROLL 20251215",
+      "bbox_px": [
+        245.8,
+        1155.42,
+        520.13,
+        1185.54
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.05.amount",
+      "value": "3,462.70",
+      "normalized_value": "3462.70",
+      "bbox_px": [
+        850.75,
+        1173.21,
+        913.17,
+        1192.52
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.05.balance",
+      "value": "11,212.94",
+      "normalized_value": "11212.94",
+      "bbox_px": [
+        1124.83,
+        1188.81,
+        1196.04,
+        1208.61
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.06.date",
+      "value": "12/20",
+      "normalized_value": "2025-12-20",
+      "bbox_px": [
+        42.81,
+        1164.56,
+        82.73,
+        1182.37
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.06.description",
+      "value": "CREDIT CARD PAYMENT 8031",
+      "normalized_value": "CREDIT CARD PAYMENT 8031",
+      "bbox_px": [
+        243.67,
+        1192.86,
+        454.85,
+        1219.38
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.06.amount",
+      "value": "600.00",
+      "normalized_value": "-600",
+      "bbox_px": [
+        1011.55,
+        1219.92,
+        1060.79,
+        1238.48
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.06.balance",
+      "value": "10,612.94",
+      "normalized_value": "10612.94",
+      "bbox_px": [
+        1122.7,
+        1226.25,
+        1193.91,
+        1246.05
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.07.date",
+      "value": "12/24",
+      "normalized_value": "2025-12-24",
+      "bbox_px": [
+        40.68,
+        1202.0,
+        80.6,
+        1219.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.07.description",
+      "value": "EVERGREEN MARKET LOS ANGELES CA",
+      "normalized_value": "EVERGREEN MARKET LOS ANGELES CA",
+      "bbox_px": [
+        241.54,
+        1230.3,
+        528.8,
+        1261.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.07.amount",
+      "value": "132.48",
+      "normalized_value": "-132.48",
+      "bbox_px": [
+        1009.42,
+        1257.36,
+        1058.66,
+        1275.92
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.07.balance",
+      "value": "10,480.46",
+      "normalized_value": "10480.46",
+      "bbox_px": [
+        1120.57,
+        1263.69,
+        1191.78,
+        1283.49
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.08.date",
+      "value": "12/31",
+      "normalized_value": "2025-12-31",
+      "bbox_px": [
+        38.55,
+        1239.44,
+        78.47,
+        1257.25
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.08.description",
+      "value": "GRITWORKS TECH PAYROLL 20251231",
+      "normalized_value": "GRITWORKS TECH PAYROLL 20251231",
+      "bbox_px": [
+        239.41,
+        1267.74,
+        513.74,
+        1297.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.08.amount",
+      "value": "3,462.70",
+      "normalized_value": "3462.70",
+      "bbox_px": [
+        844.36,
+        1285.53,
+        906.78,
+        1304.84
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "transactions.08.balance",
+      "value": "13,943.16",
+      "normalized_value": "13943.16",
+      "bbox_px": [
+        1118.44,
+        1301.13,
+        1189.65,
+        1320.93
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "banking__checking_statement__p1",
+    "pack": "banking",
+    "document": "checking_statement",
+    "family": "bank_statement",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1275,
+      1701
+    ]
+  }
+}

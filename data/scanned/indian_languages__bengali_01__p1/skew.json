@@ -1,0 +1,338 @@
+{
+  "source_master_id": "indian_languages__bengali_01__p1",
+  "condition": "skew",
+  "origin": "dataset",
+  "random_seed": 3411620357,
+  "augmentation_parameters": {
+    "angle_deg": 4.249,
+    "seed": 3411620357
+  },
+  "language": "bengali",
+  "script": "Bengali",
+  "fields": [
+    {
+      "key": "branch_name",
+      "value": "পাত্রবাজার শাখা",
+      "normalized_value": "পাত্রবাজার শাখা",
+      "bbox_px": [
+        47.47,
+        272.37,
+        170.42,
+        320.89
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "branch_city",
+      "value": "কৃষ্ণনগর",
+      "normalized_value": "কৃষ্ণনগর",
+      "bbox_px": [
+        51.97,
+        337.33,
+        119.39,
+        381.31
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "applicant_name",
+      "value": "বিশ্বনাথ কুমার সেন",
+      "normalized_value": "বিশ্বনাথ কুমার সেন",
+      "bbox_px": [
+        189.9,
+        457.5,
+        322.43,
+        503.38
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_amount",
+      "value": "100000",
+      "normalized_value": "100000",
+      "bbox_px": [
+        439.83,
+        534.66,
+        510.46,
+        577.63
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_in_words",
+      "value": "এক লক্ষ",
+      "normalized_value": "এক লক্ষ",
+      "bbox_px": [
+        715.56,
+        517.48,
+        779.47,
+        558.39
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "cheque_no",
+      "value": "150345",
+      "normalized_value": "150345",
+      "bbox_px": [
+        239.44,
+        582.22,
+        307.2,
+        628.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "deposit_date",
+      "value": "15/10/2026",
+      "normalized_value": "15/10/2026",
+      "bbox_px": [
+        476.62,
+        565.12,
+        566.33,
+        604.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_name",
+      "value": "বিশ্বনাথ কুমার সেন",
+      "normalized_value": "বিশ্বনাথ কুমার সেন",
+      "bbox_px": [
+        346.73,
+        653.1,
+        479.95,
+        701.19
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_relation_name",
+      "value": "কালীপদ সেন",
+      "normalized_value": "কালীপদ সেন",
+      "bbox_px": [
+        722.77,
+        656.67,
+        816.4,
+        701.05
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_day",
+      "value": "10",
+      "normalized_value": "10",
+      "bbox_px": [
+        187.8,
+        735.63,
+        209.75,
+        772.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_month",
+      "value": "05",
+      "normalized_value": "05",
+      "bbox_px": [
+        247.03,
+        729.36,
+        271.8,
+        769.1
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "first_holder_dob_year",
+      "value": "1965",
+      "normalized_value": "1965",
+      "bbox_px": [
+        332.77,
+        721.59,
+        375.81,
+        762.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "second_holder_name",
+      "value": "রুমা রানী সেন",
+      "normalized_value": "রুমা রানী সেন",
+      "bbox_px": [
+        540.51,
+        770.28,
+        647.55,
+        816.33
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "aadhaar_first_holder",
+      "value": "9642 3870 4866",
+      "normalized_value": "9642 3870 4866",
+      "bbox_px": [
+        484.18,
+        939.93,
+        615.67,
+        986.3
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "pan_first_holder",
+      "value": "DEBPS5662Z",
+      "normalized_value": "DEBPS5662Z",
+      "bbox_px": [
+        639.78,
+        1012.4,
+        769.05,
+        1064.55
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line1",
+      "value": "277/37 শিব মন্দির রোড",
+      "normalized_value": "277/37 শিব মন্দির রোড",
+      "bbox_px": [
+        287.44,
+        1138.56,
+        443.45,
+        1185.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "present_address_line2",
+      "value": "পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101",
+      "normalized_value": "পাত্রবাজার কৃষ্ণনগর নদিয়া - 741101",
+      "bbox_px": [
+        111.79,
+        1172.36,
+        366.03,
+        1232.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line1",
+      "value": "277/37 শিব মন্দির রোড",
+      "normalized_value": "277/37 শিব মন্দির রোড",
+      "bbox_px": [
+        241.42,
+        1190.66,
+        420.97,
+        1243.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "permanent_address_line2",
+      "value": "পাত্রবাজার",
+      "normalized_value": "পাত্রবাজার",
+      "bbox_px": [
+        116.44,
+        1243.05,
+        192.9,
+        1284.05
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "telephone",
+      "value": "03472-262858",
+      "normalized_value": "03472-262858",
+      "bbox_px": [
+        489.79,
+        1267.91,
+        611.12,
+        1315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "mobile",
+      "value": "8658148000",
+      "normalized_value": "8658148000",
+      "bbox_px": [
+        482.3,
+        1296.3,
+        601.28,
+        1346.92
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "biswanath.sen1965@gmail.com",
+      "normalized_value": "biswanath.sen1965@gmail.com",
+      "bbox_px": [
+        475.81,
+        1323.21,
+        715.01,
+        1374.33
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "kyc_id_proof",
+      "value": "আধার কার্ড",
+      "normalized_value": "আধার কার্ড",
+      "bbox_px": [
+        692.36,
+        1529.64,
+        780.52,
+        1574.41
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "kyc_address_proof",
+      "value": "বিদ্যুতের বিল",
+      "normalized_value": "বিদ্যুতের বিল",
+      "bbox_px": [
+        662.32,
+        1564.97,
+        770.68,
+        1613.19
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "indian_languages__bengali_01__p1",
+    "pack": "indian_languages",
+    "document": "bengali_01",
+    "family": "indic_form",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1242,
+      1804
+    ]
+  }
+}

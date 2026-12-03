@@ -1,0 +1,136 @@
+{
+  "source_master_id": "SYN_FORM_002",
+  "condition": "rotation",
+  "random_seed": 4235732997,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "angle_deg": 10.46519
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "applicant_name",
+      "value": "AVERY WHITFIELD",
+      "normalized_value": "AVERY WHITFIELD",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "01/12/1971",
+      "normalized_value": "01/12/1971",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "phone",
+      "value": "(555) 239-4295",
+      "normalized_value": "(555) 239-4295",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "email",
+      "value": "avery.54@example.org",
+      "normalized_value": "avery.54@example.org",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        365.7
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address",
+      "value": "992 Oak Avenue, Fremont, CA 94538",
+      "normalized_value": "992 Oak Avenue, Fremont, CA 94538",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "M-560158",
+      "normalized_value": "M-560158",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "application_date",
+      "value": "09/12/2026",
+      "normalized_value": "09/12/2026",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "fee_amount",
+      "value": "$216.93",
+      "normalized_value": "$216.93",
+      "bbox_px": [
+        112.5,
+        386.6,
+        1162.5,
+        514.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "signature_date",
+      "value": "10/19/2026",
+      "normalized_value": "10/19/2026",
+      "bbox_px": [
+        112.5,
+        775.6,
+        1162.5,
+        810.7
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

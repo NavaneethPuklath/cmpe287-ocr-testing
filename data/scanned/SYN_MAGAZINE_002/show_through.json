@@ -1,0 +1,47 @@
+{
+  "source_master_id": "SYN_MAGAZINE_002",
+  "condition": "show_through",
+  "random_seed": 3727806864,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "opacity": 0.27477,
+    "blur_sigma": 1.72899,
+    "back_source": "self_shift_386px"
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Amara Castillo",
+      "normalized_value": "Amara Castillo",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

@@ -1,0 +1,193 @@
+{
+  "master_id": "SYN_HANDOUT_001",
+  "document_name": "Handout - Software Testing Fundamentals",
+  "document_type": "handout",
+  "language": "english",
+  "script": "Latin",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "Software Testing Fundamentals\n\nCourse: CMPE 275\nDate: 03/26/2026\nInstructor: Dr. Amara Brooks\nRoom: ENG 226\n\nKey ideas for this session:\n\n1. Testing shows the presence of defects, not their absence. A good test suite is designed to find failures early.\n\n2. Equivalence partitioning divides inputs into classes that the system should treat the same way.\n\n3. Boundary value analysis focuses on the edges of each partition, where off-by-one errors usually hide.\n\n4. Decision tables capture combinations of conditions and the action each combination should trigger.\n\n5. Regression tests are re-run after every change to confirm that existing behaviour still works.\n\nReading: chapter 9. Quiz on 08/13/2026.",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 275",
+      "normalized_value": "CMPE 275",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Amara Brooks",
+      "normalized_value": "Dr. Amara Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 226",
+      "normalized_value": "ENG 226",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 1,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "Software Testing Fundamentals",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "text": "Course: CMPE 275\nDate: 03/26/2026\nInstructor: Dr. Amara Brooks\nRoom: ENG 226",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          336.3,
+          1162.5,
+          371.4
+        ],
+        "text": "Key ideas for this session:",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          392.2,
+          1162.5,
+          458.2
+        ],
+        "text": "1. Testing shows the presence of defects, not their absence. A good test suite is designed to find failures early.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          479.1,
+          1162.5,
+          514.2
+        ],
+        "text": "2. Equivalence partitioning divides inputs into classes that the system should treat the same way.",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          535.0,
+          1162.5,
+          601.0
+        ],
+        "text": "3. Boundary value analysis focuses on the edges of each partition, where off-by-one errors usually hide.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          621.9,
+          1162.5,
+          657.0
+        ],
+        "text": "4. Decision tables capture combinations of conditions and the action each combination should trigger.",
+        "reading_order": 6
+      },
+      {
+        "order": 7,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          677.8,
+          1162.5,
+          712.9
+        ],
+        "text": "5. Regression tests are re-run after every change to confirm that existing behaviour still works.",
+        "reading_order": 7
+      },
+      {
+        "order": 8,
+        "kind": "small",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          733.8,
+          1162.5,
+          763.2
+        ],
+        "text": "Reading: chapter 9. Quiz on 08/13/2026.",
+        "reading_order": 8
+      }
+    ],
+    "tables": []
+  }
+}

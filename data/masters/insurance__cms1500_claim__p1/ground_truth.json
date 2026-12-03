@@ -1,0 +1,1348 @@
+{
+  "master_id": "insurance__cms1500_claim__p1",
+  "document_name": "insurance / cms1500_claim (page 1)",
+  "document_type": "form",
+  "language": "english",
+  "script": "Latin",
+  "source": "dataset",
+  "gt_coverage": "fields_only",
+  "page_count": 1,
+  "ground_truth_text": "REF: CLM-260415-04217\nX CHP0842719\nMORGAN, AVERY 08 19 1987 X MORGAN, AVERY\n4607 WILLOW BEND LN APT 204 X 4607 WILLOW BEND LN APT 204\nAUSTIN TX\n78731 512 555 0146\nGRP-04217\nX\nX\nX CEDAR CHOICE PPO\nX\n04 15 26\nLENA PARK MD 1999999976\nX\n0\nR53.83\n04 15 26 04 15 26 11 99213 A 250.00 1 1999999976\n04 15 26 04 15 26 11 85025 A 100.00 1 1999999976\n04 15 26 04 15 26 11 80053 A 250.00 1 1999999976\n00-0042170 PT-04217 X 600.00 30.00\n1999999984 1999999984",
+  "fields": [
+    {
+      "key": "coverage_type",
+      "value": "X",
+      "normalized_value": "Group health plan",
+      "bbox_px": [
+        579.17,
+        295.03,
+        590.42,
+        318.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "member_id",
+      "value": "CHP0842719",
+      "normalized_value": "CHP0842719",
+      "bbox_px": [
+        864.58,
+        295.03,
+        977.08,
+        318.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_name",
+      "value": "MORGAN, AVERY",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        131.25,
+        345.03,
+        277.5,
+        368.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "08 19 1987",
+      "normalized_value": "1987-08-19",
+      "bbox_px": [
+        566.67,
+        345.03,
+        679.17,
+        368.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "sex",
+      "value": "X",
+      "normalized_value": "F",
+      "bbox_px": [
+        818.75,
+        345.03,
+        830.0,
+        368.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "insured_name",
+      "value": "MORGAN, AVERY",
+      "normalized_value": "AVERY MORGAN",
+      "bbox_px": [
+        864.58,
+        345.03,
+        1010.83,
+        368.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        131.25,
+        396.97,
+        401.25,
+        417.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_city",
+      "value": "AUSTIN",
+      "normalized_value": "AUSTIN",
+      "bbox_px": [
+        131.25,
+        442.94,
+        198.75,
+        466.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_state",
+      "value": "TX",
+      "normalized_value": "TX",
+      "bbox_px": [
+        510.42,
+        442.94,
+        532.92,
+        466.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_zip",
+      "value": "78731",
+      "normalized_value": "78731",
+      "bbox_px": [
+        131.25,
+        492.94,
+        187.5,
+        516.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_phone",
+      "value": "512 555 0146",
+      "normalized_value": "512-555-0146",
+      "bbox_px": [
+        345.83,
+        492.94,
+        480.83,
+        516.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "relationship",
+      "value": "X",
+      "normalized_value": "Self",
+      "bbox_px": [
+        610.42,
+        395.03,
+        621.67,
+        418.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "insured_address",
+      "value": "4607 WILLOW BEND LN APT 204",
+      "normalized_value": "4607 WILLOW BEND LN APT 204",
+      "bbox_px": [
+        864.58,
+        396.97,
+        1134.58,
+        417.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "group_number",
+      "value": "GRP-04217",
+      "normalized_value": "GRP-04217",
+      "bbox_px": [
+        864.58,
+        542.94,
+        965.83,
+        566.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "employment_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        731.25,
+        595.03,
+        742.5,
+        618.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "auto_accident_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        731.25,
+        645.03,
+        742.5,
+        668.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "other_accident_related",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        731.25,
+        695.03,
+        742.5,
+        718.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "other_health_plan",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        968.75,
+        742.94,
+        980.0,
+        766.36
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "plan_name",
+      "value": "CEDAR CHOICE PPO",
+      "normalized_value": "CEDAR CHOICE PPO",
+      "bbox_px": [
+        864.58,
+        695.03,
+        1044.58,
+        718.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "illness_date",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        131.25,
+        905.44,
+        221.25,
+        928.86
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "referring_provider",
+      "value": "LENA PARK MD",
+      "normalized_value": "LENA PARK MD",
+      "bbox_px": [
+        131.25,
+        942.94,
+        266.25,
+        966.36
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "referring_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        612.5,
+        940.86,
+        725.0,
+        964.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "outside_lab",
+      "value": "X",
+      "normalized_value": "False",
+      "bbox_px": [
+        956.25,
+        995.03,
+        967.5,
+        1018.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "diagnosis_code",
+      "value": "R53.83",
+      "normalized_value": "R53.83",
+      "bbox_px": [
+        166.67,
+        1053.36,
+        234.17,
+        1076.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "diagnosis_code_set",
+      "value": "0",
+      "normalized_value": "ICD-10-CM",
+      "bbox_px": [
+        714.58,
+        1030.44,
+        725.83,
+        1053.86
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "claim_id",
+      "value": "REF: CLM-260415-04217",
+      "normalized_value": "CLM-260415-04217",
+      "bbox_px": [
+        854.17,
+        209.47,
+        1064.17,
+        230.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        131.25,
+        1205.3,
+        211.25,
+        1226.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        277.08,
+        1205.3,
+        357.08,
+        1226.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        404.17,
+        1205.3,
+        424.17,
+        1226.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.procedure_code",
+      "value": "99213",
+      "normalized_value": "99213",
+      "bbox_px": [
+        495.83,
+        1203.36,
+        552.08,
+        1226.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        789.58,
+        1203.36,
+        800.83,
+        1226.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.1.charge",
+      "value": "250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        916.67,
+        1205.3,
+        976.67,
+        1226.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.1.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1012.5,
+        1203.36,
+        1023.75,
+        1226.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.1.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1137.5,
+        1205.3,
+        1237.5,
+        1226.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        131.25,
+        1255.3,
+        211.25,
+        1276.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        277.08,
+        1255.3,
+        357.08,
+        1276.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        404.17,
+        1255.3,
+        424.17,
+        1276.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.procedure_code",
+      "value": "85025",
+      "normalized_value": "85025",
+      "bbox_px": [
+        495.83,
+        1253.36,
+        552.08,
+        1276.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        789.58,
+        1253.36,
+        800.83,
+        1276.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.2.charge",
+      "value": "100.00",
+      "normalized_value": "100.00",
+      "bbox_px": [
+        916.67,
+        1255.3,
+        976.67,
+        1276.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.2.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1012.5,
+        1253.36,
+        1023.75,
+        1276.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.2.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1137.5,
+        1255.3,
+        1237.5,
+        1276.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.service_date_from",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        131.25,
+        1305.3,
+        211.25,
+        1326.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.service_date_to",
+      "value": "04 15 26",
+      "normalized_value": "2026-04-15",
+      "bbox_px": [
+        277.08,
+        1305.3,
+        357.08,
+        1326.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.place_of_service",
+      "value": "11",
+      "normalized_value": "11",
+      "bbox_px": [
+        404.17,
+        1305.3,
+        424.17,
+        1326.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.procedure_code",
+      "value": "80053",
+      "normalized_value": "80053",
+      "bbox_px": [
+        495.83,
+        1303.36,
+        552.08,
+        1326.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.diagnosis_pointer",
+      "value": "A",
+      "normalized_value": "A",
+      "bbox_px": [
+        789.58,
+        1303.36,
+        800.83,
+        1326.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.3.charge",
+      "value": "250.00",
+      "normalized_value": "250.00",
+      "bbox_px": [
+        916.67,
+        1305.3,
+        976.67,
+        1326.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "lines.3.units",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        1012.5,
+        1303.36,
+        1023.75,
+        1326.78
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "lines.3.rendering_npi",
+      "value": "1999999976",
+      "normalized_value": "1999999976",
+      "bbox_px": [
+        1137.5,
+        1305.3,
+        1237.5,
+        1326.12
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "provider_tax_id",
+      "value": "00-0042170",
+      "normalized_value": "00-0042170",
+      "bbox_px": [
+        131.25,
+        1495.03,
+        243.75,
+        1518.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_account",
+      "value": "PT-04217",
+      "normalized_value": "PT-04217",
+      "bbox_px": [
+        460.42,
+        1495.03,
+        550.42,
+        1518.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "accept_assignment",
+      "value": "X",
+      "normalized_value": "True",
+      "bbox_px": [
+        685.42,
+        1495.03,
+        696.67,
+        1518.44
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "total_charge",
+      "value": "600.00",
+      "normalized_value": "600.00",
+      "bbox_px": [
+        885.42,
+        1495.03,
+        952.92,
+        1518.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_paid",
+      "value": "30.00",
+      "normalized_value": "30.00",
+      "bbox_px": [
+        1056.25,
+        1495.03,
+        1112.5,
+        1518.44
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "facility_npi",
+      "value": "1999999984",
+      "normalized_value": "1999999984",
+      "bbox_px": [
+        475.0,
+        1626.13,
+        575.0,
+        1646.95
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "billing_npi",
+      "value": "1999999984",
+      "normalized_value": "1999999984",
+      "bbox_px": [
+        881.25,
+        1626.13,
+        981.25,
+        1646.95
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1425,
+      1851
+    ],
+    "dpi": 150,
+    "blocks": [
+      {
+        "bbox_px": [
+          854.17,
+          209.47,
+          1064.17,
+          230.28
+        ],
+        "text": "REF: CLM-260415-04217",
+        "key": "claim_id"
+      },
+      {
+        "bbox_px": [
+          579.17,
+          295.03,
+          590.42,
+          318.44
+        ],
+        "text": "X",
+        "key": "coverage_type"
+      },
+      {
+        "bbox_px": [
+          864.58,
+          295.03,
+          977.08,
+          318.44
+        ],
+        "text": "CHP0842719",
+        "key": "member_id"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          345.03,
+          277.5,
+          368.44
+        ],
+        "text": "MORGAN, AVERY",
+        "key": "patient_name"
+      },
+      {
+        "bbox_px": [
+          566.67,
+          345.03,
+          679.17,
+          368.44
+        ],
+        "text": "08 19 1987",
+        "key": "date_of_birth"
+      },
+      {
+        "bbox_px": [
+          818.75,
+          345.03,
+          830.0,
+          368.44
+        ],
+        "text": "X",
+        "key": "sex"
+      },
+      {
+        "bbox_px": [
+          864.58,
+          345.03,
+          1010.83,
+          368.44
+        ],
+        "text": "MORGAN, AVERY",
+        "key": "insured_name"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          396.97,
+          401.25,
+          417.78
+        ],
+        "text": "4607 WILLOW BEND LN APT 204",
+        "key": "patient_address"
+      },
+      {
+        "bbox_px": [
+          610.42,
+          395.03,
+          621.67,
+          418.44
+        ],
+        "text": "X",
+        "key": "relationship"
+      },
+      {
+        "bbox_px": [
+          864.58,
+          396.97,
+          1134.58,
+          417.78
+        ],
+        "text": "4607 WILLOW BEND LN APT 204",
+        "key": "insured_address"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          442.94,
+          198.75,
+          466.36
+        ],
+        "text": "AUSTIN",
+        "key": "patient_city"
+      },
+      {
+        "bbox_px": [
+          510.42,
+          442.94,
+          532.92,
+          466.36
+        ],
+        "text": "TX",
+        "key": "patient_state"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          492.94,
+          187.5,
+          516.36
+        ],
+        "text": "78731",
+        "key": "patient_zip"
+      },
+      {
+        "bbox_px": [
+          345.83,
+          492.94,
+          480.83,
+          516.36
+        ],
+        "text": "512 555 0146",
+        "key": "patient_phone"
+      },
+      {
+        "bbox_px": [
+          864.58,
+          542.94,
+          965.83,
+          566.36
+        ],
+        "text": "GRP-04217",
+        "key": "group_number"
+      },
+      {
+        "bbox_px": [
+          731.25,
+          595.03,
+          742.5,
+          618.44
+        ],
+        "text": "X",
+        "key": "employment_related"
+      },
+      {
+        "bbox_px": [
+          731.25,
+          645.03,
+          742.5,
+          668.44
+        ],
+        "text": "X",
+        "key": "auto_accident_related"
+      },
+      {
+        "bbox_px": [
+          731.25,
+          695.03,
+          742.5,
+          718.44
+        ],
+        "text": "X",
+        "key": "other_accident_related"
+      },
+      {
+        "bbox_px": [
+          864.58,
+          695.03,
+          1044.58,
+          718.44
+        ],
+        "text": "CEDAR CHOICE PPO",
+        "key": "plan_name"
+      },
+      {
+        "bbox_px": [
+          968.75,
+          742.94,
+          980.0,
+          766.36
+        ],
+        "text": "X",
+        "key": "other_health_plan"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          905.44,
+          221.25,
+          928.86
+        ],
+        "text": "04 15 26",
+        "key": "illness_date"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          942.94,
+          266.25,
+          966.36
+        ],
+        "text": "LENA PARK MD",
+        "key": "referring_provider"
+      },
+      {
+        "bbox_px": [
+          612.5,
+          940.86,
+          725.0,
+          964.28
+        ],
+        "text": "1999999976",
+        "key": "referring_npi"
+      },
+      {
+        "bbox_px": [
+          956.25,
+          995.03,
+          967.5,
+          1018.44
+        ],
+        "text": "X",
+        "key": "outside_lab"
+      },
+      {
+        "bbox_px": [
+          714.58,
+          1030.44,
+          725.83,
+          1053.86
+        ],
+        "text": "0",
+        "key": "diagnosis_code_set"
+      },
+      {
+        "bbox_px": [
+          166.67,
+          1053.36,
+          234.17,
+          1076.78
+        ],
+        "text": "R53.83",
+        "key": "diagnosis_code"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          1205.3,
+          211.25,
+          1226.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.1.service_date_from"
+      },
+      {
+        "bbox_px": [
+          277.08,
+          1205.3,
+          357.08,
+          1226.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.1.service_date_to"
+      },
+      {
+        "bbox_px": [
+          404.17,
+          1205.3,
+          424.17,
+          1226.12
+        ],
+        "text": "11",
+        "key": "lines.1.place_of_service"
+      },
+      {
+        "bbox_px": [
+          495.83,
+          1203.36,
+          552.08,
+          1226.78
+        ],
+        "text": "99213",
+        "key": "lines.1.procedure_code"
+      },
+      {
+        "bbox_px": [
+          789.58,
+          1203.36,
+          800.83,
+          1226.78
+        ],
+        "text": "A",
+        "key": "lines.1.diagnosis_pointer"
+      },
+      {
+        "bbox_px": [
+          916.67,
+          1205.3,
+          976.67,
+          1226.12
+        ],
+        "text": "250.00",
+        "key": "lines.1.charge"
+      },
+      {
+        "bbox_px": [
+          1012.5,
+          1203.36,
+          1023.75,
+          1226.78
+        ],
+        "text": "1",
+        "key": "lines.1.units"
+      },
+      {
+        "bbox_px": [
+          1137.5,
+          1205.3,
+          1237.5,
+          1226.12
+        ],
+        "text": "1999999976",
+        "key": "lines.1.rendering_npi"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          1255.3,
+          211.25,
+          1276.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.2.service_date_from"
+      },
+      {
+        "bbox_px": [
+          277.08,
+          1255.3,
+          357.08,
+          1276.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.2.service_date_to"
+      },
+      {
+        "bbox_px": [
+          404.17,
+          1255.3,
+          424.17,
+          1276.12
+        ],
+        "text": "11",
+        "key": "lines.2.place_of_service"
+      },
+      {
+        "bbox_px": [
+          495.83,
+          1253.36,
+          552.08,
+          1276.78
+        ],
+        "text": "85025",
+        "key": "lines.2.procedure_code"
+      },
+      {
+        "bbox_px": [
+          789.58,
+          1253.36,
+          800.83,
+          1276.78
+        ],
+        "text": "A",
+        "key": "lines.2.diagnosis_pointer"
+      },
+      {
+        "bbox_px": [
+          916.67,
+          1255.3,
+          976.67,
+          1276.12
+        ],
+        "text": "100.00",
+        "key": "lines.2.charge"
+      },
+      {
+        "bbox_px": [
+          1012.5,
+          1253.36,
+          1023.75,
+          1276.78
+        ],
+        "text": "1",
+        "key": "lines.2.units"
+      },
+      {
+        "bbox_px": [
+          1137.5,
+          1255.3,
+          1237.5,
+          1276.12
+        ],
+        "text": "1999999976",
+        "key": "lines.2.rendering_npi"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          1305.3,
+          211.25,
+          1326.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.3.service_date_from"
+      },
+      {
+        "bbox_px": [
+          277.08,
+          1305.3,
+          357.08,
+          1326.12
+        ],
+        "text": "04 15 26",
+        "key": "lines.3.service_date_to"
+      },
+      {
+        "bbox_px": [
+          404.17,
+          1305.3,
+          424.17,
+          1326.12
+        ],
+        "text": "11",
+        "key": "lines.3.place_of_service"
+      },
+      {
+        "bbox_px": [
+          495.83,
+          1303.36,
+          552.08,
+          1326.78
+        ],
+        "text": "80053",
+        "key": "lines.3.procedure_code"
+      },
+      {
+        "bbox_px": [
+          789.58,
+          1303.36,
+          800.83,
+          1326.78
+        ],
+        "text": "A",
+        "key": "lines.3.diagnosis_pointer"
+      },
+      {
+        "bbox_px": [
+          916.67,
+          1305.3,
+          976.67,
+          1326.12
+        ],
+        "text": "250.00",
+        "key": "lines.3.charge"
+      },
+      {
+        "bbox_px": [
+          1012.5,
+          1303.36,
+          1023.75,
+          1326.78
+        ],
+        "text": "1",
+        "key": "lines.3.units"
+      },
+      {
+        "bbox_px": [
+          1137.5,
+          1305.3,
+          1237.5,
+          1326.12
+        ],
+        "text": "1999999976",
+        "key": "lines.3.rendering_npi"
+      },
+      {
+        "bbox_px": [
+          131.25,
+          1495.03,
+          243.75,
+          1518.44
+        ],
+        "text": "00-0042170",
+        "key": "provider_tax_id"
+      },
+      {
+        "bbox_px": [
+          460.42,
+          1495.03,
+          550.42,
+          1518.44
+        ],
+        "text": "PT-04217",
+        "key": "patient_account"
+      },
+      {
+        "bbox_px": [
+          685.42,
+          1495.03,
+          696.67,
+          1518.44
+        ],
+        "text": "X",
+        "key": "accept_assignment"
+      },
+      {
+        "bbox_px": [
+          885.42,
+          1495.03,
+          952.92,
+          1518.44
+        ],
+        "text": "600.00",
+        "key": "total_charge"
+      },
+      {
+        "bbox_px": [
+          1056.25,
+          1495.03,
+          1112.5,
+          1518.44
+        ],
+        "text": "30.00",
+        "key": "amount_paid"
+      },
+      {
+        "bbox_px": [
+          475.0,
+          1626.13,
+          575.0,
+          1646.95
+        ],
+        "text": "1999999984",
+        "key": "facility_npi"
+      },
+      {
+        "bbox_px": [
+          881.25,
+          1626.13,
+          981.25,
+          1646.95
+        ],
+        "text": "1999999984",
+        "key": "billing_npi"
+      }
+    ],
+    "tables": [],
+    "columns": 1
+  },
+  "dataset": {
+    "page_id": "insurance__cms1500_claim__p1",
+    "pack": "insurance",
+    "document": "cms1500_claim",
+    "family": "cms1500_claim",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1425,
+      1851
+    ]
+  },
+  "gt_doclang_xml": "<doclang version=\"0.9\">\n  <head>\n    <default_resolution width=\"1425\" height=\"1851\"/>\n  </head>\n  <field_region>\n    <location value=\"131\"/>\n    <location value=\"209\"/>\n    <location value=\"1238\"/>\n    <location value=\"1647\"/>\n    <field_item>\n      <key>coverage_type</key>\n      <value>\n        <location value=\"579\"/>\n        <location value=\"295\"/>\n        <location value=\"590\"/>\n        <location value=\"318\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>member_id</key>\n      <value>\n        <location value=\"865\"/>\n        <location value=\"295\"/>\n        <location value=\"977\"/>\n        <location value=\"318\"/>\n        CHP0842719\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_name</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"345\"/>\n        <location value=\"278\"/>\n        <location value=\"368\"/>\n        MORGAN, AVERY\n      </value>\n    </field_item>\n    <field_item>\n      <key>date_of_birth</key>\n      <value>\n        <location value=\"567\"/>\n        <location value=\"345\"/>\n        <location value=\"679\"/>\n        <location value=\"368\"/>\n        08 19 1987\n      </value>\n    </field_item>\n    <field_item>\n      <key>sex</key>\n      <value>\n        <location value=\"819\"/>\n        <location value=\"345\"/>\n        <location value=\"830\"/>\n        <location value=\"368\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>insured_name</key>\n      <value>\n        <location value=\"865\"/>\n        <location value=\"345\"/>\n        <location value=\"1011\"/>\n        <location value=\"368\"/>\n        MORGAN, AVERY\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_address</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"397\"/>\n        <location value=\"401\"/>\n        <location value=\"418\"/>\n        4607 WILLOW BEND LN APT 204\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_city</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"443\"/>\n        <location value=\"199\"/>\n        <location value=\"466\"/>\n        AUSTIN\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_state</key>\n      <value>\n        <location value=\"510\"/>\n        <location value=\"443\"/>\n        <location value=\"533\"/>\n        <location value=\"466\"/>\n        TX\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_zip</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"493\"/>\n        <location value=\"188\"/>\n        <location value=\"516\"/>\n        78731\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_phone</key>\n      <value>\n        <location value=\"346\"/>\n        <location value=\"493\"/>\n        <location value=\"481\"/>\n        <location value=\"516\"/>\n        512 555 0146\n      </value>\n    </field_item>\n    <field_item>\n      <key>relationship</key>\n      <value>\n        <location value=\"610\"/>\n        <location value=\"395\"/>\n        <location value=\"622\"/>\n        <location value=\"418\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>insured_address</key>\n      <value>\n        <location value=\"865\"/>\n        <location value=\"397\"/>\n        <location value=\"1135\"/>\n        <location value=\"418\"/>\n        4607 WILLOW BEND LN APT 204\n      </value>\n    </field_item>\n    <field_item>\n      <key>group_number</key>\n      <value>\n        <location value=\"865\"/>\n        <location value=\"543\"/>\n        <location value=\"966\"/>\n        <location value=\"566\"/>\n        GRP-04217\n      </value>\n    </field_item>\n    <field_item>\n      <key>employment_related</key>\n      <value>\n        <location value=\"731\"/>\n        <location value=\"595\"/>\n        <location value=\"742\"/>\n        <location value=\"618\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>auto_accident_related</key>\n      <value>\n        <location value=\"731\"/>\n        <location value=\"645\"/>\n        <location value=\"742\"/>\n        <location value=\"668\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>other_accident_related</key>\n      <value>\n        <location value=\"731\"/>\n        <location value=\"695\"/>\n        <location value=\"742\"/>\n        <location value=\"718\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>other_health_plan</key>\n      <value>\n        <location value=\"969\"/>\n        <location value=\"743\"/>\n        <location value=\"980\"/>\n        <location value=\"766\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>plan_name</key>\n      <value>\n        <location value=\"865\"/>\n        <location value=\"695\"/>\n        <location value=\"1045\"/>\n        <location value=\"718\"/>\n        CEDAR CHOICE PPO\n      </value>\n    </field_item>\n    <field_item>\n      <key>illness_date</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"905\"/>\n        <location value=\"221\"/>\n        <location value=\"929\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>referring_provider</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"943\"/>\n        <location value=\"266\"/>\n        <location value=\"966\"/>\n        LENA PARK MD\n      </value>\n    </field_item>\n    <field_item>\n      <key>referring_npi</key>\n      <value>\n        <location value=\"612\"/>\n        <location value=\"941\"/>\n        <location value=\"725\"/>\n        <location value=\"964\"/>\n        1999999976\n      </value>\n    </field_item>\n    <field_item>\n      <key>outside_lab</key>\n      <value>\n        <location value=\"956\"/>\n        <location value=\"995\"/>\n        <location value=\"968\"/>\n        <location value=\"1018\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>diagnosis_code</key>\n      <value>\n        <location value=\"167\"/>\n        <location value=\"1053\"/>\n        <location value=\"234\"/>\n        <location value=\"1077\"/>\n        R53.83\n      </value>\n    </field_item>\n    <field_item>\n      <key>diagnosis_code_set</key>\n      <value>\n        <location value=\"715\"/>\n        <location value=\"1030\"/>\n        <location value=\"726\"/>\n        <location value=\"1054\"/>\n        0\n      </value>\n    </field_item>\n    <field_item>\n      <key>claim_id</key>\n      <value>\n        <location value=\"854\"/>\n        <location value=\"209\"/>\n        <location value=\"1064\"/>\n        <location value=\"230\"/>\n        REF: CLM-260415-04217\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.service_date_from</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"1205\"/>\n        <location value=\"211\"/>\n        <location value=\"1226\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.service_date_to</key>\n      <value>\n        <location value=\"277\"/>\n        <location value=\"1205\"/>\n        <location value=\"357\"/>\n        <location value=\"1226\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.place_of_service</key>\n      <value>\n        <location value=\"404\"/>\n        <location value=\"1205\"/>\n        <location value=\"424\"/>\n        <location value=\"1226\"/>\n        11\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.procedure_code</key>\n      <value>\n        <location value=\"496\"/>\n        <location value=\"1203\"/>\n        <location value=\"552\"/>\n        <location value=\"1227\"/>\n        99213\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.diagnosis_pointer</key>\n      <value>\n        <location value=\"790\"/>\n        <location value=\"1203\"/>\n        <location value=\"801\"/>\n        <location value=\"1227\"/>\n        A\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.charge</key>\n      <value>\n        <location value=\"917\"/>\n        <location value=\"1205\"/>\n        <location value=\"977\"/>\n        <location value=\"1226\"/>\n        250.00\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.units</key>\n      <value>\n        <location value=\"1012\"/>\n        <location value=\"1203\"/>\n        <location value=\"1024\"/>\n        <location value=\"1227\"/>\n        1\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.1.rendering_npi</key>\n      <value>\n        <location value=\"1138\"/>\n        <location value=\"1205\"/>\n        <location value=\"1238\"/>\n        <location value=\"1226\"/>\n        1999999976\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.service_date_from</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"1255\"/>\n        <location value=\"211\"/>\n        <location value=\"1276\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.service_date_to</key>\n      <value>\n        <location value=\"277\"/>\n        <location value=\"1255\"/>\n        <location value=\"357\"/>\n        <location value=\"1276\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.place_of_service</key>\n      <value>\n        <location value=\"404\"/>\n        <location value=\"1255\"/>\n        <location value=\"424\"/>\n        <location value=\"1276\"/>\n        11\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.procedure_code</key>\n      <value>\n        <location value=\"496\"/>\n        <location value=\"1253\"/>\n        <location value=\"552\"/>\n        <location value=\"1277\"/>\n        85025\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.diagnosis_pointer</key>\n      <value>\n        <location value=\"790\"/>\n        <location value=\"1253\"/>\n        <location value=\"801\"/>\n        <location value=\"1277\"/>\n        A\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.charge</key>\n      <value>\n        <location value=\"917\"/>\n        <location value=\"1255\"/>\n        <location value=\"977\"/>\n        <location value=\"1276\"/>\n        100.00\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.units</key>\n      <value>\n        <location value=\"1012\"/>\n        <location value=\"1253\"/>\n        <location value=\"1024\"/>\n        <location value=\"1277\"/>\n        1\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.2.rendering_npi</key>\n      <value>\n        <location value=\"1138\"/>\n        <location value=\"1255\"/>\n        <location value=\"1238\"/>\n        <location value=\"1276\"/>\n        1999999976\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.service_date_from</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"1305\"/>\n        <location value=\"211\"/>\n        <location value=\"1326\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.service_date_to</key>\n      <value>\n        <location value=\"277\"/>\n        <location value=\"1305\"/>\n        <location value=\"357\"/>\n        <location value=\"1326\"/>\n        04 15 26\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.place_of_service</key>\n      <value>\n        <location value=\"404\"/>\n        <location value=\"1305\"/>\n        <location value=\"424\"/>\n        <location value=\"1326\"/>\n        11\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.procedure_code</key>\n      <value>\n        <location value=\"496\"/>\n        <location value=\"1303\"/>\n        <location value=\"552\"/>\n        <location value=\"1327\"/>\n        80053\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.diagnosis_pointer</key>\n      <value>\n        <location value=\"790\"/>\n        <location value=\"1303\"/>\n        <location value=\"801\"/>\n        <location value=\"1327\"/>\n        A\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.charge</key>\n      <value>\n        <location value=\"917\"/>\n        <location value=\"1305\"/>\n        <location value=\"977\"/>\n        <location value=\"1326\"/>\n        250.00\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.units</key>\n      <value>\n        <location value=\"1012\"/>\n        <location value=\"1303\"/>\n        <location value=\"1024\"/>\n        <location value=\"1327\"/>\n        1\n      </value>\n    </field_item>\n    <field_item>\n      <key>lines.3.rendering_npi</key>\n      <value>\n        <location value=\"1138\"/>\n        <location value=\"1305\"/>\n        <location value=\"1238\"/>\n        <location value=\"1326\"/>\n        1999999976\n      </value>\n    </field_item>\n    <field_item>\n      <key>provider_tax_id</key>\n      <value>\n        <location value=\"131\"/>\n        <location value=\"1495\"/>\n        <location value=\"244\"/>\n        <location value=\"1518\"/>\n        00-0042170\n      </value>\n    </field_item>\n    <field_item>\n      <key>patient_account</key>\n      <value>\n        <location value=\"460\"/>\n        <location value=\"1495\"/>\n        <location value=\"550\"/>\n        <location value=\"1518\"/>\n        PT-04217\n      </value>\n    </field_item>\n    <field_item>\n      <key>accept_assignment</key>\n      <value>\n        <location value=\"685\"/>\n        <location value=\"1495\"/>\n        <location value=\"697\"/>\n        <location value=\"1518\"/>\n        X\n      </value>\n    </field_item>\n    <field_item>\n      <key>total_charge</key>\n      <value>\n        <location value=\"885\"/>\n        <location value=\"1495\"/>\n        <location value=\"953\"/>\n        <location value=\"1518\"/>\n        600.00\n      </value>\n    </field_item>\n    <field_item>\n      <key>amount_paid</key>\n      <value>\n        <location value=\"1056\"/>\n        <location value=\"1495\"/>\n        <location value=\"1112\"/>\n        <location value=\"1518\"/>\n        30.00\n      </value>\n    </field_item>\n    <field_item>\n      <key>facility_npi</key>\n      <value>\n        <location value=\"475\"/>\n        <location value=\"1626\"/>\n        <location value=\"575\"/>\n        <location value=\"1647\"/>\n        1999999984\n      </value>\n    </field_item>\n    <field_item>\n      <key>billing_npi</key>\n      <value>\n        <location value=\"881\"/>\n        <location value=\"1626\"/>\n        <location value=\"981\"/>\n        <location value=\"1647\"/>\n        1999999984\n      </value>\n    </field_item>\n  </field_region>\n</doclang>"
+}

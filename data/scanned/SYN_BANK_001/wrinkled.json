@@ -1,0 +1,150 @@
+{
+  "source_master_id": "SYN_BANK_001",
+  "condition": "wrinkled",
+  "random_seed": 1577413919,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 503.41661,
+        "cy": 1384.6356,
+        "theta": 2.42793,
+        "width": 18.25556,
+        "depth": 0.10885,
+        "displacement": 1.36779
+      },
+      {
+        "cx": 504.38552,
+        "cy": 1497.02922,
+        "theta": 0.05988,
+        "width": 34.32305,
+        "depth": 0.1077,
+        "displacement": 1.02206
+      },
+      {
+        "cx": 1121.38788,
+        "cy": 150.29959,
+        "theta": 0.66614,
+        "width": 29.0405,
+        "depth": 0.07467,
+        "displacement": 0.48634
+      },
+      {
+        "cx": 987.67283,
+        "cy": 822.377,
+        "theta": 0.98209,
+        "width": 11.92511,
+        "depth": 0.08173,
+        "displacement": 0.70498
+      },
+      {
+        "cx": 1185.44449,
+        "cy": 599.48646,
+        "theta": 1.36918,
+        "width": 13.11785,
+        "depth": 0.10743,
+        "displacement": 0.84222
+      },
+      {
+        "cx": 750.63851,
+        "cy": 627.63049,
+        "theta": 1.72955,
+        "width": 18.41533,
+        "depth": 0.08976,
+        "displacement": 0.96929
+      },
+      {
+        "cx": 457.87599,
+        "cy": 322.04125,
+        "theta": 1.81175,
+        "width": 19.11453,
+        "depth": 0.05457,
+        "displacement": 0.9641
+      },
+      {
+        "cx": 1244.91149,
+        "cy": 221.62154,
+        "theta": 1.98261,
+        "width": 35.03754,
+        "depth": 0.08392,
+        "displacement": 0.61158
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "customer_name",
+      "value": "Sofia Tanaka",
+      "normalized_value": "Sofia Tanaka",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "account_number",
+      "value": "4956-4272-7440",
+      "normalized_value": "4956-4272-7440",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "statement_date",
+      "value": "09/01/2026",
+      "normalized_value": "09/01/2026",
+      "bbox_px": [
+        112.5,
+        237.8,
+        1162.5,
+        334.8
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "closing_balance",
+      "value": "$4,800.95",
+      "normalized_value": "$4,800.95",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount_due",
+      "value": "$161.21",
+      "normalized_value": "$161.21",
+      "bbox_px": [
+        112.5,
+        801.6,
+        1162.5,
+        867.6
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

@@ -1,0 +1,111 @@
+{
+  "source_master_id": "SYN_MAGAZINE_001",
+  "condition": "wrinkled",
+  "random_seed": 3145807458,
+  "augmentation_parameters": {
+    "severity": 0.65,
+    "n_creases": 8,
+    "creases": [
+      {
+        "cx": 1130.9917,
+        "cy": 1084.72564,
+        "theta": 0.55921,
+        "width": 33.00423,
+        "depth": 0.04837,
+        "displacement": 1.1463
+      },
+      {
+        "cx": 47.54744,
+        "cy": 1171.46141,
+        "theta": 0.8413,
+        "width": 30.98533,
+        "depth": 0.06539,
+        "displacement": 0.643
+      },
+      {
+        "cx": 128.59074,
+        "cy": 611.42123,
+        "theta": 0.30192,
+        "width": 14.32864,
+        "depth": 0.07905,
+        "displacement": 0.61563
+      },
+      {
+        "cx": 92.00301,
+        "cy": 347.55955,
+        "theta": 0.96755,
+        "width": 14.45294,
+        "depth": 0.06656,
+        "displacement": 0.85463
+      },
+      {
+        "cx": 524.75152,
+        "cy": 302.8014,
+        "theta": 1.45541,
+        "width": 15.90602,
+        "depth": 0.07163,
+        "displacement": 1.30583
+      },
+      {
+        "cx": 929.12004,
+        "cy": 255.56596,
+        "theta": 1.57496,
+        "width": 27.24632,
+        "depth": 0.09377,
+        "displacement": 0.72242
+      },
+      {
+        "cx": 531.9989,
+        "cy": 1549.74593,
+        "theta": 0.55819,
+        "width": 21.33625,
+        "depth": 0.08715,
+        "displacement": 1.1448
+      },
+      {
+        "cx": 929.86049,
+        "cy": 240.23569,
+        "theta": 0.03471,
+        "width": 19.06197,
+        "depth": 0.10143,
+        "displacement": 0.50658
+      }
+    ]
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "12/20/2026",
+      "normalized_value": "12/20/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Marcus Brooks",
+      "normalized_value": "Marcus Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

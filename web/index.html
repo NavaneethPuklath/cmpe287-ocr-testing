@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CMPE 287 · OCR Testing Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>OCR Testing Dashboard</h1>
+    <p class="sub">CMPE 287 · master/scan matching · Adobe PDF Services OCR · test validation &amp; coverage</p>
+  </div>
+  <div id="mode-badge" class="badge">…</div>
+</header>
+<nav id="tabs">
+  <button data-tab="dashboard" class="active">Dashboard</button>
+  <button data-tab="d3">Adobe Scan D3</button>
+  <button data-tab="doctests">Document tests</button>
+  <button data-tab="workspace">Upload &amp; Compare</button>
+  <button data-tab="dataset">Dataset</button>
+  <button data-tab="masters">Master documents</button>
+  <button data-tab="scan">Scan testing</button>
+  <button data-tab="results">Results</button>
+  <button data-tab="comparison">Comparison</button>
+  <button data-tab="testcases">Test cases</button>
+  <button data-tab="coverage">Coverage</button>
+  <button data-tab="reports">Reports</button>
+</nav>
+<main>
+  <!-- MAIN DASHBOARD -->
+  <section id="tab-dashboard" class="tab active">
+    <div class="row space"><h2>OCR test dashboard</h2><span id="dash-engine" class="hint"></span></div>
+    <div id="dash-running"></div>
+    <div class="cards" id="dash-kpis"></div>
+    <div class="charts" id="dash-charts"></div>
+    <div id="dash-engines"></div>
+    <h3>Documents</h3>
+    <div class="table-wrap"><table id="dash-docs"></table></div>
+    <h3>Test cases (all pages)</h3>
+    <div class="table-wrap"><table id="dash-cases"></table></div>
+    <div class="split2">
+      <div><h3>Decision table</h3><div class="table-wrap"><table id="dash-decision"></table></div></div>
+      <div><h3>Results by category</h3><div class="table-wrap"><table id="dash-cats"></table></div></div>
+    </div>
+    <h3>Input contexts (every page)</h3>
+    <div class="table-wrap"><table id="dash-contexts"></table></div>
+  </section>
+
+  <!-- DELIVERABLE 3: ADOBE SCAN ON THE ANDROID EMULATOR -->
+  <section id="tab-d3" class="tab">
+    <div class="row space"><h2>Deliverable 3 test automation</h2><span id="d3-folder" class="hint"></span></div>
+    <p class="hint">Each test image is OCR'd by the suite's engine (Adobe Scan on the Android emulator, driven by Appium, or local
+      Tesseract) and scored against its ground truth. Pass = character accuracy &ge; 95% on the feature under test,
+      every exact value right, and the reading-order / caption / script / noise checks that apply.</p>
+    <nav class="subtabs" id="d3-suites"></nav>
+    <div class="docpanel">
+      <div id="d3-status"></div>
+      <div class="cards" id="d3-kpis"></div>
+      <div class="charts" id="d3-charts"></div>
+      <div class="split2">
+        <div><h3>3D model coverage</h3><div class="detail"><pre id="d3-coverage" class="plain"></pre></div></div>
+        <div><h3>Decision table rules</h3><div class="table-wrap"><table id="d3-rules"></table></div></div>
+      </div>
+      <h3>Input contexts</h3>
+      <div class="table-wrap"><table id="d3-contexts"></table></div>
+      <div class="row space"><h3>Test cases <span class="count" id="d3-count"></span></h3>
+        <div class="row">
+          <label>Result <select id="d3-f-result"><option value="">all</option><option>Pass</option><option>Fail</option><option value="-">not run yet</option></select></label>
+          <label>Augmentation <select id="d3-f-aug"><option value="">all</option></select></label>
+          <label>Search <input id="d3-f-q" placeholder="test id, feature, context"></label>
+        </div>
+      </div>
+      <div class="table-wrap"><table id="d3-cases"></table></div>
+      <div id="d3-detail"></div>
+    </div>
+  </section>
+
+  <!-- DOCUMENT TESTS -->
+  <section id="tab-doctests" class="tab">
+    <h2>Document tests</h2>
+    <p class="hint">Upload multi-page PDFs (or images), or a whole folder. The chosen master page (default page 1) is analysed
+      first and turned into a test plan of 46 checks; then every page is OCR'd with Tesseract and checked against it.</p>
+    <form id="dt-form" class="grid-form">
+      <label class="wide">PDF documents (one or more) <input type="file" name="files" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" multiple></label>
+      <label class="wide">…or a whole folder (sub-folders included) <input type="file" name="folder" webkitdirectory directory multiple></label>
+      <label class="wide">Loose images in a folder <select name="images"><option value="group">Combine per sub-folder into one document (first image = master)</option><option value="separate">Test each image as its own document</option></select></label>
+      <div id="dt-selection" class="hint wide"></div>
+      <fieldset class="wide engines"><legend>OCR engines to test (pick one or more – several give a side-by-side comparison)</legend>
+        <label class="check"><input type="checkbox" name="eng" value="scan_text" checked> <b>Scanner app's own OCR</b> – text layer embedded by Adobe Scan (needs text recognition on in the app)</label>
+        <label class="check"><input type="checkbox" name="eng" value="tesseract" checked> <b>Tesseract</b> – local OCR of the scan images (baseline)</label>
+        <label class="check"><input type="checkbox" name="eng" value="adobe" id="dt-eng-adobe"> <b>Adobe PDF Services API</b> – cloud OCR + Extract <span class="hint" id="dt-engine-note"></span></label>
+      </fieldset>
+      <label>Master page number <input type="number" name="master_page" value="1" min="1"></label>
+      <label>Language <select name="language"><option value="english">English</option><option value="hindi">Hindi</option></select></label>
+      <label class="wide">Ground truth of the master page (optional, single document) <textarea name="ground_truth_text" rows="2" placeholder="Leave empty: known documents use their verified profile; otherwise the master page's own OCR is the reference."></textarea></label>
+      <button type="submit">Analyse master &amp; run all page tests</button>
+    </form>
+    <div id="dt-status" class="status-line"></div>
+    <nav class="subtabs" id="dt-doc-tabs"></nav>
+    <div id="dt-doc"></div>
+  </section>
+
+  <!-- UPLOAD & COMPARE -->
+  <section id="tab-workspace" class="tab">
+    <h2>Upload &amp; Compare</h2>
+    <p class="hint">1) Upload originals as <b>Master documents</b> and scans/photos as <b>Test documents</b>.
+      2) Press <b>Compare all</b>. 3) Open any test document to see its full report.</p>
+
+    <form id="ws-form" class="ws-upload">
+      <div class="role-switch" role="radiogroup" aria-label="Document role">
+        <label class="role-opt"><input type="radio" name="role" value="master" checked>
+          <span><b>Master document</b><small>the original / reference version</small></span></label>
+        <label class="role-opt"><input type="radio" name="role" value="test">
+          <span><b>Test document</b><small>a scan or photo to check against the masters</small></span></label>
+      </div>
+      <div class="grid-form flat">
+        <label class="wide">Files (PDF, PNG, JPG, TIFF; several allowed)
+          <input type="file" name="files" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" multiple required></label>
+        <label>Language <select name="language"><option value="english">English</option><option value="hindi">Hindi</option><option value="marathi">Marathi</option><option value="bengali">Bengali</option></select></label>
+        <!-- master-only -->
+        <label class="for-master">Document name (single file; default = file name) <input name="document_name" maxlength="200"></label>
+        <label class="for-master">Document type <select name="document_type" id="ws-doc-type"></select></label>
+        <label class="for-master wide">Ground-truth text (optional; single file) <textarea name="ground_truth_text" rows="3" placeholder="Exact text of the master. Leave empty for a text PDF: its embedded text is used automatically."></textarea></label>
+        <label class="for-master">…or ground-truth file (.txt / .json) <input type="file" name="ground_truth_file" accept=".txt,.json"></label>
+        <label class="for-master check"><input type="checkbox" name="derive_gt_with_ocr" value="true"> Create ground truth with Adobe OCR if none (unverified)</label>
+        <!-- test-only -->
+        <label class="for-test">Known condition (optional) <select name="source_condition" id="ws-cond"><option value="">unknown</option></select></label>
+        <label class="for-test">Expected master (optional, validates matching) <select name="expected_master_id" id="ws-expected"><option value="">let the system find it</option></select></label>
+      </div>
+      <button type="submit" id="ws-upload-btn">Upload as master document</button>
+    </form>
+    <div id="ws-msg" class="status-line"></div>
+
+    <div class="ws-lists">
+      <div><h3>Master documents <span class="count" id="ws-master-count"></span></h3><div class="table-wrap"><table id="ws-masters"></table></div></div>
+      <div><h3>Test documents <span class="count" id="ws-test-count"></span></h3><div class="table-wrap"><table id="ws-tests"></table></div></div>
+    </div>
+
+    <form id="ws-compare-form" class="row compare-bar">
+      <label>Compare against
+        <select name="scope"><option value="workspace">only masters uploaded here</option><option value="all">all registered masters (incl. dataset)</option></select></label>
+      <label><input type="checkbox" name="recompare" value="true"> re-compare documents already compared</label>
+      <button type="submit" class="big-btn">Compare all</button>
+    </form>
+    <div id="ws-compare-status" class="status-line"></div>
+
+    <h3>Comparison results</h3>
+    <div class="table-wrap"><table id="ws-results"></table></div>
+    <div id="ws-report"></div>
+  </section>
+
+  <!-- DATASET -->
+  <section id="tab-dataset" class="tab">
+    <h2>Dataset management</h2>
+    <p class="hint">Gritworks/docling-degraded-scan-bench: <code>clean</code> pages are masters, degraded pages are scans.
+      Synthetic handouts, bank letters, magazines, forms and Hindi/English sheets add full-page ground truth.</p>
+    <div class="cards" id="dataset-cards"></div>
+    <form id="download-form" class="row">
+      <label>Pages to sample <input type="number" name="max_pages" value="8" min="1" max="37"></label>
+      <label><input type="checkbox" name="include_synthetic" checked> include synthetic masters</label>
+      <button type="submit">Download &amp; prepare dataset</button>
+      <button type="button" id="register-btn" class="secondary">Register prepared masters</button>
+    </form>
+    <div id="job-status" class="status-line"></div>
+    <h3>Conditions available</h3>
+    <div id="conditions-list" class="chips"></div>
+  </section>
+
+  <!-- MASTERS -->
+  <section id="tab-masters" class="tab">
+    <h2>Master documents</h2>
+    <form id="master-form" class="grid-form">
+      <label>Document file <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" required></label>
+      <label>Document name <input name="document_name" required maxlength="200"></label>
+      <label>Document type <select name="document_type" id="doc-type-select"></select></label>
+      <label>Language <select name="language"><option value="english">English</option><option value="hindi">Hindi</option><option value="marathi">Marathi</option><option value="bengali">Bengali</option></select></label>
+      <label class="wide">Ground-truth text (optional) <textarea name="ground_truth_text" rows="3"></textarea></label>
+      <label>…or ground-truth file (.txt / .json) <input type="file" name="ground_truth_file" accept=".txt,.json"></label>
+      <button type="submit">Register master</button>
+    </form>
+    <div id="master-msg" class="status-line"></div>
+    <div class="split">
+      <div class="table-wrap"><table id="masters-table"></table></div>
+      <div id="master-detail" class="detail"></div>
+    </div>
+  </section>
+
+  <!-- SCAN TESTING -->
+  <section id="tab-scan" class="tab">
+    <h2>Scan testing</h2>
+    <form id="scan-form" class="grid-form">
+      <label>Scanned document <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" required></label>
+      <label>Language <select name="language"><option value="english">English</option><option value="hindi">Hindi</option><option value="marathi">Marathi</option><option value="bengali">Bengali</option></select></label>
+      <label>Known condition (optional) <select name="source_condition" id="cond-select"><option value="">unknown</option></select></label>
+      <label>Expected master (optional, for validation) <select name="expected_master_id" id="expected-master"><option value="">unknown</option></select></label>
+      <button type="submit">Upload &amp; start OCR test</button>
+    </form>
+    <div id="scan-status" class="status-line"></div>
+    <div id="scan-result"></div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="tab-results" class="tab">
+    <h2>Results</h2>
+    <div class="row"><button id="refresh-results" class="secondary">Refresh</button>
+      <span class="hint">Click a row to open the comparison view.</span></div>
+    <div class="table-wrap"><table id="results-table"></table></div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section id="tab-comparison" class="tab">
+    <h2>Comparison view</h2>
+    <div id="comparison"><p class="hint">Select a result in the Results tab.</p></div>
+  </section>
+
+  <!-- TEST CASES -->
+  <section id="tab-testcases" class="tab">
+    <h2>Generated test cases</h2>
+    <form id="run-form" class="row">
+      <button type="button" id="gen-btn" class="secondary">Generate test cases</button>
+      <label>Limit <input type="number" name="limit" min="1" placeholder="all"></label>
+      <label>Condition <select name="condition" id="run-cond"><option value="">all</option></select></label>
+      <label>Category <select name="category"><option value="">all</option><option>positive</option><option>negative_unregistered</option><option>field_validation</option><option>ocr_failure</option></select></label>
+      <label><input type="checkbox" name="only_not_run" value="true"> only not run</label>
+      <button type="submit">Run test cases</button>
+    </form>
+    <div id="run-status" class="status-line"></div>
+    <div class="table-wrap"><table id="testcases-table"></table></div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section id="tab-coverage" class="tab">
+    <h2>Coverage</h2>
+    <div class="cards" id="coverage-cards"></div>
+    <div class="charts" id="coverage-charts"></div>
+    <h3>Document type × condition matrix (executed test cases)</h3>
+    <div class="table-wrap"><table id="matrix-table"></table></div>
+    <h3>Decision table</h3>
+    <div class="table-wrap"><table id="decision-table"></table></div>
+    <h3>Fields with the highest error rate</h3>
+    <div class="table-wrap"><table id="fields-table"></table></div>
+  </section>
+
+  <!-- REPORTS -->
+  <section id="tab-reports" class="tab">
+    <h2>Reports</h2>
+    <p>Export every executed test case (one CSV row per test case) with coverage statistics.</p>
+    <div class="row">
+      <a class="button" href="/api/reports/export?format=csv">Download CSV</a>
+      <a class="button" href="/api/reports/export?format=json">Download JSON</a>
+      <a class="button" href="/api/reports/export?format=pdf">Download PDF</a>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

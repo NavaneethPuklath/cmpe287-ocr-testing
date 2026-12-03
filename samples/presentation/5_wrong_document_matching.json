@@ -1,0 +1,73 @@
+{
+  "scenario": "Look-alike bank letter (same template) that is NOT registered: must not be matched",
+  "test_case": {
+    "test_case_id": "TC__SYN_BANK_003__clean__holdout",
+    "category": "negative_unregistered",
+    "document_type": "bank_statement",
+    "language": "english",
+    "condition": "clean",
+    "file_type": "png",
+    "expected_master_id": "__NO_MASTER__",
+    "expected_result": "REVIEW_REQUIRED"
+  },
+  "result": {
+    "test_id": "TC__SYN_BANK_003__clean__holdout",
+    "master_id": null,
+    "condition": "clean",
+    "detected_condition": "clean",
+    "match_score": 0.6892,
+    "match_status": "UNMATCHED",
+    "confidence_level": "LOW",
+    "matched_master_id": null,
+    "character_accuracy": null,
+    "word_accuracy": null,
+    "character_error_rate": null,
+    "word_error_rate": null,
+    "field_accuracy": null,
+    "missing_words": null,
+    "incorrect_words": null,
+    "extra_words": null,
+    "reading_order_accuracy": null,
+    "important_fields_failed": [],
+    "processing_time_ms": 172.3,
+    "status": "REVIEW_REQUIRED",
+    "status_display": "REVIEW_REQUIRED (MOCK_MODE)",
+    "decision_rule": "R4",
+    "decision_reason": "Match confidence 68.9% is below 80%",
+    "ocr_mode": "MOCK_MODE"
+  },
+  "validation": "MET",
+  "top_candidates": [
+    {
+      "master_id": "SYN_BANK_001",
+      "score": 0.6892,
+      "signals": {
+        "text": 0.2288,
+        "visual": 0.9922,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_BANK_002",
+      "score": 0.6825,
+      "signals": {
+        "text": 0.2063,
+        "visual": 1.0,
+        "layout": 1.0,
+        "page_count": 1.0
+      }
+    },
+    {
+      "master_id": "SYN_HANDOUT_001",
+      "score": 0.2032,
+      "signals": {
+        "text": 0.0,
+        "visual": 0.176,
+        "layout": 0.2521,
+        "page_count": 1.0
+      }
+    }
+  ],
+  "field_errors": []
+}

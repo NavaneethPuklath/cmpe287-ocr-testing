@@ -1,0 +1,154 @@
+{
+  "master_id": "SYN_HIEN_002",
+  "document_name": "Hindi/English - शुल्क रसीद / Fee Receipt",
+  "document_type": "hindi_english",
+  "language": "hindi",
+  "script": "Devanagari",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "शुल्क रसीद / Fee Receipt\n\nसंदर्भ संख्या / Reference No.: REF/2026/2120\nदिनांक / Date: 23/02/2026\nराशि / Amount: ₹ 12,374.00\n\nयह रसीद विद्यालय शुल्क के भुगतान की पुष्टि करती है।\n\nThis receipt confirms payment of the school fee.\n\nकिसी भी प्रश्न के लिए कार्यालय से संपर्क करें।\n\nFor any questions please contact the office.\n\nशाखा प्रबंधक / Branch Manager",
+  "fields": [
+    {
+      "key": "reference_number",
+      "value": "REF/2026/2120",
+      "normalized_value": "REF/2026/2120",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "notice_date",
+      "value": "23/02/2026",
+      "normalized_value": "23/02/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount",
+      "value": "₹ 12,374.00",
+      "normalized_value": "₹ 12,374.00",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 1,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "शुल्क रसीद / Fee Receipt",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          284.5
+        ],
+        "text": "संदर्भ संख्या / Reference No.: REF/2026/2120\nदिनांक / Date: 23/02/2026\nराशि / Amount: ₹ 12,374.00",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          305.3,
+          1162.5,
+          340.4
+        ],
+        "text": "यह रसीद विद्यालय शुल्क के भुगतान की पुष्टि करती है।",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          361.3,
+          1162.5,
+          396.4
+        ],
+        "text": "This receipt confirms payment of the school fee.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          417.2,
+          1162.5,
+          452.3
+        ],
+        "text": "किसी भी प्रश्न के लिए कार्यालय से संपर्क करें।",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          473.1,
+          1162.5,
+          508.2
+        ],
+        "text": "For any questions please contact the office.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "small",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          529.1,
+          1162.5,
+          558.5
+        ],
+        "text": "शाखा प्रबंधक / Branch Manager",
+        "reading_order": 6
+      }
+    ],
+    "tables": []
+  }
+}

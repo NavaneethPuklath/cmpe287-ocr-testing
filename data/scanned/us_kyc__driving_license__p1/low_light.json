@@ -1,0 +1,158 @@
+{
+  "source_master_id": "us_kyc__driving_license__p1",
+  "condition": "low_light",
+  "origin": "dataset",
+  "random_seed": 3017144539,
+  "augmentation_parameters": {
+    "gamma": 2.2,
+    "noise_sd": 0.0346,
+    "vignette": 0.35,
+    "seed": 3017144539
+  },
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "license_number",
+      "value": "D0004217",
+      "normalized_value": "D0004217",
+      "bbox_px": [
+        602.08,
+        251.25,
+        794.33,
+        308.62
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "expiry_date",
+      "value": "08/14/2032",
+      "normalized_value": "2032-08-14",
+      "bbox_px": [
+        614.58,
+        320.44,
+        791.81,
+        369.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "surname",
+      "value": "PATEL",
+      "normalized_value": "PATEL",
+      "bbox_px": [
+        593.75,
+        370.44,
+        709.85,
+        419.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "given_names",
+      "value": "SIMRAN",
+      "normalized_value": "SIMRAN",
+      "bbox_px": [
+        593.75,
+        416.27,
+        733.43,
+        465.04
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "address_line1",
+      "value": "2570 24TH STREET",
+      "normalized_value": "2570 24TH STREET",
+      "bbox_px": [
+        547.92,
+        462.69,
+        796.27,
+        499.98
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "city_state_zip",
+      "value": "SACRAMENTO, CA 95818",
+      "normalized_value": "SACRAMENTO, CA 95818",
+      "bbox_px": [
+        547.92,
+        500.33,
+        853.52,
+        534.76
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "04/04/1971",
+      "normalized_value": "1971-04-04",
+      "bbox_px": [
+        618.75,
+        541.67,
+        864.58,
+        581.25
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "sex",
+      "value": "F",
+      "normalized_value": "F",
+      "bbox_px": [
+        745.83,
+        693.75,
+        768.75,
+        725.0
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "issue_date",
+      "value": "08/14/2022",
+      "normalized_value": "2022-08-14",
+      "bbox_px": [
+        1087.5,
+        768.75,
+        1300.0,
+        808.33
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "class",
+      "value": "C",
+      "normalized_value": "C",
+      "bbox_px": [
+        1081.25,
+        250.0,
+        1108.33,
+        281.25
+      ],
+      "scored": false,
+      "comb": false
+    }
+  ],
+  "dataset": {
+    "page_id": "us_kyc__driving_license__p1",
+    "pack": "us_kyc",
+    "document": "driving_license",
+    "family": "id_card",
+    "page": 1,
+    "dpi": 150,
+    "image_size_px": [
+      1500,
+      1011
+    ]
+  }
+}

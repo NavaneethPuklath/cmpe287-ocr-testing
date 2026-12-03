@@ -1,0 +1,1425 @@
+{
+  "source_master_id": "diagnostics__lab_report__p1",
+  "condition": "faded_print",
+  "random_seed": 2033276154,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "fade": 0.62,
+    "n_bands": 3,
+    "stroke_erosion_px": 1
+  },
+  "image_size_px": [
+    1275,
+    1701
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "patient_name",
+      "value": "TAYLOR BROOKS",
+      "normalized_value": "TAYLOR BROOKS",
+      "bbox_px": [
+        72.92,
+        108.67,
+        292.37,
+        143.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "date_of_birth",
+      "value": "DOB: 08/14/1990",
+      "normalized_value": "1990-08-14",
+      "bbox_px": [
+        500.0,
+        113.02,
+        660.98,
+        141.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "age_sex",
+      "value": "Age: 35 / Sex: F",
+      "normalized_value": "Age: 35 / Sex: F",
+      "bbox_px": [
+        931.25,
+        113.02,
+        1080.65,
+        141.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "patient_id",
+      "value": "Patient ID: PT-08217",
+      "normalized_value": "PT-08217",
+      "bbox_px": [
+        72.92,
+        152.6,
+        267.46,
+        181.23
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "accession_id",
+      "value": "Accession: DX-260610-08217",
+      "normalized_value": "DX-260610-08217",
+      "bbox_px": [
+        500.0,
+        152.6,
+        776.75,
+        181.23
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "ordering_physician",
+      "value": "Ordering physician: DR. MAYA COLLINS",
+      "normalized_value": "Ordering physician: DR. MAYA COLLINS",
+      "bbox_px": [
+        72.92,
+        192.19,
+        453.81,
+        220.81
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "collected_at",
+      "value": "Collected: 06/10/2026 08:15",
+      "normalized_value": "Collected: 06/10/2026 08:15",
+      "bbox_px": [
+        72.92,
+        238.18,
+        307.44,
+        263.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "received_at",
+      "value": "Received: 06/10/2026 09:20",
+      "normalized_value": "Received: 06/10/2026 09:20",
+      "bbox_px": [
+        468.75,
+        238.18,
+        703.28,
+        263.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "reported_at",
+      "value": "Reported: 06/10/2026 13:40",
+      "normalized_value": "Reported: 06/10/2026 13:40",
+      "bbox_px": [
+        875.0,
+        238.18,
+        1108.49,
+        263.94
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "panel_name",
+      "value": "CD4/CD8 Profile with CBC / Differential",
+      "normalized_value": "CD4/CD8 Profile with CBC / Differential",
+      "bbox_px": [
+        72.92,
+        298.25,
+        534.09,
+        332.68
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.1.test",
+      "value": "Absolute CD4 helper",
+      "normalized_value": "Absolute CD4 helper",
+      "bbox_px": [
+        81.25,
+        411.25,
+        235.02,
+        434.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.1.value",
+      "value": "987",
+      "normalized_value": "987",
+      "bbox_px": [
+        608.33,
+        411.25,
+        636.13,
+        434.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.1.unit",
+      "value": "/uL",
+      "normalized_value": "/uL",
+      "bbox_px": [
+        818.75,
+        412.37,
+        840.47,
+        433.84
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.1.reference",
+      "value": "359-1519",
+      "normalized_value": "359-1519",
+      "bbox_px": [
+        966.67,
+        412.37,
+        1032.68,
+        433.84
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.2.test",
+      "value": "% CD4 positive lymphocytes",
+      "normalized_value": "% CD4 positive lymphocytes",
+      "bbox_px": [
+        81.25,
+        439.38,
+        292.42,
+        462.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.2.value",
+      "value": "42.9",
+      "normalized_value": "42.9",
+      "bbox_px": [
+        608.33,
+        439.38,
+        640.77,
+        462.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.2.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        440.49,
+        832.64,
+        461.96
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.2.reference",
+      "value": "30.8-58.5",
+      "normalized_value": "30.8-58.5",
+      "bbox_px": [
+        966.67,
+        440.49,
+        1032.68,
+        461.96
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.3.test",
+      "value": "Absolute CD8 suppressor",
+      "normalized_value": "Absolute CD8 suppressor",
+      "bbox_px": [
+        81.25,
+        467.5,
+        271.13,
+        490.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.3.value",
+      "value": "1024",
+      "normalized_value": "1024",
+      "bbox_px": [
+        608.33,
+        467.58,
+        645.4,
+        490.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.3.flag",
+      "value": "H",
+      "normalized_value": "H",
+      "bbox_px": [
+        727.08,
+        467.58,
+        739.12,
+        490.53
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.3.unit",
+      "value": "/uL",
+      "normalized_value": "/uL",
+      "bbox_px": [
+        818.75,
+        468.62,
+        840.47,
+        490.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.3.reference",
+      "value": "109-897",
+      "normalized_value": "109-897",
+      "bbox_px": [
+        966.67,
+        468.62,
+        1023.99,
+        490.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.4.test",
+      "value": "% CD8 positive lymphocytes",
+      "normalized_value": "% CD8 positive lymphocytes",
+      "bbox_px": [
+        81.25,
+        495.63,
+        292.42,
+        518.52
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.4.value",
+      "value": "44.5",
+      "normalized_value": "44.5",
+      "bbox_px": [
+        608.33,
+        495.71,
+        640.77,
+        518.66
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.4.flag",
+      "value": "H",
+      "normalized_value": "H",
+      "bbox_px": [
+        727.08,
+        495.71,
+        739.12,
+        518.66
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.4.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        496.74,
+        832.64,
+        518.21
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.4.reference",
+      "value": "12.0-35.5",
+      "normalized_value": "12.0-35.5",
+      "bbox_px": [
+        966.67,
+        496.74,
+        1032.68,
+        518.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.5.test",
+      "value": "CD4/CD8 ratio",
+      "normalized_value": "CD4/CD8 ratio",
+      "bbox_px": [
+        81.25,
+        523.75,
+        189.6,
+        546.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.5.value",
+      "value": "0.96",
+      "normalized_value": "0.96",
+      "bbox_px": [
+        608.33,
+        523.75,
+        640.77,
+        546.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.5.unit",
+      "value": "ratio",
+      "normalized_value": "ratio",
+      "bbox_px": [
+        818.75,
+        524.87,
+        849.14,
+        546.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.5.reference",
+      "value": "0.92-3.72",
+      "normalized_value": "0.92-3.72",
+      "bbox_px": [
+        966.67,
+        524.87,
+        1032.68,
+        546.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.6.test",
+      "value": "WBC",
+      "normalized_value": "WBC",
+      "bbox_px": [
+        81.25,
+        551.88,
+        120.13,
+        574.77
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.6.value",
+      "value": "5.4",
+      "normalized_value": "5.4",
+      "bbox_px": [
+        608.33,
+        551.88,
+        631.5,
+        574.77
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.6.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        552.99,
+        881.67,
+        574.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.6.reference",
+      "value": "3.4-10.8",
+      "normalized_value": "3.4-10.8",
+      "bbox_px": [
+        966.67,
+        552.99,
+        1023.99,
+        574.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.7.test",
+      "value": "RBC",
+      "normalized_value": "RBC",
+      "bbox_px": [
+        81.25,
+        580.0,
+        116.43,
+        602.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.7.value",
+      "value": "4.96",
+      "normalized_value": "4.96",
+      "bbox_px": [
+        608.33,
+        580.0,
+        640.77,
+        602.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.7.unit",
+      "value": "x10^6/uL",
+      "normalized_value": "x10^6/uL",
+      "bbox_px": [
+        818.75,
+        581.12,
+        881.67,
+        602.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.7.reference",
+      "value": "3.77-5.28",
+      "normalized_value": "3.77-5.28",
+      "bbox_px": [
+        966.67,
+        581.12,
+        1032.68,
+        602.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.8.test",
+      "value": "Hemoglobin",
+      "normalized_value": "Hemoglobin",
+      "bbox_px": [
+        81.25,
+        608.12,
+        170.17,
+        631.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.8.value",
+      "value": "14.9",
+      "normalized_value": "14.9",
+      "bbox_px": [
+        608.33,
+        608.12,
+        640.77,
+        631.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.8.unit",
+      "value": "g/dL",
+      "normalized_value": "g/dL",
+      "bbox_px": [
+        818.75,
+        609.24,
+        849.16,
+        630.71
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.8.reference",
+      "value": "11.1-15.9",
+      "normalized_value": "11.1-15.9",
+      "bbox_px": [
+        966.67,
+        609.24,
+        1032.68,
+        630.71
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.9.test",
+      "value": "Hematocrit",
+      "normalized_value": "Hematocrit",
+      "bbox_px": [
+        81.25,
+        636.25,
+        161.82,
+        659.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.9.value",
+      "value": "45.8",
+      "normalized_value": "45.8",
+      "bbox_px": [
+        608.33,
+        636.25,
+        640.77,
+        659.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.9.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        637.37,
+        832.64,
+        658.84
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.9.reference",
+      "value": "34.0-46.6",
+      "normalized_value": "34.0-46.6",
+      "bbox_px": [
+        966.67,
+        637.37,
+        1032.68,
+        658.84
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.10.test",
+      "value": "MCV",
+      "normalized_value": "MCV",
+      "bbox_px": [
+        81.25,
+        664.38,
+        118.28,
+        687.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.10.value",
+      "value": "92",
+      "normalized_value": "92",
+      "bbox_px": [
+        608.33,
+        664.38,
+        626.87,
+        687.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.10.unit",
+      "value": "fL",
+      "normalized_value": "fL",
+      "bbox_px": [
+        818.75,
+        665.49,
+        831.78,
+        686.96
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.10.reference",
+      "value": "79-97",
+      "normalized_value": "79-97",
+      "bbox_px": [
+        966.67,
+        665.49,
+        1006.62,
+        686.96
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.11.test",
+      "value": "MCH",
+      "normalized_value": "MCH",
+      "bbox_px": [
+        81.25,
+        692.5,
+        119.2,
+        715.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.11.value",
+      "value": "30.0",
+      "normalized_value": "30.0",
+      "bbox_px": [
+        608.33,
+        692.5,
+        640.77,
+        715.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.11.unit",
+      "value": "pg",
+      "normalized_value": "pg",
+      "bbox_px": [
+        818.75,
+        693.62,
+        836.12,
+        715.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.11.reference",
+      "value": "26.6-33.0",
+      "normalized_value": "26.6-33.0",
+      "bbox_px": [
+        966.67,
+        693.62,
+        1032.68,
+        715.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.12.test",
+      "value": "MCHC",
+      "normalized_value": "MCHC",
+      "bbox_px": [
+        81.25,
+        720.62,
+        131.23,
+        743.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.12.value",
+      "value": "32.5",
+      "normalized_value": "32.5",
+      "bbox_px": [
+        608.33,
+        720.62,
+        640.77,
+        743.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.12.unit",
+      "value": "g/dL",
+      "normalized_value": "g/dL",
+      "bbox_px": [
+        818.75,
+        721.74,
+        849.16,
+        743.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.12.reference",
+      "value": "31.5-35.7",
+      "normalized_value": "31.5-35.7",
+      "bbox_px": [
+        966.67,
+        721.74,
+        1032.68,
+        743.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.13.test",
+      "value": "RDW",
+      "normalized_value": "RDW",
+      "bbox_px": [
+        81.25,
+        748.75,
+        121.05,
+        771.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.13.value",
+      "value": "12.7",
+      "normalized_value": "12.7",
+      "bbox_px": [
+        608.33,
+        748.75,
+        640.77,
+        771.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.13.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        749.87,
+        832.64,
+        771.34
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.13.reference",
+      "value": "11.7-15.4",
+      "normalized_value": "11.7-15.4",
+      "bbox_px": [
+        966.67,
+        749.87,
+        1032.68,
+        771.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.14.test",
+      "value": "Platelets",
+      "normalized_value": "Platelets",
+      "bbox_px": [
+        81.25,
+        776.88,
+        145.17,
+        799.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.14.value",
+      "value": "232",
+      "normalized_value": "232",
+      "bbox_px": [
+        608.33,
+        776.88,
+        636.13,
+        799.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.14.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        777.99,
+        881.67,
+        799.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.14.reference",
+      "value": "150-450",
+      "normalized_value": "150-450",
+      "bbox_px": [
+        966.67,
+        777.99,
+        1023.99,
+        799.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.15.test",
+      "value": "Neutrophils",
+      "normalized_value": "Neutrophils",
+      "bbox_px": [
+        81.25,
+        805.0,
+        165.53,
+        827.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.15.value",
+      "value": "47",
+      "normalized_value": "47",
+      "bbox_px": [
+        608.33,
+        805.0,
+        626.87,
+        827.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.15.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        806.12,
+        832.64,
+        827.59
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.15.reference",
+      "value": "Not established",
+      "normalized_value": "Not established",
+      "bbox_px": [
+        966.67,
+        806.12,
+        1074.35,
+        827.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.16.test",
+      "value": "Lymphocytes",
+      "normalized_value": "Lymphocytes",
+      "bbox_px": [
+        81.25,
+        833.12,
+        179.43,
+        856.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.16.value",
+      "value": "42",
+      "normalized_value": "42",
+      "bbox_px": [
+        608.33,
+        833.12,
+        626.87,
+        856.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.16.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        834.24,
+        832.64,
+        855.71
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.16.reference",
+      "value": "Not established",
+      "normalized_value": "Not established",
+      "bbox_px": [
+        966.67,
+        834.24,
+        1074.35,
+        855.71
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.17.test",
+      "value": "Monocytes",
+      "normalized_value": "Monocytes",
+      "bbox_px": [
+        81.25,
+        861.25,
+        161.83,
+        884.15
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.17.value",
+      "value": "7",
+      "normalized_value": "7",
+      "bbox_px": [
+        608.33,
+        861.25,
+        617.6,
+        884.15
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.17.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        862.37,
+        832.64,
+        883.84
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.17.reference",
+      "value": "Not established",
+      "normalized_value": "Not established",
+      "bbox_px": [
+        966.67,
+        862.37,
+        1074.35,
+        883.84
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.18.test",
+      "value": "Eosinophils",
+      "normalized_value": "Eosinophils",
+      "bbox_px": [
+        81.25,
+        889.38,
+        166.47,
+        912.28
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.18.value",
+      "value": "3",
+      "normalized_value": "3",
+      "bbox_px": [
+        608.33,
+        889.38,
+        617.6,
+        912.28
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.18.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        890.49,
+        832.64,
+        911.96
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.18.reference",
+      "value": "Not established",
+      "normalized_value": "Not established",
+      "bbox_px": [
+        966.67,
+        890.49,
+        1074.35,
+        911.96
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.19.test",
+      "value": "Basophils",
+      "normalized_value": "Basophils",
+      "bbox_px": [
+        81.25,
+        917.5,
+        153.5,
+        940.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.19.value",
+      "value": "1",
+      "normalized_value": "1",
+      "bbox_px": [
+        608.33,
+        917.5,
+        617.6,
+        940.4
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.19.unit",
+      "value": "%",
+      "normalized_value": "%",
+      "bbox_px": [
+        818.75,
+        918.62,
+        832.64,
+        940.09
+      ],
+      "scored": false,
+      "comb": false
+    },
+    {
+      "key": "results.19.reference",
+      "value": "Not established",
+      "normalized_value": "Not established",
+      "bbox_px": [
+        966.67,
+        918.62,
+        1074.35,
+        940.09
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.20.test",
+      "value": "Neutrophils (absolute)",
+      "normalized_value": "Neutrophils (absolute)",
+      "bbox_px": [
+        81.25,
+        945.62,
+        244.27,
+        968.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.20.value",
+      "value": "2.5",
+      "normalized_value": "2.5",
+      "bbox_px": [
+        608.33,
+        945.62,
+        631.5,
+        968.53
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.20.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        946.74,
+        881.67,
+        968.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.20.reference",
+      "value": "1.4-7.0",
+      "normalized_value": "1.4-7.0",
+      "bbox_px": [
+        966.67,
+        946.74,
+        1015.31,
+        968.21
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.21.test",
+      "value": "Lymphocytes (absolute)",
+      "normalized_value": "Lymphocytes (absolute)",
+      "bbox_px": [
+        81.25,
+        973.75,
+        258.17,
+        996.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.21.value",
+      "value": "2.3",
+      "normalized_value": "2.3",
+      "bbox_px": [
+        608.33,
+        973.75,
+        631.5,
+        996.65
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.21.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        974.87,
+        881.67,
+        996.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.21.reference",
+      "value": "0.7-3.1",
+      "normalized_value": "0.7-3.1",
+      "bbox_px": [
+        966.67,
+        974.87,
+        1015.31,
+        996.34
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.22.test",
+      "value": "Monocytes (absolute)",
+      "normalized_value": "Monocytes (absolute)",
+      "bbox_px": [
+        81.25,
+        1001.88,
+        240.57,
+        1024.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.22.value",
+      "value": "0.4",
+      "normalized_value": "0.4",
+      "bbox_px": [
+        608.33,
+        1001.88,
+        631.5,
+        1024.78
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.22.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        1002.99,
+        881.67,
+        1024.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.22.reference",
+      "value": "0.1-0.9",
+      "normalized_value": "0.1-0.9",
+      "bbox_px": [
+        966.67,
+        1002.99,
+        1015.31,
+        1024.46
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.23.test",
+      "value": "Eosinophils (absolute)",
+      "normalized_value": "Eosinophils (absolute)",
+      "bbox_px": [
+        81.25,
+        1030.0,
+        245.2,
+        1052.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.23.value",
+      "value": "0.2",
+      "normalized_value": "0.2",
+      "bbox_px": [
+        608.33,
+        1030.0,
+        631.5,
+        1052.9
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.23.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        1031.12,
+        881.67,
+        1052.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.23.reference",
+      "value": "0.0-0.4",
+      "normalized_value": "0.0-0.4",
+      "bbox_px": [
+        966.67,
+        1031.12,
+        1015.31,
+        1052.59
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.24.test",
+      "value": "Basophils (absolute)",
+      "normalized_value": "Basophils (absolute)",
+      "bbox_px": [
+        81.25,
+        1058.12,
+        232.23,
+        1081.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.24.value",
+      "value": "0.1",
+      "normalized_value": "0.1",
+      "bbox_px": [
+        608.33,
+        1058.12,
+        631.5,
+        1081.03
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.24.unit",
+      "value": "x10^3/uL",
+      "normalized_value": "x10^3/uL",
+      "bbox_px": [
+        818.75,
+        1059.24,
+        881.67,
+        1080.71
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "results.24.reference",
+      "value": "0.0-0.2",
+      "normalized_value": "0.0-0.2",
+      "bbox_px": [
+        966.67,
+        1059.24,
+        1015.31,
+        1080.71
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

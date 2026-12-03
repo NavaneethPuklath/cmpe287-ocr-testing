@@ -1,0 +1,154 @@
+{
+  "master_id": "SYN_HIEN_001",
+  "document_name": "Hindi/English - सार्वजनिक सूचना / Public Notice",
+  "document_type": "hindi_english",
+  "language": "hindi",
+  "script": "Devanagari",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "सार्वजनिक सूचना / Public Notice\n\nसंदर्भ संख्या / Reference No.: REF/2026/3889\nदिनांक / Date: 06/02/2026\nराशि / Amount: ₹ 11,730.00\n\nसभी खाताधारकों को सूचित किया जाता है कि शाखा का नया समय सुबह 10 बजे से शाम 4 बजे तक रहेगा।\n\nAll account holders are informed that the new branch hours are 10 AM to 4 PM.\n\nकृपया अपने दस्तावेज़ों की प्रतियाँ साथ लाएँ और लाइन में प्रतीक्षा करें।\n\nPlease bring copies of your documents and wait in the queue.\n\nशाखा प्रबंधक / Branch Manager",
+  "fields": [
+    {
+      "key": "reference_number",
+      "value": "REF/2026/3889",
+      "normalized_value": "REF/2026/3889",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "notice_date",
+      "value": "06/02/2026",
+      "normalized_value": "06/02/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "amount",
+      "value": "₹ 11,730.00",
+      "normalized_value": "₹ 11,730.00",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        284.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 1,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "सार्वजनिक सूचना / Public Notice",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          284.5
+        ],
+        "text": "संदर्भ संख्या / Reference No.: REF/2026/3889\nदिनांक / Date: 06/02/2026\nराशि / Amount: ₹ 11,730.00",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          305.3,
+          1162.5,
+          340.4
+        ],
+        "text": "सभी खाताधारकों को सूचित किया जाता है कि शाखा का नया समय सुबह 10 बजे से शाम 4 बजे तक रहेगा।",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          361.3,
+          1162.5,
+          396.4
+        ],
+        "text": "All account holders are informed that the new branch hours are 10 AM to 4 PM.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          417.2,
+          1162.5,
+          452.3
+        ],
+        "text": "कृपया अपने दस्तावेज़ों की प्रतियाँ साथ लाएँ और लाइन में प्रतीक्षा करें।",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          473.1,
+          1162.5,
+          508.2
+        ],
+        "text": "Please bring copies of your documents and wait in the queue.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "small",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          529.1,
+          1162.5,
+          558.5
+        ],
+        "text": "शाखा प्रबंधक / Branch Manager",
+        "reading_order": 6
+      }
+    ],
+    "tables": []
+  }
+}

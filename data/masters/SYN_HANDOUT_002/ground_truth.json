@@ -1,0 +1,193 @@
+{
+  "master_id": "SYN_HANDOUT_002",
+  "document_name": "Handout - Evaluating Machine Learning Systems",
+  "document_type": "handout",
+  "language": "english",
+  "script": "Latin",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "Evaluating Machine Learning Systems\n\nCourse: CMPE 243\nDate: 09/16/2026\nInstructor: Dr. Avery Whitfield\nRoom: ENG 130\n\nKey ideas for this session:\n\n1. A model is only as reliable as the data used to evaluate it. Hold-out data must never leak into training.\n\n2. Accuracy alone can hide poor performance on minority classes; report precision and recall as well.\n\n3. Data augmentation creates new test inputs by applying controlled transformations to existing samples.\n\n4. Robustness testing measures how quickly quality degrades as inputs move away from the training distribution.\n\n5. Every metric needs a threshold and an owner who decides what happens when the threshold is missed.\n\nReading: chapter 2. Quiz on 03/18/2026.",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 243",
+      "normalized_value": "CMPE 243",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "09/16/2026",
+      "normalized_value": "09/16/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Avery Whitfield",
+      "normalized_value": "Dr. Avery Whitfield",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 130",
+      "normalized_value": "ENG 130",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 1,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "Evaluating Machine Learning Systems",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "text": "Course: CMPE 243\nDate: 09/16/2026\nInstructor: Dr. Avery Whitfield\nRoom: ENG 130",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          336.3,
+          1162.5,
+          371.4
+        ],
+        "text": "Key ideas for this session:",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          392.2,
+          1162.5,
+          458.2
+        ],
+        "text": "1. A model is only as reliable as the data used to evaluate it. Hold-out data must never leak into training.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          479.1,
+          1162.5,
+          514.2
+        ],
+        "text": "2. Accuracy alone can hide poor performance on minority classes; report precision and recall as well.",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          535.0,
+          1162.5,
+          601.0
+        ],
+        "text": "3. Data augmentation creates new test inputs by applying controlled transformations to existing samples.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          621.9,
+          1162.5,
+          687.9
+        ],
+        "text": "4. Robustness testing measures how quickly quality degrades as inputs move away from the training distribution.",
+        "reading_order": 6
+      },
+      {
+        "order": 7,
+        "kind": "para",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          708.8,
+          1162.5,
+          774.8
+        ],
+        "text": "5. Every metric needs a threshold and an owner who decides what happens when the threshold is missed.",
+        "reading_order": 7
+      },
+      {
+        "order": 8,
+        "kind": "small",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          795.6,
+          1162.5,
+          825.1
+        ],
+        "text": "Reading: chapter 2. Quiz on 03/18/2026.",
+        "reading_order": 8
+      }
+    ],
+    "tables": []
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "master_id": "SYN_MAGAZINE_002",
+  "document_name": "Magazine - Libraries Turn Pages Into Data",
+  "document_type": "two_column_magazine",
+  "language": "english",
+  "script": "Latin",
+  "source": "synthetic",
+  "gt_coverage": "full_page",
+  "page_count": 1,
+  "ground_truth_text": "Libraries Turn Pages Into Data\n\nIssue: 03/26/2026\nBy: Amara Castillo\n\nIn the reading room of a small county library, volunteers feed brittle newsletters into a flatbed scanner one page at a time.\n\nEach issue is photographed, cleaned and passed through recognition software before it joins the searchable archive.\n\nTwo-column layouts are the hardest part. Software that reads straight across the page mixes sentences from neighbouring stories.\n\nVolunteers check a sample of every batch by hand, comparing recognised text with the printed original line by line.\n\nWhen the error rate rises above a fixed threshold, the batch is rescanned at a higher resolution with better lighting.\n\nThe result is an archive that residents can search by name, date or street for the first time in its history.",
+  "fields": [
+    {
+      "key": "issue_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "author",
+      "value": "Amara Castillo",
+      "normalized_value": "Amara Castillo",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        253.5
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "layout_metadata": {
+    "image_size_px": [
+      1275,
+      1650
+    ],
+    "dpi": 150,
+    "columns": 2,
+    "blocks": [
+      {
+        "order": 0,
+        "kind": "heading",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          112.5,
+          1162.5,
+          166.7
+        ],
+        "text": "Libraries Turn Pages Into Data",
+        "reading_order": 0
+      },
+      {
+        "order": 1,
+        "kind": "kv",
+        "column": -1,
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          253.5
+        ],
+        "text": "Issue: 03/26/2026\nBy: Amara Castillo",
+        "reading_order": 1
+      },
+      {
+        "order": 2,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          274.4,
+          614.6,
+          371.4
+        ],
+        "text": "In the reading room of a small county library, volunteers feed brittle newsletters into a flatbed scanner one page at a time.",
+        "reading_order": 2
+      },
+      {
+        "order": 3,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          392.2,
+          614.6,
+          489.2
+        ],
+        "text": "Each issue is photographed, cleaned and passed through recognition software before it joins the searchable archive.",
+        "reading_order": 3
+      },
+      {
+        "order": 4,
+        "kind": "para",
+        "column": 0,
+        "bbox_px": [
+          112.5,
+          510.0,
+          614.6,
+          607.0
+        ],
+        "text": "Two-column layouts are the hardest part. Software that reads straight across the page mixes sentences from neighbouring stories.",
+        "reading_order": 4
+      },
+      {
+        "order": 5,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          274.4,
+          1162.5,
+          371.4
+        ],
+        "text": "Volunteers check a sample of every batch by hand, comparing recognised text with the printed original line by line.",
+        "reading_order": 5
+      },
+      {
+        "order": 6,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          392.2,
+          1162.5,
+          489.2
+        ],
+        "text": "When the error rate rises above a fixed threshold, the batch is rescanned at a higher resolution with better lighting.",
+        "reading_order": 6
+      },
+      {
+        "order": 7,
+        "kind": "para",
+        "column": 1,
+        "bbox_px": [
+          660.4,
+          510.0,
+          1162.5,
+          607.0
+        ],
+        "text": "The result is an archive that residents can search by name, date or street for the first time in its history.",
+        "reading_order": 7
+      }
+    ],
+    "tables": []
+  }
+}

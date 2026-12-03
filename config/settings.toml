@@ -1,0 +1,85 @@
+# CMPE 287 OCR testing system - configuration.
+# Every threshold used by matching and the pass/fail decision table lives here.
+
+[app]
+storage_dir = "storage"
+data_dir = "data"
+reports_dir = "reports"
+max_upload_mb = 25
+allowed_extensions = ["pdf", "png", "jpg", "jpeg", "tif", "tiff"]
+rate_limit_per_minute = 120          # per client IP, applied to mutating endpoints
+max_pdf_pages = 20
+
+[matching]
+# final_match_score = w_text*text + w_visual*visual + w_layout*layout + w_page_count*page_count
+w_text = 0.40
+w_visual = 0.30
+w_layout = 0.20
+w_page_count = 0.10
+matched_threshold = 0.90             # >= : MATCHED
+review_threshold = 0.80              # >= : REVIEW_REQUIRED, below: UNMATCHED
+# When OCR text is unavailable (e.g. OCR failed), redistribute the text weight over the
+# remaining signals instead of scoring text as zero. The result is flagged in the output.
+renormalize_when_text_missing = true
+top_k_candidates = 5
+# Raw similarities between *unrelated* pages are not zero (white paper looks alike) and
+# degraded copies of the *same* page never reach 1.0. Each signal is rescaled:
+#   s' = clip((s - floor) / (ceiling - floor), 0, 1)
+# Floors/ceilings were calibrated on the sample (impostor vs. true-master distributions,
+# see docs/metrics.md).
+# Trigram weight = 1 / document_frequency**exponent across registered masters.
+text_rarity_exponent = 1.5
+text_floor = 0.25
+text_ceiling = 0.75
+visual_floor = 0.45
+visual_ceiling = 0.92
+layout_floor = 0.45
+layout_ceiling = 0.92
+
+[decision]
+pass_accuracy = 0.95                 # OCR accuracy >= this and correct master -> PASS
+warning_accuracy = 0.85              # >= this -> WARNING, below -> FAIL
+review_match_confidence = 0.80       # match score below this -> REVIEW_REQUIRED
+accuracy_metric = "character_accuracy"
+# Field keys matching any of these substrings are "important": any error in them is a FAIL.
+important_field_patterns = ["account", "acct", "date", "amount", "balance", "total", "ifsc", "routing", "due"]
+important_field_max_cer = 0.0
+
+[ocr]
+provider = "auto"                    # auto | adobe | mock (env OCR_PROVIDER overrides)
+default_language = "en"
+
+# Adobe OCR locale for each UI language. Adobe's OCR locale list does not include
+# Hindi, Marathi or Bengali (verify against the current Adobe docs) - those fall back
+# to en-US and the result carries a warning.
+[ocr.adobe_locale]
+en = "en-US"
+english = "en-US"
+hi = "en-US"
+hindi = "en-US"
+mr = "en-US"
+marathi = "en-US"
+bn = "en-US"
+bengali = "en-US"
+
+[adobe]
+base_url = "https://pdf-services.adobe.io"
+ocr_type = "searchable_image"
+poll_interval_s = 2.0
+timeout_s = 240
+run_extract = true                   # run PDF Extract after OCR for layout / tables / reading order
+request_timeout_s = 60
+
+[mock]
+# Simulated character error rate = base + scale * degradation^exponent  (degradation in [0,1],
+# measured from the image pixels). Non-Latin scripts are multiplied by script_penalty.
+base_cer = 0.002
+scale = 0.18
+exponent = 2.0
+script_penalty = 1.6
+blank_ink_ratio = 0.002              # below this ink ratio the page is treated as blank -> empty OCR
+
+[d3]
+# Deliverable 3 Adobe Scan (Android emulator) automation folder: websites suite at its root,
+# documents suite in documents/. Override with OCRTEST_D3_DIR. Read-only for the dashboard.
+dir = "../Group7_D3"

@@ -1,0 +1,75 @@
+{
+  "source_master_id": "SYN_HANDOUT_001",
+  "condition": "low_light",
+  "random_seed": 4186315786,
+  "augmentation_parameters": {
+    "severity": 0.6,
+    "gamma": 2.1,
+    "exposure": 0.51,
+    "vignette": 0.35,
+    "noise_sd": 0.034,
+    "jpeg_quality": 70
+  },
+  "image_size_px": [
+    1275,
+    1650
+  ],
+  "origin": "augmentation",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 275",
+      "normalized_value": "CMPE 275",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "03/26/2026",
+      "normalized_value": "03/26/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Amara Brooks",
+      "normalized_value": "Dr. Amara Brooks",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 226",
+      "normalized_value": "ENG 226",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "note": "field boxes are the master's (not transformed)"
+}

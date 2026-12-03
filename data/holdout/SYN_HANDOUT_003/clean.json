@@ -1,0 +1,248 @@
+{
+  "source_master_id": "SYN_HANDOUT_003",
+  "condition": "clean",
+  "origin": "holdout",
+  "document_type": "handout",
+  "language": "english",
+  "script": "Latin",
+  "fields": [
+    {
+      "key": "course",
+      "value": "CMPE 283",
+      "normalized_value": "CMPE 283",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "session_date",
+      "value": "06/10/2026",
+      "normalized_value": "06/10/2026",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "instructor",
+      "value": "Dr. Amara Castillo",
+      "normalized_value": "Dr. Amara Castillo",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    },
+    {
+      "key": "room",
+      "value": "ENG 142",
+      "normalized_value": "ENG 142",
+      "bbox_px": [
+        112.5,
+        187.5,
+        1162.5,
+        315.4
+      ],
+      "scored": true,
+      "comb": false
+    }
+  ],
+  "transcript": {
+    "ground_truth_text": "Document Digitization Workshop\n\nCourse: CMPE 283\nDate: 06/10/2026\nInstructor: Dr. Amara Castillo\nRoom: ENG 142\n\nKey ideas for this session:\n\n1. Scan documents at 300 DPI or higher when the text is small or the print quality is poor.\n\n2. Flatten the page and avoid shadows near the binding before scanning bound material.\n\n3. Optical character recognition converts the image of each glyph into machine readable text.\n\n4. Always compare a sample of recognised text against the original before trusting the output.\n\n5. Keep the original scan alongside the processed file so that results can be audited later.\n\nReading: chapter 7. Quiz on 11/15/2026.",
+    "fields": [
+      {
+        "key": "course",
+        "value": "CMPE 283",
+        "normalized_value": "CMPE 283",
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "session_date",
+        "value": "06/10/2026",
+        "normalized_value": "06/10/2026",
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "instructor",
+        "value": "Dr. Amara Castillo",
+        "normalized_value": "Dr. Amara Castillo",
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "scored": true,
+        "comb": false
+      },
+      {
+        "key": "room",
+        "value": "ENG 142",
+        "normalized_value": "ENG 142",
+        "bbox_px": [
+          112.5,
+          187.5,
+          1162.5,
+          315.4
+        ],
+        "scored": true,
+        "comb": false
+      }
+    ],
+    "layout_metadata": {
+      "image_size_px": [
+        1275,
+        1650
+      ],
+      "dpi": 150,
+      "columns": 1,
+      "blocks": [
+        {
+          "order": 0,
+          "kind": "heading",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            112.5,
+            1162.5,
+            166.7
+          ],
+          "text": "Document Digitization Workshop",
+          "reading_order": 0
+        },
+        {
+          "order": 1,
+          "kind": "kv",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            187.5,
+            1162.5,
+            315.4
+          ],
+          "text": "Course: CMPE 283\nDate: 06/10/2026\nInstructor: Dr. Amara Castillo\nRoom: ENG 142",
+          "reading_order": 1
+        },
+        {
+          "order": 2,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            336.3,
+            1162.5,
+            371.4
+          ],
+          "text": "Key ideas for this session:",
+          "reading_order": 2
+        },
+        {
+          "order": 3,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            392.2,
+            1162.5,
+            427.3
+          ],
+          "text": "1. Scan documents at 300 DPI or higher when the text is small or the print quality is poor.",
+          "reading_order": 3
+        },
+        {
+          "order": 4,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            448.1,
+            1162.5,
+            483.2
+          ],
+          "text": "2. Flatten the page and avoid shadows near the binding before scanning bound material.",
+          "reading_order": 4
+        },
+        {
+          "order": 5,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            504.1,
+            1162.5,
+            539.2
+          ],
+          "text": "3. Optical character recognition converts the image of each glyph into machine readable text.",
+          "reading_order": 5
+        },
+        {
+          "order": 6,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            560.0,
+            1162.5,
+            595.1
+          ],
+          "text": "4. Always compare a sample of recognised text against the original before trusting the output.",
+          "reading_order": 6
+        },
+        {
+          "order": 7,
+          "kind": "para",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            615.9,
+            1162.5,
+            651.0
+          ],
+          "text": "5. Keep the original scan alongside the processed file so that results can be audited later.",
+          "reading_order": 7
+        },
+        {
+          "order": 8,
+          "kind": "small",
+          "column": -1,
+          "bbox_px": [
+            112.5,
+            671.9,
+            1162.5,
+            701.4
+          ],
+          "text": "Reading: chapter 7. Quiz on 11/15/2026.",
+          "reading_order": 8
+        }
+      ],
+      "tables": []
+    }
+  },
+  "note": "Not registered as a master. The matcher should not accept any master for this scan."
+}
