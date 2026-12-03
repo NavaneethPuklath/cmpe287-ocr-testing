@@ -50,7 +50,6 @@ async function loadHealth() {
   $("#cond-select").insertAdjacentHTML("beforeend", condOpts);
   $("#ws-cond").insertAdjacentHTML("beforeend", condOpts);
   $("#ws-doc-type").innerHTML = $("#doc-type-select").innerHTML;
-  $("#run-cond").insertAdjacentHTML("beforeend", condOpts);
 }
 
 // ------------------------------------------------------------------ dataset
@@ -191,23 +190,87 @@ async function openComparison(resultId) {
     <div class="table-wrap"><table><tr><th>Field</th><th>Expected</th><th>Found in OCR</th><th>CER</th><th>Exact</th></tr>${fields || '<tr><td colspan="5">no fields</td></tr>'}</table></div>`;
 }
 
-// ------------------------------------------------------------------ test cases
-async function loadTestCases() {
-  const rows = await api("/api/testcases");
-  $("#testcases-table").innerHTML = `<tr><th>Test case</th><th>Category</th><th>Type</th><th>Language</th><th>Condition</th><th>File</th><th>Expected master</th><th>Expected</th><th>Actual</th><th>Validation</th></tr>` +
-    rows.map((t) => `<tr ${t.last_result_id ? `class="clickable" data-id="${esc(t.last_result_id)}"` : ""}><td>${esc(t.test_case_id.replace("TC__", ""))}</td><td>${esc(t.category)}</td><td>${esc(t.document_type)}</td><td>${esc(t.language)}</td><td>${esc(t.condition)}</td><td>${esc(t.file_type)}</td><td>${esc(t.expected_master_id)}</td><td>${esc(t.expected_result)}</td><td>${pill(t.actual_result)}</td><td>${pill(t.status)}</td></tr>`).join("");
-  document.querySelectorAll("#testcases-table tr.clickable").forEach((tr) => tr.addEventListener("click", () => openComparison(tr.dataset.id)));
+// ------------------------------------------------------------------ test cases + coverage of the analysed document
+// Both tabs are built from the analysed document's report (/api/doctests/<run_id>): its test plan (46 checks
+// generated from the master page) and every page's results. The newest analysed document is the default.
+const DOC = { runs: [], picked: null, report: null, userPicked: false };   // follow the newest unless the user picks one
+
+async function docRuns() {
+  DOC.runs = (await api("/api/doctests")).filter((r) => r.status === "done").reverse();     // newest first
+  return DOC.runs;
 }
-$("#gen-btn").addEventListener("click", async () => {
-  try { const r = await api("/api/testcases/generate", { method: "POST" }); $("#run-status").textContent = `generated ${r.generated} test cases`; loadTestCases(); }
-  catch (err) { $("#run-status").textContent = err.message; }
-});
-$("#run-form").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const fd = new FormData(e.target);
-  for (const [k, v] of [...fd.entries()]) if (v === "") fd.delete(k);
-  try { const { job_id } = await api("/api/testcases/run", { method: "POST", body: fd }); pollJob(job_id, $("#run-status"), loadTestCases); }
-  catch (err) { $("#run-status").textContent = err.message; $("#run-status").classList.add("err"); }
+function runLabel(r) {
+  return `${r.document_name} · ${r.filename} · ${r.page_count} pages · ${r.ocr_engine || "tesseract"} · ${String(r.created_at || "").slice(0, 16).replace("T", " ")}`;
+}
+async function docReport(selectId) {
+  const runs = await docRuns(), sel = $(selectId);
+  if (!runs.length) { sel.innerHTML = ""; return null; }
+  if (!DOC.userPicked || !runs.some((r) => r.run_id === DOC.picked)) { DOC.picked = runs[0].run_id; DOC.userPicked = false; }
+  sel.innerHTML = runs.map((r, i) => `<option value="${esc(r.run_id)}" ${r.run_id === DOC.picked ? "selected" : ""}>${i === 0 ? "★ newest: " : ""}${esc(runLabel(r))}</option>`).join("");
+  sel.onchange = () => { DOC.picked = sel.value; DOC.userPicked = sel.selectedIndex > 0; DOC.report = null; (selectId === "#tc-run" ? loadTestCases : loadCoverage)(); };
+  if (!DOC.report || DOC.report.run_id !== DOC.picked) DOC.report = (await api("/api/doctests/" + encodeURIComponent(DOC.picked))).report;
+  return DOC.report;
+}
+function docHead(R) {
+  return `<div class="banner info"><b>${esc(R.document_name)}</b> · ${esc(R.filename)} · ${R.page_count} pages · master page <b>${R.master_page}</b> · ${esc(R.engine || R.ocr_engine)} ·
+    <a href="#doctests/${esc(R.run_id)}">open the full report</a></div>`;
+}
+const NO_DOC = `<div class="banner warn">No analysed document yet. Go to <b>Analyse document</b>, upload a file, pick the master page and scan it.</div>`;
+
+function tcRows(R) {
+  const plan = Object.fromEntries((R.plan || []).map((p) => [p.id, p]));
+  const rows = [];
+  for (const p of R.pages) for (const c of p.cases) {
+    rows.push({ test_id: `${R.run_id}-P${String(p.page).padStart(2, "0")}-${c.id}`, page: p.page, role: p.role, check: c.id,
+      category: c.category, name: c.name, rule: (plan[c.id] || {}).rule || "", expected: c.expected, actual: c.actual,
+      status: c.status, detail: c.detail || "", condition: p.context.detected_condition, rotation: p.context.rotation_applied, page_verdict: p.status });
+  }
+  return rows;
+}
+
+async function loadTestCases() {
+  const R = await docReport("#tc-run");
+  if (!R) { $("#tc-head").innerHTML = NO_DOC; $("#tc-cards").innerHTML = $("#tc-table").innerHTML = ""; return; }
+  const rows = tcRows(R), s = R.summary, cc = s.case_counts;
+  $("#tc-head").innerHTML = docHead(R);
+  const card = (k, v, sub) => `<div class="card"><div class="k">${esc(k)}</div><div class="v">${v}</div>${sub ? `<div class="hint">${sub}</div>` : ""}</div>`;
+  $("#tc-cards").innerHTML = [
+    card("Test cases generated", rows.length.toLocaleString(), `${R.page_count} pages × ${(R.plan || []).length} checks`),
+    card("Applicable", s.cases_applicable.toLocaleString(), `${cc["N/A"]} N/A (element not on the master)`),
+    card("Passed", `<span style="color:var(--pass)">${cc.PASS}</span>`, pct(s.cases_applicable ? cc.PASS / s.cases_applicable : null) + " of applicable"),
+    card("Warnings", `<span style="color:var(--warn)">${cc.WARNING}</span>`), card("Failed", `<span style="color:var(--fail)">${cc.FAIL}</span>`),
+    card("Master char accuracy", pct(s.master_char_accuracy)), card("Avg other pages", pct(s.avg_char_accuracy_test_pages), "character accuracy"),
+  ].join("");
+  const keepPage = $("#tc-page").value, keepCat = $("#tc-cat").value;
+  $("#tc-page").innerHTML = `<option value="">all</option>` + R.pages.map((p) => `<option value="${p.page}" ${String(p.page) === keepPage ? "selected" : ""}>page ${p.page}${p.role === "master" ? " (master)" : ""}</option>`).join("");
+  $("#tc-cat").innerHTML = `<option value="">all</option>` + [...new Set(rows.map((r) => r.category))].map((c) => `<option ${c === keepCat ? "selected" : ""}>${esc(c)}</option>`).join("");
+  DOC.rows = rows;
+  ["#tc-page", "#tc-cat", "#tc-status", "#tc-q"].forEach((id) => { $(id).oninput = renderTcTable; });
+  renderTcTable();
+}
+function renderTcTable() {
+  const pg = $("#tc-page").value, cat = $("#tc-cat").value, st = $("#tc-status").value, q = $("#tc-q").value.trim().toLowerCase();
+  const rows = (DOC.rows || []).filter((r) => (!pg || String(r.page) === pg) && (!cat || r.category === cat) && (!st || r.status === st) &&
+    (!q || `${r.test_id} ${r.name} ${r.expected} ${r.actual} ${r.detail}`.toLowerCase().includes(q)));
+  $("#tc-count").textContent = `${rows.length.toLocaleString()} of ${(DOC.rows || []).length.toLocaleString()} test cases`;
+  const shown = rows.slice(0, 1500);
+  $("#tc-table").innerHTML = `<tr><th>Test case</th><th>Page</th><th>Check</th><th>Category</th><th>Rule</th><th>Expected input (from master)</th><th>Actual</th><th>Result</th><th>Page condition</th></tr>` +
+    shown.map((r) => `<tr class="clickable" data-page="${r.page}"><td>${esc(r.test_id.split("-").slice(1).join("-"))}</td><td class="num">${r.page}${r.role === "master" ? " (M)" : ""}</td>
+      <td><b>${esc(r.check)}</b> ${esc(r.name)}</td><td>${esc(r.category)}</td><td class="wrap">${esc(r.rule)}</td>
+      <td class="wrap">${esc(r.expected)}</td><td class="wrap">${esc(r.actual)}${r.detail ? `<div class="hint">${esc(r.detail)}</div>` : ""}</td>
+      <td>${pill(r.status === "N/A" ? "NA" : r.status).replace(">NA<", ">N/A<")}</td><td>${esc(r.condition)}${r.rotation ? ` · rotated ${r.rotation}°` : ""}</td></tr>`).join("") +
+    (rows.length > shown.length ? `<tr><td colspan="9" class="hint">showing the first ${shown.length}; filter to see the rest or download the CSV</td></tr>` : "");
+  document.querySelectorAll("#tc-table tr[data-page]").forEach((tr) => tr.addEventListener("click", () => { showTab("doctests"); selectDoc(DOC.picked, Number(tr.dataset.page)); }));
+}
+$("#tc-csv").addEventListener("click", () => {
+  const rows = DOC.rows || []; if (!rows.length) return;
+  const cols = ["test_id", "page", "role", "check", "category", "name", "rule", "expected", "actual", "status", "detail", "condition", "rotation", "page_verdict"];
+  const q = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const csv = [cols.join(",")].concat(rows.map((r) => cols.map((c) => q(r[c])).join(","))).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+  a.download = `test_cases_${DOC.report.filename.replace(/\.[^.]+$/, "")}_${DOC.picked}.csv`;
+  a.click(); URL.revokeObjectURL(a.href);
 });
 
 // ------------------------------------------------------------------ coverage + SVG charts
@@ -227,36 +290,52 @@ function barChart(title, data, { percent = true } = {}) {
 function pick(obj, key) { return Object.fromEntries(Object.entries(obj).map(([k, v]) => [k, v[key]])); }
 
 async function loadCoverage() {
-  const c = await api("/api/coverage");
-  const d = c.pass_fail_distribution, ma = c.matching_accuracy;
-  const card = (k, v) => `<div class="card"><div class="k">${esc(k)}</div><div class="v small">${esc(v)}</div></div>`;
-  $("#coverage-cards").innerHTML = [
-    card("OCR mode", c.ocr_mode || "–"), card("Document type coverage", c.document_type_coverage.ratio),
-    card("Condition coverage", c.condition_coverage.ratio + (c.extra_conditions_executed.length ? ` (+${c.extra_conditions_executed.length} extra)` : "")),
-    card("Language coverage", c.language_coverage.ratio), card("OCR status coverage", c.ocr_status_coverage.ratio),
-    card("Matching status coverage", c.matching_status_coverage.ratio), card("Decision-rule coverage", c.decision_rule_coverage.ratio),
-    card("Test cases executed", `${c.test_cases_executed} / ${c.test_cases_total}`),
-    card("Passed / Warn / Fail", `${d.PASS} / ${d.WARNING} / ${d.FAIL}`), card("Review / Error", `${d.REVIEW_REQUIRED} / ${d.ERROR}`),
-    card("Expectation met", `${c.validation.MET} met · ${c.validation.NOT_MET} not met`),
-    card("Matching top-1", ma.top1_accuracy == null ? "–" : `${pct(ma.top1_accuracy)} (no text: ${pct(ma.top1_accuracy_without_text_signal)})`),
-    card("Avg processing time", ms(c.average_processing_time_ms)),
+  const R = await docReport("#cov-run");
+  const ids = ["#cov-cards", "#cov-charts", "#cov-cats", "#cov-rules", "#cov-matrix", "#cov-contexts"];
+  if (!R) { $("#cov-head").innerHTML = NO_DOC; ids.forEach((i) => { $(i).innerHTML = ""; }); return; }
+  const dash = await api("/api/doctests/dashboard");
+  const plan = R.plan || [], applicable = plan.filter((p) => p.applicable), s = R.summary;
+  const cats = {};
+  for (const p of R.pages) for (const c of p.cases) {
+    const k = cats[c.category] = cats[c.category] || { PASS: 0, WARNING: 0, FAIL: 0, "N/A": 0, checks: new Set() };
+    k[c.status] = (k[c.status] || 0) + 1; k.checks.add(c.id);
+  }
+  const rules = {};
+  R.pages.forEach((p) => { const r = (p.decision || {}).rule || "?"; rules[r] = (rules[r] || 0) + 1; });
+  const conds = {};
+  R.pages.forEach((p) => { conds[p.context.detected_condition] = (conds[p.context.detected_condition] || 0) + 1; });
+  const rotations = new Set(R.pages.map((p) => p.context.rotation_applied));
+  const allRules = (dash.decision_table || []).filter((r) => r.rule !== "--");
+  const card = (k, v, sub) => `<div class="card"><div class="k">${esc(k)}</div><div class="v">${v}</div>${sub ? `<div class="hint">${sub}</div>` : ""}</div>`;
+  $("#cov-head").innerHTML = docHead(R);
+  $("#cov-cards").innerHTML = [
+    card("Checks in the test plan", plan.length, `${Object.keys(cats).length} categories`),
+    card("Checks applicable", `${applicable.length} / ${plan.length}`, pct(applicable.length / Math.max(1, plan.length)) + " of the plan (element present on the master)"),
+    card("Test cases run", s.cases_total.toLocaleString(), `${s.cases_applicable.toLocaleString()} applicable`),
+    card("Pages", R.page_count, `master = page ${R.master_page}`),
+    card("Capture conditions seen", Object.keys(conds).length, Object.keys(conds).join(", ")),
+    card("Orientations seen", rotations.size, [...rotations].map((r) => r + "°").join(", ")),
+    card("Decision rules fired", `${Object.keys(rules).length} / ${allRules.length}`, Object.keys(rules).sort().join(", ")),
   ].join("");
-  $("#coverage-charts").innerHTML = [
-    barChart("Character accuracy by scanning condition", pick(c.by_condition, "character_accuracy")),
-    barChart("Character accuracy by document type", pick(c.by_document_type, "character_accuracy")),
-    barChart("Word error rate by language", pick(c.by_language, "word_error_rate")),
-    barChart("Pass / fail distribution", d, { percent: false }),
-    barChart("Mean processing time by file type (ms)", pick(c.by_file_type, "processing_time_ms"), { percent: false }),
-    barChart("Mean match score by condition", pick(c.by_condition, "match_score")),
+  $("#cov-charts").innerHTML = [
+    barChart("Pass rate by category (applicable cases)", Object.fromEntries(Object.entries(cats).map(([k, v]) => [k.split(" ")[0], v.PASS / Math.max(1, v.PASS + v.WARNING + v.FAIL)]))),
+    barChart("Character accuracy by page", Object.fromEntries(R.pages.map((p) => [`p${p.page}${p.role === "master" ? " (M)" : ""}`, p.metrics.character_accuracy]))),
+    barChart("Pages by capture condition", conds, { percent: false }),
+    barChart("Page verdicts", s.page_status, { percent: false }),
   ].join("");
-  const conds = Object.keys(c.required.conditions);
-  const types = Object.keys(c.required.document_types);
-  $("#matrix-table").innerHTML = `<tr><th>Type \\ condition</th>${conds.map((k) => `<th>${esc(k)}</th>`).join("")}</tr>` +
-    types.map((t) => `<tr><td>${esc(t)}</td>${conds.map((k) => { const n = (c.matrix_executed[t] || {})[k] || 0; return `<td class="num" style="background:${n ? "#e3f1e4" : "#fbe9e9"}">${n}</td>`; }).join("")}</tr>`).join("");
-  $("#decision-table").innerHTML = `<tr><th>Rule</th><th>Condition</th><th>Result</th><th>Hits</th></tr>` +
-    c.decision_table.map((r) => `<tr><td>${esc(r.rule)}</td><td>${esc(r.condition)}</td><td>${esc(r.result)}</td><td class="num">${esc(c.decision_rule_coverage.counts[r.rule] ?? (r.rule === "--" ? c.mock_results : 0))}</td></tr>`).join("");
-  $("#fields-table").innerHTML = `<tr><th>Field</th><th>Errors</th><th>Total</th><th>Error rate</th></tr>` +
-    c.fields_highest_error_rate.map((f) => `<tr><td>${esc(f.field)}</td><td class="num">${esc(f.errors)}</td><td class="num">${esc(f.total)}</td><td class="num">${pct(f.error_rate)}</td></tr>`).join("");
+  $("#cov-cats").innerHTML = `<tr><th>Category</th><th>Checks</th><th>PASS</th><th>WARN</th><th>FAIL</th><th>N/A</th><th></th></tr>` +
+    Object.entries(cats).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v.checks.size}</td><td class="num">${v.PASS}</td><td class="num">${v.WARNING}</td><td class="num">${v.FAIL}</td><td class="num">${v["N/A"]}</td><td>${stack(v)}</td></tr>`).join("");
+  $("#cov-rules").innerHTML = `<tr><th>Rule</th><th>Condition</th><th>Result</th><th>Pages</th></tr>` +
+    allRules.map((r) => `<tr style="${rules[r.rule] ? "" : "color:var(--muted)"}"><td>${esc(r.rule)}</td><td class="wrap">${esc(r.condition)}</td><td>${esc(r.result)}</td><td class="num">${rules[r.rule] || 0}</td></tr>`).join("");
+  const sym = { PASS: "✓", WARNING: "!", FAIL: "✗", "N/A": "·" };
+  const col = { PASS: "#e3f1e4", WARNING: "#fff4d6", FAIL: "#fbe0e0", "N/A": "#f3f4f6" };
+  $("#cov-matrix").innerHTML = `<tr><th>Check</th><th>Applicable</th>${R.pages.map((p) => `<th>p${p.page}${p.role === "master" ? " M" : ""}</th>`).join("")}</tr>` +
+    plan.map((c) => `<tr><td><b>${esc(c.id)}</b> ${esc(c.name)}</td><td>${c.applicable ? "yes" : '<span class="hint">N/A</span>'}</td>${R.pages.map((p) => {
+      const x = p.cases.find((y) => y.id === c.id) || { status: "N/A" };
+      return `<td title="${esc(x.actual || "")}" style="text-align:center;background:${col[x.status] || "#fff"}">${sym[x.status] || "?"}</td>`; }).join("")}</tr>`).join("");
+  $("#cov-contexts").innerHTML = `<tr><th>Page</th><th>Role</th><th>Verdict</th><th>Rule</th><th>Condition</th><th>Rotation</th><th>Skew</th><th>Brightness</th><th>Contrast</th><th>Sharpness</th><th>Columns</th><th>Char acc.</th><th>Match</th><th>Time</th></tr>` +
+    R.pages.map((p) => { const q = p.context.quality || {}, lay = p.context.layout || {}; return `<tr class="clickable" data-page="${p.page}"><td class="num">${p.page}</td><td>${esc(p.role)}</td><td>${pill(p.status)}</td><td>${esc((p.decision || {}).rule)}</td><td>${esc(p.context.detected_condition)}</td><td class="num">${p.context.rotation_applied}°</td><td class="num">${fmt(q.skew_deg)}</td><td class="num">${fmt(q.brightness)}</td><td class="num">${fmt(q.contrast)}</td><td class="num">${fmt(q.sharpness)}</td><td class="num">${esc(lay.columns ?? "")}</td><td class="num">${pct(p.metrics.character_accuracy)}</td><td class="num">${pct((p.match || {}).match_score)}</td><td class="num">${ms(p.context.processing_ms)}</td></tr>`; }).join("");
+  document.querySelectorAll("#cov-contexts tr[data-page]").forEach((tr) => tr.addEventListener("click", () => { showTab("doctests"); selectDoc(DOC.picked, Number(tr.dataset.page)); }));
 }
 
 // a link can open a tab directly: #d3, #d3/documents, #doctests, #doctests/<run_id> (one document's report)
@@ -617,6 +696,7 @@ dtForm.addEventListener("submit", async (e) => {
   st.classList.remove("err"); st.textContent = "Uploading…"; $("#dt-run").disabled = true;
   try {
     const r = await api("/api/doctests", { method: "POST", body: fd });
+    DOC.userPicked = false;                      // Test cases / Coverage show this new document
     const notes = (r.notes || []).map((x) => `${x.path}: ${x.reason}`);
     if (notes.length) st.insertAdjacentHTML("afterend", `<div class="banner warn">${notes.map(esc).join("<br>")}</div>`);
     const poll = async () => {

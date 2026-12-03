@@ -213,30 +213,41 @@
 
   <!-- TEST CASES -->
   <section id="tab-testcases" class="tab">
-    <h2>Generated test cases</h2>
-    <form id="run-form" class="row">
-      <button type="button" id="gen-btn" class="secondary">Generate test cases</button>
-      <label>Limit <input type="number" name="limit" min="1" placeholder="all"></label>
-      <label>Condition <select name="condition" id="run-cond"><option value="">all</option></select></label>
-      <label>Category <select name="category"><option value="">all</option><option>positive</option><option>negative_unregistered</option><option>field_validation</option><option>ocr_failure</option></select></label>
-      <label><input type="checkbox" name="only_not_run" value="true"> only not run</label>
-      <button type="submit">Run test cases</button>
-    </form>
-    <div id="run-status" class="status-line"></div>
-    <div class="table-wrap"><table id="testcases-table"></table></div>
+    <div class="row space"><h2>Test cases of the analysed document</h2>
+      <div class="row"><label>Document <select id="tc-run"></select></label>
+        <button type="button" class="secondary" id="tc-csv">Download CSV</button></div></div>
+    <p class="hint">Generated automatically every time a document is analysed: the master page is turned into a test plan of
+      46 checks (each with its expected input), and every page of the document is tested against it. The newest analysed
+      document is shown first.</p>
+    <div id="tc-head"></div>
+    <div class="cards" id="tc-cards"></div>
+    <div class="row">
+      <label>Page <select id="tc-page"><option value="">all</option></select></label>
+      <label>Category <select id="tc-cat"><option value="">all</option></select></label>
+      <label>Result <select id="tc-status"><option value="">all</option><option>PASS</option><option>WARNING</option><option>FAIL</option><option>N/A</option></select></label>
+      <label>Search <input id="tc-q" placeholder="ID, check, expected, actual"></label>
+      <span class="count" id="tc-count"></span>
+    </div>
+    <div class="table-wrap"><table id="tc-table"></table></div>
   </section>
 
-  <!-- COVERAGE -->
   <section id="tab-coverage" class="tab">
-    <h2>Coverage</h2>
-    <div class="cards" id="coverage-cards"></div>
-    <div class="charts" id="coverage-charts"></div>
-    <h3>Document type × condition matrix (executed test cases)</h3>
-    <div class="table-wrap"><table id="matrix-table"></table></div>
-    <h3>Decision table</h3>
-    <div class="table-wrap"><table id="decision-table"></table></div>
-    <h3>Fields with the highest error rate</h3>
-    <div class="table-wrap"><table id="fields-table"></table></div>
+    <div class="row space"><h2>Coverage of the analysed document</h2>
+      <label>Document <select id="cov-run"></select></label></div>
+    <p class="hint">What the analysis of this document covered: which of the 46 checks applied (the master page has the
+      element to test) or were N/A, results per category and per page, the capture conditions seen, and the decision-table
+      rules that decided each page. Updates whenever a new document is analysed.</p>
+    <div id="cov-head"></div>
+    <div class="cards" id="cov-cards"></div>
+    <div class="charts" id="cov-charts"></div>
+    <div class="split2">
+      <div><h3>Results by category</h3><div class="table-wrap"><table id="cov-cats"></table></div></div>
+      <div><h3>Decision table: rules that fired</h3><div class="table-wrap"><table id="cov-rules"></table></div></div>
+    </div>
+    <h3>Check × page matrix</h3>
+    <div class="table-wrap"><table id="cov-matrix"></table></div>
+    <h3>Input contexts (every page)</h3>
+    <div class="table-wrap"><table id="cov-contexts"></table></div>
   </section>
 
   <!-- REPORTS -->
