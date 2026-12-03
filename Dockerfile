@@ -22,7 +22,10 @@ USER app
 
 # Free-tier memory (512 MB): render PDF pages at 150 DPI and cap pages at 1200 px (measured peak ~360 MB
 # for a 12-page scan; full quality needs ~900 MB). Remove these on a larger instance.
-ENV PYTHONUNBUFFERED=1 OCR_PROVIDER=tesseract OCRTEST_DOC_DPI=150 OCRTEST_MAX_PAGE_PX=1200
+# Free tier CPU is 0.1 of a core: run Tesseract single-threaded (its threads otherwise fight over the
+# slice and crawl) and give each call 5x the normal time limit.
+ENV PYTHONUNBUFFERED=1 OCR_PROVIDER=tesseract OCRTEST_DOC_DPI=150 OCRTEST_MAX_PAGE_PX=1200 \
+    OMP_THREAD_LIMIT=1 OCRTEST_TESSERACT_TIMEOUT_SCALE=5
 EXPOSE 8000
 # Render (and most hosts) pass the port in $PORT
 CMD ["sh", "-c", "uvicorn src.api.app:app --host 0.0.0.0 --port ${PORT:-8000}"]

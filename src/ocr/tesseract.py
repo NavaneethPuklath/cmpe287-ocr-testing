@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import csv
 import io
+import os
 import re
 import shutil
 import subprocess
@@ -69,6 +70,11 @@ class Word:
         return asdict(self)
 
 
+# Seconds one Tesseract call may take. Slow hosts (a fraction of a CPU) need more:
+# OCRTEST_TESSERACT_TIMEOUT_SCALE scales every call's limit (default 1.0 = 180 s for OCR, 60 s for orientation).
+TIMEOUT_SCALE = float(os.environ.get("OCRTEST_TESSERACT_TIMEOUT_SCALE", "1"))
+
+
 def _run(img: Image.Image, args: list[str], timeout: int = 180) -> subprocess.CompletedProcess:
     exe = tesseract_path()
     if not exe:
@@ -76,7 +82,8 @@ def _run(img: Image.Image, args: list[str], timeout: int = 180) -> subprocess.Co
     with tempfile.TemporaryDirectory() as d:
         src = Path(d) / "page.png"
         img.convert("RGB").save(src, dpi=img.info.get("dpi", (300, 300)))
-        return subprocess.run([exe, str(src), "stdout", *args], capture_output=True, text=True, timeout=timeout)
+        return subprocess.run([exe, str(src), "stdout", *args], capture_output=True, text=True,
+                              timeout=timeout * TIMEOUT_SCALE)
 
 
 def detect_orientation(img: Image.Image) -> dict:
