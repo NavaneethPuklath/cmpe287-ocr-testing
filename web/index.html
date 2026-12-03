@@ -16,12 +16,9 @@
 </header>
 <nav id="tabs">
   <button data-tab="dashboard" class="active">Dashboard</button>
+  <button data-tab="doctests">Analyse document</button>
   <button data-tab="d3">Adobe Scan D3</button>
-  <button data-tab="doctests">Document tests</button>
-  <button data-tab="workspace">Upload &amp; Compare</button>
   <button data-tab="dataset">Dataset</button>
-  <button data-tab="masters">Master documents</button>
-  <button data-tab="scan">Scan testing</button>
   <button data-tab="results">Results</button>
   <button data-tab="comparison">Comparison</button>
   <button data-tab="testcases">Test cases</button>
@@ -51,9 +48,9 @@
   <!-- DELIVERABLE 3: ADOBE SCAN ON THE ANDROID EMULATOR -->
   <section id="tab-d3" class="tab">
     <div class="row space"><h2>Deliverable 3 test automation</h2><span id="d3-folder" class="hint"></span></div>
-    <p class="hint">Each test image is OCR'd by the suite's engine (Adobe Scan on the Android emulator, driven by Appium, or local
-      Tesseract) and scored against its ground truth. Pass = character accuracy &ge; 95% on the feature under test,
-      every exact value right, and the reading-order / caption / script / noise checks that apply.</p>
+    <p class="hint">The 52 document test cases (37 real captures of scan1_test, scan_2 and scan_3 plus 15 augmented copies), OCR'd and
+      scored against their ground truth. Pass = character accuracy &ge; 95%, every exact value right, and the reading-order /
+      caption / noise checks that apply.</p>
     <nav class="subtabs" id="d3-suites"></nav>
     <div class="docpanel">
       <div id="d3-status"></div>
@@ -79,23 +76,22 @@
 
   <!-- DOCUMENT TESTS -->
   <section id="tab-doctests" class="tab">
-    <h2>Document tests</h2>
-    <p class="hint">Upload multi-page PDFs (or images), or a whole folder. The chosen master page (default page 1) is analysed
-      first and turned into a test plan of 46 checks; then every page is OCR'd with Tesseract and checked against it.</p>
+    <h2>Analyse a document</h2>
+    <p class="hint">Upload <b>one</b> document (a multi-page PDF, or an image). Its pages are listed below: pick the page that is the
+      <b>master</b> (the clean reference copy). Every page is then scanned and checked against it: 46 checks per page
+      (capture quality, matching, text accuracy, layout, fonts, dates, numbers, URLs, language, speed).</p>
     <form id="dt-form" class="grid-form">
-      <label class="wide">PDF documents (one or more) <input type="file" name="files" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" multiple></label>
-      <label class="wide">…or a whole folder (sub-folders included) <input type="file" name="folder" webkitdirectory directory multiple></label>
-      <label class="wide">Loose images in a folder <select name="images"><option value="group">Combine per sub-folder into one document (first image = master)</option><option value="separate">Test each image as its own document</option></select></label>
-      <div id="dt-selection" class="hint wide"></div>
-      <fieldset class="wide engines"><legend>OCR engines to test (pick one or more – several give a side-by-side comparison)</legend>
-        <label class="check"><input type="checkbox" name="eng" value="scan_text" checked> <b>Scanner app's own OCR</b> – text layer embedded by Adobe Scan (needs text recognition on in the app)</label>
-        <label class="check"><input type="checkbox" name="eng" value="tesseract" checked> <b>Tesseract</b> – local OCR of the scan images (baseline)</label>
+      <label class="wide">Document <input type="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff"></label>
+      <div id="dt-pages" class="wide"></div>
+      <input type="hidden" name="master_page" value="1">
+      <fieldset class="wide engines"><legend>OCR engine</legend>
+        <label class="check"><input type="checkbox" name="eng" value="tesseract" checked> <b>Tesseract</b> – OCR of the page images</label>
+        <label class="check"><input type="checkbox" name="eng" value="scan_text" id="dt-eng-scan"> <b>Scanner app's own OCR</b> – the text layer a scanner app (e.g. Adobe Scan) embedded in the PDF <span class="hint" id="dt-scan-note"></span></label>
         <label class="check"><input type="checkbox" name="eng" value="adobe" id="dt-eng-adobe"> <b>Adobe PDF Services API</b> – cloud OCR + Extract <span class="hint" id="dt-engine-note"></span></label>
       </fieldset>
-      <label>Master page number <input type="number" name="master_page" value="1" min="1"></label>
       <label>Language <select name="language"><option value="english">English</option><option value="hindi">Hindi</option></select></label>
-      <label class="wide">Ground truth of the master page (optional, single document) <textarea name="ground_truth_text" rows="2" placeholder="Leave empty: known documents use their verified profile; otherwise the master page's own OCR is the reference."></textarea></label>
-      <button type="submit">Analyse master &amp; run all page tests</button>
+      <label class="wide">Ground truth of the master page (optional) <textarea name="ground_truth_text" rows="2" placeholder="Leave empty: known documents use their verified profile; otherwise the master page's own OCR is the reference."></textarea></label>
+      <button type="submit" id="dt-run" disabled>Choose a document first</button>
     </form>
     <div id="dt-status" class="status-line"></div>
     <nav class="subtabs" id="dt-doc-tabs"></nav>

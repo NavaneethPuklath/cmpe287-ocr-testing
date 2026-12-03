@@ -3,7 +3,6 @@
 The automation lives in a separate folder (``[d3] dir`` in settings.toml, or ``OCRTEST_D3_DIR``),
 with one sub-folder per suite:
 
-    <d3 dir>/test_cases.csv, results/results.csv, results/summary.txt ...            (websites suite)
     <d3 dir>/documents/test_cases.csv, documents/results/results.csv ...            (documents suite)
 
 This module only reads those files. Responses carry test ids and relative names, never
@@ -19,8 +18,8 @@ from pathlib import Path
 
 from ..config import get_settings
 
-SUITES = {"websites": "", "documents": "documents"}
-SUITE_TITLES = {"websites": "Websites (screenshots)", "documents": "Documents (real paper captures)"}
+SUITES = {"documents": "documents"}
+SUITE_TITLES = {"documents": "Documents (scan1_test, scan_2, scan_3)"}
 AUG_ORDER = ["none", "blur", "dark", "rotate", "jpeg", "noise"]
 NUMERIC = {"overall_ca", "target_ca", "exact_total", "exact_ok", "exact_spacing", "exact_wrong", "junk_tokens",
            "invented_tokens", "ca_percent"}

@@ -8,10 +8,13 @@ with the full test-case catalog and the decision table.
 from __future__ import annotations
 
 import json
+import os
 import pickle
 import tempfile
 import time
 from pathlib import Path
+
+from PIL import Image
 
 from .. import db
 from ..config import get_settings
@@ -170,6 +173,48 @@ def parse_engines(engine) -> list[str]:
     return out
 
 
+THUMB_PX = 260          # longest side of the page-picker thumbnails
+MAX_INSPECT_PAGES = 200
+
+
+def inspect_document(filename: str, data: bytes) -> dict:
+    """Page count + thumbnails of one uploaded document (the master-page picker). Stores nothing."""
+    import base64
+    import io
+
+    s = get_settings()
+    ext = validate_upload(filename, data, s.app["allowed_extensions"], max(s.app["max_upload_mb"], 60))
+    n = _count_pages(data, ext)
+    if n > MAX_INSPECT_PAGES:
+        raise ValidationError(f"the document has {n} pages; the limit is {MAX_INSPECT_PAGES}")
+
+    def thumb(img: Image.Image) -> str:
+        img = img.convert("RGB")
+        img.thumbnail((THUMB_PX, THUMB_PX))
+        buf = io.BytesIO()
+        img.save(buf, "JPEG", quality=70)
+        return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+    pages, producer, text_words = [], None, 0
+    if ext == "pdf":
+        import pymupdf
+        with pymupdf.open(stream=data, filetype="pdf") as doc:
+            producer = (doc.metadata or {}).get("producer") or None
+            for page in doc:
+                zoom = THUMB_PX / max(page.rect.width, page.rect.height)
+                pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), colorspace=pymupdf.csRGB, alpha=False)
+                text_words += len(page.get_text("words"))
+                pages.append({"page": page.number + 1, "width_pt": round(page.rect.width), "height_pt": round(page.rect.height),
+                              "thumbnail": thumb(Image.frombytes("RGB", (pix.width, pix.height), pix.samples))})
+    else:
+        from PIL import ImageSequence
+        with Image.open(io.BytesIO(data)) as im:
+            for i, frame in enumerate(ImageSequence.Iterator(im), start=1):
+                pages.append({"page": i, "width_px": frame.width, "height_px": frame.height, "thumbnail": thumb(frame)})
+    return {"filename": filename, "type": ext, "pages": n, "producer": producer,
+            "text_layer_words": text_words if ext == "pdf" else None, "page_list": pages}
+
+
 def _count_pages(data: bytes, ext: str) -> int:
     import io
 
@@ -186,10 +231,38 @@ def _count_pages(data: bytes, ext: str) -> int:
         raise ValidationError("file could not be opened (damaged or not a real document)") from e
 
 
-def _pages(run: dict) -> list:
+# Page size limits. Defaults keep full quality; small hosts (e.g. a 512 MB free tier) lower them:
+#   OCRTEST_DOC_DPI      render resolution for PDF pages (default 300)
+#   OCRTEST_MAX_PAGE_PX  longest side of any page image in pixels, 0 = no limit (default 0)
+DOC_DPI = int(os.environ.get("OCRTEST_DOC_DPI", "300"))
+MAX_PAGE_PX = int(os.environ.get("OCRTEST_MAX_PAGE_PX", "0"))
+
+
+def _limit(page):
+    if MAX_PAGE_PX and max(page.size) > MAX_PAGE_PX:
+        scale = MAX_PAGE_PX / max(page.size)
+        dpi = page.info.get("dpi", (DOC_DPI, DOC_DPI))
+        page = page.resize((max(1, round(page.width * scale)), max(1, round(page.height * scale))), Image.LANCZOS)
+        page.info["dpi"] = (dpi[0] * scale, dpi[1] * scale)
+    return page
+
+
+def _pages(run: dict):
+    """Yield the document's pages one at a time, so only one page image is in memory."""
     folder = run_dir(run["run_id"])
     src = next(folder.glob("source.*"))
-    return render_pdf_pages(src, dpi=300) if src.suffix == ".pdf" else load_image_pages(src)
+    if src.suffix == ".pdf":
+        import pymupdf
+        with pymupdf.open(src) as doc:
+            for page in doc:
+                pix = page.get_pixmap(dpi=DOC_DPI, colorspace=pymupdf.csRGB, alpha=False)
+                img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+                del pix
+                img.info["dpi"] = (DOC_DPI, DOC_DPI)
+                yield _limit(img)
+    else:
+        for p in load_image_pages(src):
+            yield _limit(p)
 
 
 def _update(run_id: str, **vals) -> None:

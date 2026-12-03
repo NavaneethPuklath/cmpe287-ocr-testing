@@ -81,18 +81,25 @@ python scripts/run_document_tests.py ~/Downloads/scans/          # or a whole fo
 
 ## Adobe Scan D3 (Android emulator automation)
 
-The **Adobe Scan D3** tab shows the results of the Deliverable 3 automation in `../Group7_D3`
-(set `[d3] dir` in `config/settings.toml` or `OCRTEST_D3_DIR`): Adobe Scan on an Android emulator,
-driven by Appium, for the **Websites** suite (114 cases) and the **Documents** suite (52 cases).
-Per suite: KPIs, pass rate and accuracy by augmentation and document, decision-table rules,
-input contexts, 3D-model coverage, and every test case with its input image and a word diff of
-Adobe Scan's text against the ground truth. The tab refreshes itself while a run is in progress.
+The **Adobe Scan D3** tab shows the Deliverable 3 **Documents** suite in `../Group7_D3/documents`
+(set `[d3] dir` in `config/settings.toml` or `OCRTEST_D3_DIR`): 52 test cases from scan1_test, scan_2
+and scan_3 (37 real captures + 15 augmented), OCR'd and scored against ground truth. It shows KPIs,
+pass rate and accuracy by augmentation and document, decision-table rules, input contexts, 3D-model
+coverage, and every test case with its input image and a word diff against the ground truth.
 
 ```bash
 python scripts/run_adobe_android_doctests.py   # 46-check plan on Adobe Scan's output (engine scan_text)
 ```
 
-## Upload & Compare (dashboard)
+## Analyse a document (main workflow)
+
+Upload **one** document (PDF or image) on the **Analyse document** tab. The app counts its pages and
+shows thumbnails; click the page to use as the **master**, then run. Every page is scanned and checked
+against the master with the 46-check test plan (see *Multi-page document tests* above).
+API: `POST /api/doctests/inspect` (page count + thumbnails, nothing stored), then `POST /api/doctests`
+with `master_page`.
+
+## Upload & Compare (older workflow, API only; removed from the dashboard menu)
 
 The first dashboard tab is the everyday workflow:
 

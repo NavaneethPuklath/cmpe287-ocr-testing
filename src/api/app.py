@@ -469,6 +469,14 @@ def results_details(result_id: str):
 
 # ----------------------------------------------------------------------------- multi-page document tests
 
+@app.post("/api/doctests/inspect")
+async def doctests_inspect(file: UploadFile = File(...)):
+    """Step 1 of the one-document flow: count the pages and return small thumbnails so the user can
+    pick the master page. Nothing is stored; the browser sends the same file again to run the tests."""
+    data = await read_upload(file, max(settings.app["max_upload_mb"], 60))
+    return doc_runner.inspect_document(file.filename or "document.pdf", data)
+
+
 @app.post("/api/doctests")
 async def doctests_create(files: List[UploadFile] = File(...), master_page: int = Form(1),
                           language: str = Form("english"), ground_truth_text: Optional[str] = Form(None),

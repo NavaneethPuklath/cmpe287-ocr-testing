@@ -50,7 +50,7 @@ def d3(isolated, tmp_path, monkeypatch):
 def test_overview_and_suite(d3):
     ov = d3.get("/api/d3").json()
     assert ov["available"] and ov["suites"]["documents"] == {**ov["suites"]["documents"], "cases": 2, "scored": 1, "pass": 0}
-    assert ov["suites"]["websites"]["cases"] == 0        # missing suite files are simply empty
+    assert list(ov["suites"]) == ["documents"]            # websites suite removed
     d = d3.get("/api/d3/documents").json()
     assert d["totals"]["scored"] == 1 and d["totals"]["severity"]["High"] == 1
     assert d["totals"]["exact_ok"] == 1 and d["totals"]["exact_total"] == 2

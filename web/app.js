@@ -259,10 +259,10 @@ async function loadCoverage() {
     c.fields_highest_error_rate.map((f) => `<tr><td>${esc(f.field)}</td><td class="num">${esc(f.errors)}</td><td class="num">${esc(f.total)}</td><td class="num">${pct(f.error_rate)}</td></tr>`).join("");
 }
 
-// a link can open a tab directly: #d3, #d3/documents, #d3/websites, #doctests ...
+// a link can open a tab directly: #d3, #d3/documents, #doctests ...
 function openFromHash() {
   const [tab, sub] = location.hash.replace(/^#/, "").split("/");
-  if (tab === "d3" && sub) D3.suite = sub;
+  if (tab === "d3" && sub === "documents") D3.suite = sub;
   if (tab && document.getElementById("tab-" + tab)) { showTab(tab); return true; }
   return false;
 }
@@ -555,57 +555,77 @@ loadEngines();
 // ================================================================== DOCUMENT TESTS
 let currentRun = null, currentReport = null, dtTimer = null;
 
-const DT_EXT = /\.(pdf|png|jpe?g|tiff?)$/i;
-function dtSelection(f) {
-  const folder = [...f.folder.files].filter((x) => !x.webkitRelativePath.split("/").some((p) => p.startsWith(".")));
-  return { folder, usable: folder.filter((x) => DT_EXT.test(x.name)), files: [...f.files.files] };
-}
-function dtShowSelection() {
-  const f = $("#dt-form"), s = dtSelection(f), el = $("#dt-selection");
-  if (!s.folder.length) { el.textContent = s.files.length ? `${s.files.length} file(s) selected.` : ""; return; }
-  const root = s.folder[0].webkitRelativePath.split("/")[0];
-  const dirs = new Set(s.usable.map((x) => x.webkitRelativePath.split("/").slice(0, -1).join("/")));
-  const other = s.folder.length - s.usable.length;
-  el.textContent = `Folder “${root}”: ${s.usable.length} scan file(s) in ${dirs.size} folder(s)` +
-    (other ? `, ${other} other file(s) will be skipped` : "") + (s.files.length ? `; plus ${s.files.length} individual file(s)` : "") + ".";
-}
-$("#dt-form").folder.addEventListener("change", dtShowSelection);
-$("#dt-form").files.addEventListener("change", dtShowSelection);
+// one-document flow: choose a file -> pages are counted and shown -> pick the master page -> run
+let DT_FILE = null, DT_INFO = null;
+const dtForm = $("#dt-form");
 
-$("#dt-form").addEventListener("submit", async (e) => {
+function dtRunLabel() {
+  const btn = $("#dt-run");
+  if (!DT_INFO) { btn.disabled = true; btn.textContent = "Choose a document first"; return; }
+  const m = dtForm.master_page.value;
+  btn.disabled = false;
+  btn.textContent = DT_INFO.pages === 1 ? "Scan this page" : `Scan all ${DT_INFO.pages} pages against page ${m} (master)`;
+}
+
+function dtSelectMaster(n) {
+  dtForm.master_page.value = String(n);
+  document.querySelectorAll("#dt-pages .page-pick").forEach((el) => {
+    const on = Number(el.dataset.page) === n;
+    el.classList.toggle("selected", on);
+    el.querySelector("input").checked = on;
+  });
+  dtRunLabel();
+}
+
+dtForm.file.addEventListener("change", async () => {
+  DT_FILE = dtForm.file.files[0] || null; DT_INFO = null; dtRunLabel();
+  const box = $("#dt-pages"), st = $("#dt-status");
+  st.classList.remove("err"); st.textContent = "";
+  if (!DT_FILE) { box.innerHTML = ""; return; }
+  box.innerHTML = `<p class="hint">Reading ${esc(DT_FILE.name)}…</p>`;
+  const fd = new FormData(); fd.append("file", DT_FILE);
+  try {
+    const info = await api("/api/doctests/inspect", { method: "POST", body: fd });
+    DT_INFO = info;
+    const layer = info.text_layer_words ? `embedded text layer: ${info.text_layer_words.toLocaleString()} words` : (info.type === "pdf" ? "no embedded text layer" : "");
+    $("#dt-eng-scan").checked = !!info.text_layer_words;
+    $("#dt-scan-note").textContent = info.type === "pdf" ? `(${layer})` : "(PDFs only)";
+    box.innerHTML = `<div class="row space"><div><b>${esc(info.filename)}</b> <span class="hint">${info.pages} page${info.pages === 1 ? "" : "s"}${info.producer ? " · made by " + esc(info.producer) : ""}${layer ? " · " + esc(layer) : ""}</span></div>
+      <span class="hint">${info.pages > 1 ? "Click the page to use as the <b>master</b>:" : ""}</span></div>
+      <div class="page-grid">${info.page_list.map((p) => `<label class="page-pick" data-page="${p.page}">
+        <input type="radio" name="master_pick" value="${p.page}"><img src="${p.thumbnail}" alt="page ${p.page}">
+        <span>Page ${p.page}</span><span class="tag">master</span></label>`).join("")}</div>`;
+    document.querySelectorAll("#dt-pages .page-pick").forEach((el) => el.addEventListener("click", (e) => { e.preventDefault(); dtSelectMaster(Number(el.dataset.page)); }));
+    dtSelectMaster(1);
+  } catch (err) { box.innerHTML = ""; st.textContent = err.message; st.classList.add("err"); DT_FILE = null; }
+});
+
+dtForm.addEventListener("submit", async (e) => {
   e.preventDefault();
-  const f = e.target, fd = new FormData(), sel = dtSelection(f);
-  if (!sel.usable.length && !sel.files.length) { $("#dt-status").textContent = "Choose PDF files or a folder first."; $("#dt-status").classList.add("err"); return; }
-  if (sel.usable.length) {
-    // folder mode: every file plus its relative path; the server groups and validates them
-    for (const file of sel.usable) { fd.append("files", file); fd.append("paths", file.webkitRelativePath); }
-    for (const file of sel.files) { fd.append("files", file); fd.append("paths", file.name); }
-    fd.append("images", f.images.value);
-  } else {
-    for (const file of sel.files) fd.append("files", file);
-  }
-  fd.append("master_page", f.master_page.value || "1");
-  const engines = [...f.querySelectorAll('input[name=eng]:checked')].map((x) => x.value);
-  if (!engines.length) { $("#dt-status").textContent = "Pick at least one OCR engine."; $("#dt-status").classList.add("err"); return; }
+  const st = $("#dt-status");
+  if (!DT_FILE || !DT_INFO) { st.textContent = "Choose a document first."; st.classList.add("err"); return; }
+  const engines = [...dtForm.querySelectorAll('input[name=eng]:checked')].map((x) => x.value);
+  if (!engines.length) { st.textContent = "Pick at least one OCR engine."; st.classList.add("err"); return; }
+  const fd = new FormData();
+  fd.append("files", DT_FILE);
+  fd.append("master_page", dtForm.master_page.value || "1");
   fd.append("engine", engines.join(","));
-  fd.append("language", f.language.value);
-  if (f.ground_truth_text.value.trim()) fd.append("ground_truth_text", f.ground_truth_text.value);
-  const st = $("#dt-status"); st.classList.remove("err"); st.textContent = "Uploading…";
+  fd.append("language", dtForm.language.value);
+  if (dtForm.ground_truth_text.value.trim()) fd.append("ground_truth_text", dtForm.ground_truth_text.value);
+  st.classList.remove("err"); st.textContent = "Uploading…"; $("#dt-run").disabled = true;
   try {
     const r = await api("/api/doctests", { method: "POST", body: fd });
-    f.files.value = ""; f.folder.value = ""; $("#dt-selection").textContent = "";
     const notes = (r.notes || []).map((x) => `${x.path}: ${x.reason}`);
-    if (notes.length) $("#dt-selection").innerHTML = `<div class="banner warn">${notes.map(esc).join("<br>")}</div>`;
-    const skippedNote = r.skipped && r.skipped.length ? ` · skipped ${r.skipped.length}: ` + r.skipped.slice(0, 4).map((x) => `${x.path} (${x.reason})`).join(", ") + (r.skipped.length > 4 ? "…" : "") : "";
+    if (notes.length) st.insertAdjacentHTML("afterend", `<div class="banner warn">${notes.map(esc).join("<br>")}</div>`);
     const poll = async () => {
       const j = await api("/api/jobs/" + r.job_id);
-      st.textContent = `${j.status === "running" ? "Running" : j.status}: ${r.run_ids.length} document(s) · ${Math.round((j.progress || 0) * 100)}% ${j.message || ""}${skippedNote}`;
+      st.textContent = `${j.status === "running" ? "Scanning" : j.status}: ${Math.round((j.progress || 0) * 100)}% ${j.message || ""}`;
       st.classList.toggle("err", j.status === "failed");
       await loadDocTests(false);
-      if (j.status === "running") setTimeout(poll, 2000);
+      if (j.status === "running") setTimeout(poll, 2000); else dtRunLabel();
     };
     await loadDocTests(false); selectDoc(r.run_ids[0]); poll();
-  } catch (err) { st.textContent = err.message; st.classList.add("err"); }
+  } catch (err) { st.textContent = err.message; st.classList.add("err"); dtRunLabel(); }
 });
 
 async function loadDocTests(reselect = true) {
@@ -716,7 +736,7 @@ function renderPage(R, n) {
 }
 
 // ------------------------------------------------------------------ Deliverable 3: Adobe Scan (Android) automation
-let D3 = { suite: "websites", data: null, timer: null };
+let D3 = { suite: "documents", data: null, timer: null };
 const d3pct = (v) => (v === null || v === undefined || v === "" ? "–" : Number(v).toFixed(1) + "%");
 
 async function loadD3() {
@@ -752,7 +772,7 @@ function renderD3(d) {
     charts.push(barChart("Pass rate by augmentation", pick(A.by_augmentation, "pass_rate")));
     charts.push(barChart("Mean character accuracy by augmentation", pick(A.by_augmentation, "mean_ca")));
     const base = Object.fromEntries(Object.entries(A.by_base_case).map(([k, v]) => [k, v.pass_rate]));
-    charts.push(barChart(d.suite === "documents" ? "Pass rate by document" : "Pass rate by base test case", base));
+    charts.push(barChart("Pass rate by document", base));
     charts.push(barChart("Failures by severity", t.severity, { percent: false }));
   }
   $("#d3-charts").innerHTML = charts.join("");
