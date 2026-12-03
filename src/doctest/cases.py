@@ -12,6 +12,7 @@ import re
 import statistics as st
 from dataclasses import asdict, dataclass
 
+from ..evaluation.paper_metrics import paper_metrics
 from ..evaluation.edit_distance import find_best_window, levenshtein
 from ..evaluation.metrics import compute_metrics
 from ..evaluation.normalize import normalize_text
@@ -461,6 +462,8 @@ def evaluate_page(P: dict, A: dict, match: dict, master_id: str, processing_ms: 
                                                       "word_error_rate", "missing_words", "incorrect_words",
                                                       "extra_words")},
                         "reading_order_accuracy": M_full.reading_order_accuracy,
+                        # FCA, SSA, OSSA, TLA and accuracy by character class (Shu et al. 2024, Section III)
+                        **paper_metrics(P["ground_truth_text"], text),
                         "full_page_character_error_rate": M_full.character_error_rate,
                         "full_page_word_error_rate": M_full.word_error_rate,
                         "field_accuracy": M_full.field_accuracy,

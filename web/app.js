@@ -317,7 +317,12 @@ async function loadCoverage() {
     card("Orientations seen", rotations.size, [...rotations].map((r) => r + "°").join(", ")),
     card("Decision rules fired", `${Object.keys(rules).length} / ${allRules.length}`, Object.keys(rules).sort().join(", ")),
   ].join("");
+  const PM = [["flex_character_accuracy", "FCA"], ["string_segment_accuracy", "SSA"], ["ordered_string_segment_accuracy", "OSSA"],
+    ["text_line_accuracy", "TLA"], ["alphabet_accuracy", "Letters"], ["digit_accuracy", "Digits"], ["special_character_accuracy", "Special"]];
+  const pmAvg = Object.fromEntries(PM.map(([k, label]) => { const v = R.pages.map((p) => p.metrics[k]).filter((x) => x !== null && x !== undefined);
+    return [label, v.length ? v.reduce((a, b) => a + b, 0) / v.length : null]; }));
   $("#cov-charts").innerHTML = [
+    ...(Object.values(pmAvg).some((v) => v !== null) ? [barChart("Accuracy metrics of Shu et al. 2024 (average of all pages)", pmAvg)] : []),
     barChart("Pass rate by category (applicable cases)", Object.fromEntries(Object.entries(cats).map(([k, v]) => [k.split(" ")[0], v.PASS / Math.max(1, v.PASS + v.WARNING + v.FAIL)]))),
     barChart("Character accuracy by page", Object.fromEntries(R.pages.map((p) => [`p${p.page}${p.role === "master" ? " (M)" : ""}`, p.metrics.character_accuracy]))),
     barChart("Pages by capture condition", conds, { percent: false }),
@@ -803,7 +808,8 @@ function renderPage(R, n) {
     <section><div class="result-head"><span class="big">${pill(p.status)}</span><span>Page ${n} (${esc(p.role)}) · rule ${esc(p.decision.rule)}: ${esc(p.decision.reason)}</span></div>
       <div class="cards">${card("Character accuracy", pct(m.character_accuracy))}${card("Word accuracy", pct(m.word_accuracy))}${card("CER / WER", pct(m.character_error_rate) + " / " + pct(m.word_error_rate))}
       ${card("Missing / wrong / extra words", `${m.missing_words} / ${m.incorrect_words} / ${m.extra_words}`)}${card("Reading order", pct(m.reading_order_accuracy))}
-      ${card("Test cases", `${p.counts.PASS} pass · ${p.counts.WARNING} warn · ${p.counts.FAIL} fail · ${p.counts["N/A"]} N/A`)}${card("Match", pct(p.match.match_score) + " " + esc(p.match.status))}${card("Processing time", ms(cx.processing_ms))}</div></section>
+      ${card("Test cases", `${p.counts.PASS} pass · ${p.counts.WARNING} warn · ${p.counts.FAIL} fail · ${p.counts["N/A"]} N/A`)}${card("Match", pct(p.match.match_score) + " " + esc(p.match.status))}${card("Processing time", ms(cx.processing_ms))}</div>
+      ${m.flex_character_accuracy !== undefined ? `<h4>Accuracy metrics of Shu et al. (2024)</h4><div class="cards">${card("Flex character accuracy (FCA)", pct(m.flex_character_accuracy))}${card("String segment accuracy (SSA)", pct(m.string_segment_accuracy))}${card("Ordered string segment acc. (OSSA)", pct(m.ordered_string_segment_accuracy))}${card("Text-line accuracy (TLA)", pct(m.text_line_accuracy))}${card("Letters / digits / special", pct(m.alphabet_accuracy) + " / " + pct(m.digit_accuracy) + " / " + pct(m.special_character_accuracy))}</div>` : ""}</section>
     <section><h3>Test cases (${p.cases.length}; ${p.applicable} applicable)</h3><div class="table-wrap"><table><tr><th>ID</th><th>Test case</th><th>Expected (master)</th><th>Actual (this page)</th><th>Metric</th><th>Result</th></tr>${rows}</table></div></section>
     <section><h3>Input context</h3><div class="cols3">
       <div><h4>Capture</h4>${kv({ ...cx, osd_rotate: cx.osd.rotate, osd_conf: cx.osd.confidence, size: cx.size_px.join(" × ") }, { detected_condition: "Detected condition", rotation_applied: "Rotation applied (°)", osd_rotate: "OSD suggestion (°)", osd_conf: "OSD confidence", size: "Image size (px)" })}</div>
