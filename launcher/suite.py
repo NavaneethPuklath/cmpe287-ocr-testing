@@ -128,7 +128,11 @@ def stop_website():
 
 
 def open_page(fragment=""):
-    webbrowser.open(URL + "/" + ("#" + fragment if fragment else ""))
+    link = URL + "/" + ("#" + fragment if fragment else "")
+    if os.environ.get("OCR_SUITE_NO_BROWSER"):            # e.g. SCAN.command in Android Studio's terminal
+        say("Website: %s" % link)
+        return
+    webbrowser.open(link)
 
 
 # ------------------------------------------------------------------ emulator
@@ -177,16 +181,18 @@ def action_open_website():
         say("Opened %s - Analyse document: choose a file, click the master page, then Scan." % URL)
 
 
-def action_scan_from_emulator():
+def action_scan_from_emulator(preset=None):
     if not (start_website() and start_emulator()):
         return
-    say("\nOn the emulator:")
-    subprocess.run([py(D3), "emulator_to_dashboard.py", "--list"], cwd=D3)
-    say("\nWhat should be scanned?")
-    say("  - Adobe Scan document names, separated by spaces   e.g.  scan_3 scan_2")
-    say("  - or a file on the emulator                         e.g.  /sdcard/Download/letter.pdf")
-    say("  (copy a file onto the emulator: drag it onto the emulator window, it lands in /sdcard/Download)")
-    items = input("> ").split()
+    items = list(preset or [])
+    if not items:
+        say("\nOn the emulator:")
+        subprocess.run([py(D3), "emulator_to_dashboard.py", "--list"], cwd=D3)
+        say("\nWhat should be scanned?")
+        say("  - Adobe Scan document names, separated by spaces   e.g.  scan_3 scan_2")
+        say("  - or a file on the emulator                         e.g.  /sdcard/Download/letter.pdf")
+        say("  (copy a file onto the emulator: drag it onto the emulator window, it lands in /sdcard/Download)")
+        items = input("Document name(s): ").split()
     if not items:
         return
     names = [x for x in items if not x.startswith("/")]
@@ -243,6 +249,8 @@ def main():
     os.chdir(ROOT)
     ensure_setup()
     if len(sys.argv) > 1:                     # e.g. ./START.command 1   (run one action and exit)
+        if sys.argv[1] == "2" and len(sys.argv) > 2:      # ./START.command 2 scan_3 scan_2   (names given)
+            return action_scan_from_emulator(sys.argv[2:])
         for key, _, fn in MENU:
             if sys.argv[1] == key:
                 return fn()
