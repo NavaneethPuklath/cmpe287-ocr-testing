@@ -47,7 +47,9 @@ hosted on GitHub Pages. After new test runs, republish it with:
 scripts/publish_pages.sh
 ```
 
-Uploading documents and running new tests needs the app running locally (below).
+Uploading documents and running new tests needs the live app: deploy it free on Render with
+[this link](https://render.com/deploy?repo=https://github.com/NavaneethPuklath/cmpe287-ocr-testing)
+(uses `render.yaml` + `Dockerfile`: Python, Tesseract, and the D3 results cloned alongside), or run it locally (below).
 
 ## Quick start
 

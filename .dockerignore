@@ -1,0 +1,14 @@
+.venv/
+venv/
+.git/
+site/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+storage/app.db-shm
+storage/app.db-wal
+storage/tmp/
+.DS_Store

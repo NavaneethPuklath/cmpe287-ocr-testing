@@ -1,0 +1,14 @@
+# Render blueprint: live OCR testing app on Render's free tier.
+# Deploy: https://render.com/deploy?repo=https://github.com/NavaneethPuklath/cmpe287-ocr-testing
+services:
+  - type: web
+    name: cmpe287-ocr-testing
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true            # redeploys on every push to main
+    envVars:
+      - key: OCR_PROVIDER
+        value: tesseract
+      # Optional: set ADOBE_CLIENT_ID / ADOBE_CLIENT_SECRET in the Render dashboard to enable the Adobe engine
