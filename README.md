@@ -37,6 +37,18 @@ includes the sample dataset, ground-truth profiles, earlier test runs (`storage/
 dashboard shows results right after `pip install -r requirements.txt` and starting the server.
 Adobe keys go in a local `.env` (copy `.env.example`); it is never committed.
 
+## Live results site
+
+**https://navaneethpuklath.github.io/cmpe287-ocr-testing/** is a read-only snapshot of the
+Dashboard and the Adobe Scan D3 tab (direct link to the documents results: `#d3/documents`),
+hosted on GitHub Pages. After new test runs, republish it with:
+
+```bash
+scripts/publish_pages.sh
+```
+
+Uploading documents and running new tests needs the app running locally (below).
+
 ## Quick start
 
 ```bash

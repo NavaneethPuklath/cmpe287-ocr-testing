@@ -60,6 +60,7 @@ def main(argv=None) -> int:
         {"generated": time.strftime("%Y-%m-%d %H:%M %Z"), "repo": REPO}))
     save("/api/health")
     save("/api/doctests/dashboard")
+    save("/api/doctests/engines")
     save("/api/d3")
     n_img = n_txt = 0
     for suite in d3.SUITES:
