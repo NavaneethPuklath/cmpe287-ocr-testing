@@ -4,7 +4,11 @@
     {
       "name": "ocr-dashboard",
       "runtimeExecutable": ".venv/bin/uvicorn",
-      "runtimeArgs": ["src.api.app:app", "--port", "8010"],
+      "runtimeArgs": [
+        "src.api.app:app",
+        "--port",
+        "8010"
+      ],
       "port": 8010
     }
   ]

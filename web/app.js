@@ -8,8 +8,18 @@ const pct = (v) => (v === null || v === undefined ? "–" : (v * 100).toFixed(1)
 const ms = (v) => (v === null || v === undefined ? "–" : Math.round(v).toLocaleString() + " ms");
 const pill = (s) => s ? `<span class="pill ${esc(s)}">${esc(s)}</span>` : "–";
 
+// Static snapshot mode (GitHub Pages, built by scripts/export_static_site.py): API responses were saved as
+// JSON files under data/, so GET /api/x/y is read from data/x/y.json and only read-only tabs are shown.
+const STATIC = document.documentElement.dataset.static === "1";
+const STATIC_TABS = ["dashboard", "d3"];
+function apiUrl(path) {
+  if (!STATIC) return path;
+  return "data" + path.replace(/^\/api/, "").replace(/[?#].*$/, "") + ".json";
+}
+
 async function api(path, opts = {}) {
-  const res = await fetch(path, opts);
+  if (STATIC && opts.method && opts.method !== "GET") throw new Error("This is a read-only snapshot of the results.");
+  const res = await fetch(apiUrl(path), opts);
   const ct = res.headers.get("content-type") || "";
   const body = ct.includes("json") ? await res.json() : await res.text();
   if (!res.ok) throw new Error((body && body.error) || (body && body.detail && JSON.stringify(body.detail)) || res.statusText);
@@ -21,6 +31,7 @@ let HEALTH = null;
 // ------------------------------------------------------------------ tabs
 document.querySelectorAll("#tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
 function showTab(name) {
+  if (STATIC && !STATIC_TABS.includes(name)) return;      // other tabs need the live server
   document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === name));
   document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.id === "tab-" + name));
   const loaders = { dashboard: loadDashboard, d3: loadD3, doctests: loadDocTests, workspace: loadWorkspace, dataset: loadDataset, masters: loadMasters, results: loadResults, testcases: loadTestCases, coverage: loadCoverage };
@@ -255,7 +266,15 @@ function openFromHash() {
   if (tab && document.getElementById("tab-" + tab)) { showTab(tab); return true; }
   return false;
 }
-loadHealth().then(() => { if (!openFromHash()) loadDashboard(); }).catch((e) => { $("#mode-badge").textContent = "backend unreachable"; console.error(e); });
+async function setupStatic() {
+  if (!STATIC) return;
+  document.querySelectorAll("#tabs button").forEach((b) => { if (!STATIC_TABS.includes(b.dataset.tab)) b.remove(); });
+  const meta = await api("/api/meta").catch(() => ({}));
+  document.querySelector("main").insertAdjacentHTML("afterbegin",
+    `<div class="banner info" style="margin-bottom:12px">Read-only snapshot of the test results${meta.generated ? `, generated ${esc(meta.generated)}` : ""}.
+     Source: <a href="${esc(meta.repo || "#")}">${esc(meta.repo || "")}</a>. Uploads and new test runs need the app running locally.</div>`);
+}
+setupStatic().then(loadHealth).then(() => { if (!openFromHash()) loadDashboard(); }).catch((e) => { $("#mode-badge").textContent = "backend unreachable"; console.error(e); });
 
 // ================================================================== UPLOAD & COMPARE
 const wsForm = $("#ws-form");
@@ -490,7 +509,7 @@ async function loadDashboard() {
     d.documents.map((x) => { const sm = x.summary || {}; const cc = sm.case_counts || {};
       return `<tr class="clickable" data-run="${esc(x.run_id)}"><td>${esc(x.document_name)}</td><td><span class="engine-tag ${esc(x.ocr_engine)}">${esc(x.ocr_engine)}</span></td><td>${x.folder ? `<span class="hint">${esc(x.folder)}/</span>` : ""}${esc(x.filename)}</td><td class="num">${esc(x.page_count)}</td><td>${x.status === "done" ? pill("PASS").replace("PASS", "DONE") : x.status === "failed" ? `<span title="${esc(x.message || "")}">${pill("FAIL").replace("FAIL", "FAILED")}</span>` : esc(x.status)}</td>
       <td class="num">${pct(sm.master_char_accuracy)}</td><td class="num">${pct(sm.avg_char_accuracy_test_pages)}</td><td class="num">${esc(sm.cases_total ?? "–")}</td><td>${sm.case_counts ? stack(cc) : ""}</td><td><button class="link">open</button></td></tr>`; }).join("");
-  document.querySelectorAll("#dash-docs tr[data-run]").forEach((tr) => tr.addEventListener("click", () => { showTab("doctests"); selectDoc(tr.dataset.run); }));
+  document.querySelectorAll("#dash-docs tr[data-run]").forEach((tr) => tr.addEventListener("click", () => { if (STATIC) return; showTab("doctests"); selectDoc(tr.dataset.run); }));
   let lastCat = "";
   $("#dash-cases").innerHTML = `<tr><th>ID</th><th>Test case</th><th>PASS</th><th>WARNING</th><th>FAIL</th><th>N/A</th><th>Pass rate</th><th>Distribution</th></tr>` +
     Object.entries(d.cases).map(([id, c]) => { const row = `${c.category !== lastCat ? `<tr class="cat-row"><td colspan="8">${esc(c.category)}</td></tr>` : ""}<tr><td>${esc(id)}</td><td>${esc(c.name)}</td><td class="num">${c.PASS}</td><td class="num">${c.WARNING}</td><td class="num">${c.FAIL}</td><td class="num">${c["N/A"]}</td><td class="num">${pct((c.PASS + c.WARNING + c.FAIL) ? c.PASS / (c.PASS + c.WARNING + c.FAIL) : null)}</td><td>${stack(c)}</td></tr>`; lastCat = c.category; return row; }).join("");
@@ -498,7 +517,7 @@ async function loadDashboard() {
   $("#dash-cats").innerHTML = `<tr><th>Category</th><th>PASS</th><th>WARN</th><th>FAIL</th><th>N/A</th><th></th></tr>` + Object.entries(d.categories).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${v.PASS}</td><td class="num">${v.WARNING}</td><td class="num">${v.FAIL}</td><td class="num">${v["N/A"]}</td><td>${stack(v)}</td></tr>`).join("");
   $("#dash-contexts").innerHTML = `<tr><th>Document</th><th>Page</th><th>Role</th><th>Detected condition</th><th>Rotation</th><th>Skew</th><th>Brightness</th><th>Contrast</th><th>Sharpness</th><th>Deformation</th><th>Columns</th><th>Words</th><th>OCR conf.</th><th>Match</th><th>Time</th></tr>` +
     d.contexts.map((c) => `<tr class="clickable" data-run="${esc(c.run_id)}" data-page="${c.page}"><td>${esc(c.document_name)}</td><td class="num">${c.page}</td><td>${esc(c.role)}</td><td>${esc(c.detected_condition)}</td><td class="num">${c.rotation}°</td><td class="num">${fmt(c.skew)}</td><td class="num">${fmt(c.brightness)}</td><td class="num">${fmt(c.contrast)}</td><td class="num">${fmt(c.sharpness)}</td><td class="num">${fmt(c.deformation)}</td><td class="num">${c.columns}</td><td class="num">${c.words}</td><td class="num">${fmt(c.mean_confidence)}</td><td class="num">${pct(c.match_score)}</td><td class="num">${ms(c.processing_ms)}</td></tr>`).join("");
-  document.querySelectorAll("#dash-contexts tr[data-run]").forEach((tr) => tr.addEventListener("click", () => { showTab("doctests"); selectDoc(tr.dataset.run, Number(tr.dataset.page)); }));
+  document.querySelectorAll("#dash-contexts tr[data-run]").forEach((tr) => tr.addEventListener("click", () => { if (STATIC) return; showTab("doctests"); selectDoc(tr.dataset.run, Number(tr.dataset.page)); }));
 }
 
 function renderEngines(d) {
@@ -779,7 +798,7 @@ async function showD3Case(id) {
   $("#d3-detail").innerHTML = `<div class="result-panel">
     <div class="result-head"><span class="big">${esc(id)}</span>${r ? pill(r.result) : '<span class="hint">not run yet</span>'}${r && r.severity ? pill(r.severity) : ""}<span class="hint">${esc(c.feature)}</span></div>
     <div class="d3-detail">
-      <div><h4>Input image</h4><img src="/api/d3/${esc(D3.suite)}/cases/${encodeURIComponent(id)}/image" alt="input for ${esc(id)}"></div>
+      <div><h4>Input image</h4><img src="${STATIC ? `data/d3/${esc(D3.suite)}/cases/${encodeURIComponent(id)}/image.jpg` : `/api/d3/${esc(D3.suite)}/cases/${encodeURIComponent(id)}/image`}" alt="input for ${esc(id)}"></div>
       <div>
         <h4>Test case</h4><dl class="kv">
           ${kv("Document", esc(c.document))}${kv("Augmentation", esc(c.augmentation + (c.augmentation_model ? " – " + c.augmentation_model : "")))}

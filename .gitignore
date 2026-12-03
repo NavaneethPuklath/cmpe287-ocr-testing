@@ -21,3 +21,6 @@ storage/tmp/
 
 # OS
 .DS_Store
+
+# Static site build output (published to the gh-pages branch)
+site/
