@@ -6,6 +6,7 @@ credentials. Run with:  uvicorn src.api.app:app --port 8000
 from __future__ import annotations
 
 import logging
+import os
 import threading
 import traceback
 from typing import List, Optional
@@ -36,6 +37,9 @@ log = logging.getLogger("ocrtest")
 settings = get_settings()
 WEB_DIR = settings.root / "web"
 MAX_GT_BYTES = 5 * 1024 * 1024
+# Pages may not be embedded in frames, except by the origins listed here (space-separated), e.g. a
+# Hugging Face Space page: OCRTEST_FRAME_ANCESTORS="https://huggingface.co". Default: no framing at all.
+FRAME_ANCESTORS = "".join(c for c in os.environ.get("OCRTEST_FRAME_ANCESTORS", "") if c not in ";\r\n").strip() or "'none'"
 
 app = FastAPI(title="CMPE 287 OCR Testing System", version="1.0.0")
 limiter = RateLimiter(int(settings.app.get("rate_limit_per_minute", 120)))
@@ -51,11 +55,12 @@ async def security_middleware(request: Request, call_next):
             return JSONResponse({"error": "Rate limit exceeded, try again shortly"}, status_code=429)
     response = await call_next(request)
     response.headers["X-Content-Type-Options"] = "nosniff"
-    response.headers["X-Frame-Options"] = "DENY"
+    if FRAME_ANCESTORS == "'none'":
+        response.headers["X-Frame-Options"] = "DENY"
     response.headers["Referrer-Policy"] = "no-referrer"
     response.headers["Content-Security-Policy"] = (
         "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
-        "object-src 'none'; frame-ancestors 'none'")
+        f"object-src 'none'; frame-ancestors {FRAME_ANCESTORS}")
     return response
 
 
