@@ -259,13 +259,15 @@ async function loadCoverage() {
     c.fields_highest_error_rate.map((f) => `<tr><td>${esc(f.field)}</td><td class="num">${esc(f.errors)}</td><td class="num">${esc(f.total)}</td><td class="num">${pct(f.error_rate)}</td></tr>`).join("");
 }
 
-// a link can open a tab directly: #d3, #d3/documents, #doctests ...
+// a link can open a tab directly: #d3, #d3/documents, #doctests, #doctests/<run_id> (one document's report)
 function openFromHash() {
   const [tab, sub] = location.hash.replace(/^#/, "").split("/");
   if (tab === "d3" && sub === "documents") D3.suite = sub;
+  if (tab === "doctests" && sub && /^DOC_[A-F0-9]+$/.test(sub)) currentRun = sub;   // loadDocTests reselects it
   if (tab && document.getElementById("tab-" + tab)) { showTab(tab); return true; }
   return false;
 }
+window.addEventListener("hashchange", openFromHash);
 async function setupStatic() {
   if (!STATIC) return;
   document.querySelectorAll("#tabs button").forEach((b) => { if (!STATIC_TABS.includes(b.dataset.tab)) b.remove(); });
