@@ -1,0 +1,1 @@
+{"available": true, "folder": "Group7_D3", "suites": {"documents": {"title": "Documents (scan1_test, scan_2, scan_3)", "cases": 52, "scored": 52, "pass": 0, "status": {"running": false, "last_update_s": 6437, "current": "[52/52] TC-DM-02~noise  ok, 381 chars, rotation 0° (best of 4, OSD conf 0.0), 4.2s", "scanned": 0, "failed": 0, "to_scan": null, "finished": true}}}}

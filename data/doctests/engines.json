@@ -1,0 +1,1 @@
+{"tesseract": {"available": true, "version": "tesseract 5.5.5"}, "scan_text": {"available": true}, "adobe": {"configured": false, "missing": ["ADOBE_CLIENT_ID", "ADOBE_CLIENT_SECRET"]}}
